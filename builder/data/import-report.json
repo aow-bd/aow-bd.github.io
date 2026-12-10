@@ -1,0 +1,174 @@
+{
+  "game": "Age of Wushu",
+  "region": "North America",
+  "version": "NA001411",
+  "language": "chineses",
+  "startedAt": "2026-12-09T18:41:04.043Z",
+  "finishedAt": "2026-12-09T18:41:21.586Z",
+  "source": {
+    "api": "https://api.nineyinmanual.com",
+    "innerList": "https://api.nineyinmanual.com/v1/data/NA001411/inners?textPackage=chineses",
+    "innerDetail": "https://api.nineyinmanual.com/v1/data/NA001411/inners/{id}?textPackage=chineses",
+    "skillsetList": "https://api.nineyinmanual.com/v1/data/NA001411/skillsets?textPackage=chineses",
+    "shops": "https://api.nineyinmanual.com/v1/data/NA001411/shops?textPackage=chineses",
+    "page": "https://nineyinmanual.com/en/data/inners?version=NA001411&text=chineses"
+  },
+  "counts": {
+    "schools": 33,
+    "inners": 133,
+    "innerRecordsInSource": 165,
+    "skillCategories": 37,
+    "skillSets": 256,
+    "gear": 2003,
+    "gearIncomplete": 3,
+    "treasures": 0,
+    "lores": 0,
+    "pets": 0
+  },
+  "failures": [
+    {
+      "kind": "inner-detail",
+      "id": "ng_jh_215",
+      "message": "HTTP 404"
+    },
+    {
+      "kind": "skillset-detail",
+      "id": "CS_tm_mhb_a",
+      "message": "HTTP 404"
+    },
+    {
+      "kind": "skillset-detail",
+      "id": "CS_jl_zfd_a",
+      "message": "HTTP 404"
+    },
+    {
+      "kind": "skillset-detail",
+      "id": "CS_wd_tjj_a",
+      "message": "HTTP 404"
+    },
+    {
+      "kind": "skillset-detail",
+      "id": "CS_jh_jsfcs",
+      "message": "HTTP 404"
+    },
+    {
+      "kind": "skillset-detail",
+      "id": "CS_sl_djgq_a",
+      "message": "HTTP 404"
+    },
+    {
+      "kind": "item-detail",
+      "id": "pen_tyhg_50301",
+      "message": "HTTP 500"
+    },
+    {
+      "kind": "item-detail",
+      "id": "pen_tyhg_50301",
+      "message": "Item was listed by a shop but has no detail payload; kept as incomplete."
+    },
+    {
+      "kind": "item-detail",
+      "id": "pen_tyhg_50401",
+      "message": "HTTP 500"
+    },
+    {
+      "kind": "item-detail",
+      "id": "pen_tyhg_50401",
+      "message": "Item was listed by a shop but has no detail payload; kept as incomplete."
+    },
+    {
+      "kind": "item-detail",
+      "id": "pen_tyhg_50501",
+      "message": "HTTP 500"
+    },
+    {
+      "kind": "item-detail",
+      "id": "pen_tyhg_50501",
+      "message": "Item was listed by a shop but has no detail payload; kept as incomplete."
+    }
+  ],
+  "warnings": [],
+  "missingFields": [
+    {
+      "kind": "skillset",
+      "id": "CS_tm_mhb_a",
+      "field": "icon"
+    },
+    {
+      "kind": "skillset",
+      "id": "CS_jl_zfd_a",
+      "field": "icon"
+    },
+    {
+      "kind": "skillset",
+      "id": "CS_wd_tjj_a",
+      "field": "icon"
+    },
+    {
+      "kind": "skillset",
+      "id": "CS_jh_jsfcs",
+      "field": "icon"
+    },
+    {
+      "kind": "skillset",
+      "id": "CS_sl_djgq_a",
+      "field": "icon"
+    }
+  ],
+  "sourceVersion": {
+    "key": "NA001411",
+    "clientVersion": "0.0.1.411 (Xingtian & Wanghuizhou)",
+    "region": "North America",
+    "localization": "English"
+  },
+  "quality": {
+    "inners": {
+      "Wood": 15,
+      "Iron": 27,
+      "Copper": 23,
+      "Silver": 30,
+      "Gold": 12,
+      "Jade": 24,
+      "Ultimate": 2
+    },
+    "skillSets": {
+      "Unknown": 256
+    },
+    "gear": {
+      "Unknown": 3,
+      "Wood": 92,
+      "Iron": 1,
+      "Copper": 18,
+      "Silver": 1007,
+      "Gold": 558,
+      "Jade": 324
+    }
+  },
+  "availability": {
+    "inners": {
+      "available": true,
+      "source": "Nineyin Manual Inner catalogue and detail endpoints"
+    },
+    "skillSets": {
+      "available": true,
+      "source": "Nineyin Manual Skill Set catalogue and first-skill detail endpoints"
+    },
+    "gear": {
+      "available": true,
+      "source": "Nineyin Manual shop catalogue (139 shops advertising equipment) and item detail endpoints",
+      "note": "Gear type labels are derived from item icon/id prefixes for filtering. No stats are invented."
+    },
+    "treasures": {
+      "available": false,
+      "reason": "The Nineyin Manual NA001411 API does not expose a Treasures catalogue."
+    },
+    "lores": {
+      "available": false,
+      "reason": "The Nineyin Manual NA001411 API does not expose a Lores catalogue."
+    },
+    "pets": {
+      "available": false,
+      "reason": "The Nineyin Manual NA001411 API does not expose a Pets catalogue."
+    }
+  }
+}
