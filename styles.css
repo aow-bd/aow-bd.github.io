@@ -114,15 +114,19 @@ body {
 
 .site-nav {
   position: sticky;
-  top: 0;
+  top: 12px;
   z-index: 40;
-  height: 64px;
   display: flex;
   align-items: center;
   gap: 26px;
-  padding: 0 28px;
-  background: transparent;
-  border-bottom: 1px solid var(--nav-border);
+  width: calc(100% - 32px);
+  max-width: 1240px;
+  min-height: 70px;
+  margin: 12px auto 0;
+  padding: 14px 20px;
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  background: var(--glass-bg);
   box-shadow: var(--shadow);
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
@@ -240,7 +244,7 @@ main {
 
 .toolbar {
   position: sticky;
-  top: 76px;
+  top: 94px;
   z-index: 20;
   margin: 18px 0 22px;
   padding: 12px 14px;
@@ -792,7 +796,7 @@ footer a:hover { color: var(--gold); border-color: var(--gold); }
 }
 
 @media (max-width: 600px) {
-  .site-nav { height: 58px; padding: 0 16px; gap: 12px; }
+  .site-nav { top: 10px; width: calc(100% - 24px); padding: 10px 14px; gap: 12px; border-radius: 14px; }
   .brand img { height: 30px; }
   .nav-actions { gap: 8px; }
   .theme-button { width: 32px; height: 32px; border-radius: 9px; font-size: 14px; }
