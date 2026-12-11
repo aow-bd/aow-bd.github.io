@@ -9,10 +9,10 @@
   --bg: #f6f7f8;
   --text: #182230;
   --muted: #5a6878;
-  --faint: #8994a2;
-  --gold: #a97b35;
+  --faint: #65707d;
+  --gold: #8a6428;
   --gold-ink: #fffaf0;
-  --gold-soft: rgba(169, 123, 53, .12);
+  --gold-soft: rgba(138, 100, 40, .12);
   --glass-bg: rgba(255, 255, 255, .38);
   --glass-strong: rgba(255, 255, 255, .58);
   --glass-border: rgba(18, 28, 38, .16);
@@ -24,7 +24,7 @@
   --nav-text: #1b2532;
   --nav-muted: #5f6c7c;
   --nav-border: var(--glass-border);
-  --nav-cloud: rgba(169, 123, 53, .08);
+  --nav-cloud: rgba(138, 100, 40, .08);
   --nav-pill: var(--glass-strong);
   --page-bg: url("age-of-wushu-light.png");
   --backdrop-opacity: .62;
@@ -38,7 +38,7 @@
   --bg: #111920;
   --text: #f0ede6;
   --muted: #9ea9b6;
-  --faint: #72808f;
+  --faint: #8795a4;
   --gold: #c8a45f;
   --gold-ink: #0d141b;
   --gold-soft: rgba(200, 164, 95, .12);
@@ -189,6 +189,18 @@ body {
   transition: border-color .2s, background-color .2s;
 }
 .theme-button:hover { border-color: var(--gold); }
+.theme-icon {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.theme-icon-moon { display: none; }
+[data-theme="light"] .theme-icon-sun { display: none; }
+[data-theme="light"] .theme-icon-moon { display: block; }
 
 .hero {
   position: relative;

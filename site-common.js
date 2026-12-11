@@ -54,8 +54,6 @@
 
   function updateThemeButton(lang, theme) {
     setLabel('themeToggle', themeToggleLabel(lang, theme));
-    var btn = $('themeToggle');
-    if (btn) btn.textContent = theme !== 'light' ? '☀' : '☾';
   }
 
   window.SiteCommon = {

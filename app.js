@@ -291,6 +291,8 @@
     const filtered = updates.filter(matches);
     const timeline = $('timeline');
     $('emptyState').hidden = filtered.length > 0;
+    const resultsStatus = $('resultsStatus');
+    if (resultsStatus) resultsStatus.textContent = `${filtered.length} ${I18N[lang].updateSuffix}`;
 
     if (!filtered.length) {
       timeline.innerHTML = '';
