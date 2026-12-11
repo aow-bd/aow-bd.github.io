@@ -1,350 +1,1474 @@
 window.UPDATES = [
- { id: "3842", date: "2026-10-29", titleEn: "Flames Settle the Nine Provinces: deep-sea boss and escort warfare", type: "mode", summary: "Flames Settle the Nine Provinces adds Raging Sea Abyss content: Deep Sea Behemoth (server that lands the final blow gets exclusive rewards listed on the World Auction, with proceeds split among that server’s top 100 damage dealers; requires servers with the sixth Internal chapter open). Canglang Treasure Chase runs Saturday and Sunday 15:30 for 30 minutes in Sea Bed Ruins via the treasure-chest icon, where players pick up or steal treasures for Treasure Points exchanged for Raging Sea Abyss faction currency and a sea shark mount. Escort Route Contest groups servers as defenders or attackers around escort carts (eligibility: top 100 on / / rankings or guild-station members with Internal Skill points ≥131); supplies determine server rewards and a World Auction, while individuals with ≥10,000 points and top 200 rank share auction rewards. The social UI gains an Activity Notice shortcut.", keyChanges: ["Deep Sea Behemoth: final-hit server owns rewards auctioned globally, shared by that server’s top 100 damage dealers (sixth-Internal servers).", "Canglang Treasure Chase: Sat/Sun 15:30 (30 min) in Sea Bed Ruins; pick up/steal treasures for points → faction currency and shark mount.", "Escort Route Contest: ranked/guild-station eligibility (≥131 Internal Skill points); defend or attack escort carts, supplies drive server rewards and World Auction with personal/top-200 shares.", "Adjustments: removed Qin King teleport restriction in; removed / from Heavenly Adversity; - - no longer scaled by body size; egg hammer pickup-bound; transfer UI hints; removed unopened gathering scenes and moved bed-furniture effects into integrated effects; removed non-brush annotation books from forbidden zones/heart demon/other sources; retired rewards from and outer-domain / /; super-armor priority aligned with.", "Fixes: no duel arena; missing hidden-sect map icons; outfit change no longer unloads during dual interaction; corrected set text and text; no longer ignores defense on special objects; display issues."], sourceUrl: "https://9y.bfage.com/news/detail/3842", sourceNote: "Update notice · v2.0.1.550 · live Oct 30",
-    zh: {
-      title: "烽定九州：深海首領與鏢車戰場",
-      summary: "「烽定九州」在怒海迷淵新增多項內容：深海異獸由最終一擊所屬伺服器獨得獎勵，獎勵上架世界競拍，競拍金由該伺服器傷害前100名均分（限已開啟六內伺服器）。滄浪逐寶每週六、日15:30於海底遺城開啟30分鐘，可透過寶箱圖示參與，拾取或搶奪珍寶累積逐寶點兌換陣營貨幣與海底鯊魚坐騎。鏢道爭鋒依招式技貫古今/內勁氣融天地/經脈意達周天前100或擁有幫會駐地成員，且內功點數達131報名，伺服器分為防守/進攻並圍繞鏢車爭奪物資，伺服器按物資結算並進行世界競拍，個人積分達10000且排名前200可分得競拍獎勵。社交介面新增活動通知。",
-      keyChanges: [
-        "深海異獸：最終一擊伺服器獨得獎勵並世界競拍，競拍金由該伺服器傷害前100名均分（六內伺服器）。",
-        "滄浪逐寶：每週六、日15:30海底遺城開啟30分鐘，拾取/搶奪珍寶換逐寶點兌換陣營貨幣與鯊魚坐騎。",
-        "鏢道爭鋒：排名前100或幫會駐地成員且內功點數≥131參與，攻守爭奪鏢車物資，伺服器按物資結算並世界競拍，個人≥10000分且前200名可分得競拍獎勵。",
-        "調整：移除橫雲谷禁地秦王戰鬥中不可傳送限制；天勢逆境移除突襲金烏、姑蘇秘藏；蘊武玉玨-蝕天同心玨-腐範圍不受體型影響；砸蛋玉錘拾取綁定；圖解本洗煉轉移介面提示優化；移除未開放採集場景，床傢俱效果併入整合效果；移除禁地/心魔等非筆意批註書產出；下架念蘿壩羅星星與外域卓凕/卡巴卡/歐陽弧獎勵；空谷迴響霸體優先順序與雪中漫步一致。",
-        "修正：蜃境挑戰可擺擂、隱士門派場景圖示缺失、梳妝閣雙人互動換裝卸載風物志；修正斬虛玄罡玨套裝文字與副套轉移描述歧義；修正念羅壩災禍無視防禦影響特殊物件、巫墟內功顯示問題。"
+  {
+    "id": "3842",
+    "date": "2026-10-29",
+    "titleEn": "Flames Settle the Nine Provinces: deep-sea boss and escort warfare",
+    "type": "mode",
+    "summary": "Flames Settle the Nine Provinces opens the deep-sea side of Raging Sea Abyss: the Deep Sea Behemoth, where the server that lands the final blow wins rewards auctioned through the World Auction, and Canglang Treasure Chase, a weekend treasure-grab in the Sunken City. It also adds Escort Route Contest, a cross-server escort war where servers defend or raid supply carts, plus an Activity Notice shortcut in the social panel.",
+    "keyChanges": [
+      "Deep Sea Behemoth: a beast appears in the Sunken City; the server whose player lands the final hit wins the reward, which is auctioned on the World Auction with proceeds split among that server's top 100 damage dealers.",
+      "Deep Sea Behemoth is only open to servers that have unlocked the sixth Internal Skill chapter of the Nine Yin Records.",
+      "Canglang Treasure Chase opens every Saturday and Sunday at 15:30 for 30 minutes; players in the Sunken City join by clicking the treasure-chest icon on the interface.",
+      "Treasures are scattered across the scene and can be picked up or stolen from other players; holding one builds Chase points, which exchange for Raging Sea Abyss faction currency and the undersea shark mount.",
+      "Escort Route Contest sign-up requires top 100 on the Techniques, Internal Energy or Meridians rankings, or membership in a guild that owns a guild base, plus 131 Internal Skill points.",
+      "Each battlegroup's servers are assigned as defenders or attackers: defenders earn supplies by protecting escort carts, attackers seize supplies by destroying them.",
+      "When the contest ends, rewards are paid according to each server's supply total and routed through the World Auction; players with 10,000+ personal points and a top-200 rank share the auction payout.",
+      "The social interface gains an Activity Notice entry that reminds players when modes open or when sign-ups close, with a details link that opens the mode directly.",
+      "Adjustment: Qin King in Hengyun Valley no longer blocks teleporting into his fight while combat is under way.",
+      "Adjustment: Assault on the Golden Crow and Gusu Secret Cache were removed from Heavenly Adversity.",
+      "Adjustment: the corruption range of the Eclipse Heaven Unity Jade no longer scales with body size, and egg-smashing jade hammers are now pickup-bound.",
+      "Adjustment: gathering screens for miners, hunters, woodcutters, fishermen, poison masters and herbalists no longer list scenes that are not open yet.",
+      "Adjustment: home bed effects moved into the integrated effect list, and annotation books no longer drop from forbidden zones, Heart Demon or other sources outside brush-intent play.",
+      "Adjustment: rewards were removed from Nianluo Dam boss Luo Xingxing and outer-domain story bosses Zhuo Ming, Kabaka and Ouyang Hu.",
+      "Adjustment: Sky Vault Swordplay's Echoing Valley now matches Snow Studio Swordplay's Snow Stroll in super-armor priority.",
+      "Fix: arenas can no longer be placed inside the Mirage Challenge scene, and missing hidden-sect scene icons were restored.",
+      "Fix: changing outfits in the Dressing Pavilion during a two-player interaction no longer unloads the costume collection.",
+      "Fix: corrected the text of the Zhanxu Xuangang three-piece set effect Fortune Arrival and the ambiguous Sub-set Transfer description.",
+      "Fix: Nianluo Dam's Calamity poison no longer bypasses defense on certain special objects, and Wu Lei Tian Zhang's Thunderstorm now reliably applies its Rain Erosion defense reduction."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3842",
+    "sourceNote": "Update notice · v2.0.1.550 · live Oct 30",
+    "zh": {
+      "title": "烽定九州",
+      "summary": "烽定九州開啟怒海迷淵深海內容：深海異獸由完成最後一擊的伺服器獨得獎勵並上架世界競拍；滄浪逐寶於每週六、日15:30在海底遺城爭奪珍寶；另新增跨服鏢道爭鋒與社交「活動通知」。",
+      "keyChanges": [
+        "怒海迷淵-深海異獸：海底遺城出現異獸，完成最後一擊的伺服器獨得獎勵，獎勵上架世界競拍，獎金由該服傷害前100名均分。",
+        "深海異獸僅限已開啟六內九陰志的伺服器參與。",
+        "怒海迷淵-滄浪逐寶：每週六、日15:30開啟，持續30分鐘，身處海底遺城時點擊介面「寶箱」圖示即可加入。",
+        "場景散落滄浪珍寶，可拾取或搶奪他人珍寶，持有期間持續累積逐寶點，可兌換陣營貨幣與海底鯊魚坐騎。",
+        "鏢道爭鋒報名條件：三項排行榜前100名，或擁有幫會駐地的幫會成員，且自身內功點數達131。",
+        "戰場分組內伺服器依次分配為防守方與進攻方，防守方保護鏢車取得物資，進攻方攻打鏢車奪取物資。",
+        "玩法結束依各服最終物資量發獎並進行世界競拍，個人積分達10000且排名前200可分得競拍獎勵。",
+        "社交介面新增「活動通知」，提醒活動開啟或報名時間，點擊詳情可直接開啟玩法介面。",
+        "調整：取消橫雲谷禁地首領秦王戰鬥中不能傳送入場的限制。",
+        "調整：移除天勢逆境玩法中的「突襲金烏」與「姑蘇秘藏」。",
+        "調整：蝕天同心玨-腐範圍不再受體型變化影響，砸蛋玩法玉錘改為拾取綁定。",
+        "調整：礦工、獵戶、樵夫、漁夫、毒師、藥師尋覓介面不再顯示未開放的場景。",
+        "調整：家園床傢俱效果移入整合效果，禁地、心魔等途徑不再產出筆意以外的批註書。",
+        "調整：移除念蘿壩首領羅星星與外域劇情首領卓凕、卡巴卡、歐陽弧的獎勵。",
+        "調整：天穹劍法「空谷迴響」的霸體優先順序調整為與雪齋劍法「雪中漫步」一致。",
+        "修正：蜃境挑戰場景不能再擺擂，並補回部分隱士門派缺失的場景圖示。",
+        "修正：雙人交互狀態下於梳妝閣換裝，不再卸載風物志。",
+        "修正：斬虛玄罡玨套裝三效果「福運加身」文字描述錯誤，以及普通寶物「副套轉移」描述歧義。",
+        "修正：念蘿壩毒藥「災禍」不再無視防禦傷害特殊物件，巫雷天章「雷雨風暴」的減防效果恢復正常觸發。"
       ],
-      sourceNote: "改版公告 · v2.0.1.550 · 10月30日上線"
+      "sourceNote": "改版公告 · v2.0.1.550 · 10月30日上線"
     }
   },
- { id: "3794", date: "2026-08-27", titleEn: "Raging Sea Abyss: a new undersea frontier", type: "zone", summary: "Mountains and Seas Together opens Raging Sea Abyss (access via Lin Tiannan at Yanyu Manor 711,1056), with five sub-modes: Raging Sea Contest, Vast Sea Martial Forum, Conch Sound Abyss, Vast Sea Treasure Hunt, and Sailing Together. The update adds underwater Flying Skills, new Internal Skills, Martial Arts, and mounts; defeating enemies such as Ghost Cry Island grants, and players with can claim permanent underwater mount from in Suzhou Yizhuang. Players cannot exit while in combat/death/abnormal states, and red-name death in the cross-server scene teleports them out. Mysterious Secret Realm gains Sunken Ship Reverie (/ / depths; → → breath required to enter deeper areas; / targets; treasure value scoring and overweight value penalty). New - adds a 5s parry state that can seal airborne targets (>6m from ground), with cooldown/immunity rules. Pharmacists can craft 5-tier Mirage Shimmer drugs for anti-air damage reduction/counters, upgradeable at. Multiple Jianghu Internal Skills gain conditional extra effects at specified /cycle thresholds, and several Jianghu Martial Arts move from shops to gameplay drops.", keyChanges: ["Raging Sea Abyss: 5 sub-modes, underwater movement/rewards, from enemies, claim for owners, exit/red-name restrictions in cross-server scene.", "Sunken Ship Reverie (Mysterious Secret Realm): three depths with breath-state gating, / targets, treasure weight limit and value-based scoring on leave/end/death.", "New Martial/Drug: - (Chivalrous Path Encounter, 10 fragments) and 5-tier Mirage Shimmer anti-air drugs with upgrade branches.", "Jianghu Internal extra effects: / / / / / gain conditional effects at specified and cycle thresholds.", "Adjustments/fixes: shop-to-gameplay moves for / / / etc.; 15s restriction; added six-Internal high-level extra effects; BOSS simplified; / closed and related exchanges moved;; adjusted. Fixes include special-effect model disappearance, completion, identity-outfit effect removal, / usable in, stuck, and other verified fixes."], sourceUrl: "https://9y.bfage.com/news/detail/3794", sourceNote: "Update notice · v2.0.1.548 · live Aug 28",
-    zh: {
-      title: "山海同袍：全新海底疆域怒海迷淵",
-      summary: "「山海同袍」開啟怒海迷淵（可於煙雨莊711,1056找林天南開啟），包含怒海爭鋒、瀚海論武、螺音幽淵、瀚海尋寶、禦舟共渡五個子玩法，並提供海底輕功、新內功、新武學與新坐騎。擊敗鬼哭島等敵人可獲圖解點，擁有蓬萊玄龜可於蘇州亦莊周逸仙領取永久水下坐騎玄甲負山；戰鬥/死亡等異常狀態無法退出，跨服場景紅名死亡將傳送出場景。玄機秘境新增沉船遺夢主題：淺海/廢墟/裂谷三層深度，需將混亂真氣調息至順暢才能進入更深區域，含海淵/船骸目標、寶藏重量限制與價值計分。新增古譜打狗八絕（古譜）回弓射犬武技-蔽日，招架後5秒內可封招空中目標（距地面6米以上）並有冷卻/免疫規則。藥師可製作五階蜃影浮光藥物，提供對空減傷與反制並可於七寶樓升級。赤淵、滄浪訣、日月兩儀功、百獸圖譜、爭流心經、北冥道心訣等江湖內功在指定九陰志與層數條件下獲得額外效果，多套江湖武學改由玩法掉落。",
-      keyChanges: [
-        "怒海迷淵：五大子玩法、海底輕功/內功/武學/坐騎獎勵；鬼哭島等敵人掉圖解點；蓬萊玄龜可領玄甲負山；戰鬥/死亡/異常不可退出，跨服紅名死亡傳送出場景。",
-        "沉船遺夢（玄機秘境）：淺海/廢墟/裂谷深度與真氣調息機制、海淵/船骸目標、寶藏負重限制與離場/結算/死亡價值計分。",
-        "新增武學/藥物：打狗八絕（古譜）回弓射犬武技-蔽日（俠路相逢殘卷包，10片合成）；五階蜃影浮光藥物提供對空減傷/反制，可於七寶樓煉製升級。",
-        "江湖內功額外效果：赤淵、滄浪訣、日月兩儀功、百獸圖譜、爭流心經、北冥道心訣在指定九陰志/層數達成後生效。",
-        "調整/修正：太玄鑲華劍、梵行劍法、鏡花水月刀、天穹劍法等改由玩法掉落；燕門世家蓄勢凌雲借力打力15秒限制；新增六內高階內功額外效果；秘寶禁地幽冥地宮BOSS簡化；漠西風濤玩法與商店關閉、相關兌換轉移；俠路相逢禁用星河劍律；五仙教入門任務調整。修正特殊效果導致模型消失、東方世家鑄劍藏劍任務無法完成、身份裝替換後無法刪除特效、探海羅盤/引路羅盤在玄機秘境可用、溟墟鎮海劫王屍骸卡住等問題。"
+  {
+    "id": "3794",
+    "date": "2026-08-27",
+    "titleEn": "Raging Sea Abyss: a new undersea frontier",
+    "type": "zone",
+    "summary": "Mountains and Seas Together opens Raging Sea Abyss from Lin Tiannan at Yanyu Manor: a hub of five sub-modes (Raging Sea Contest, Vast Sea Martial Forum, Conch Sound Abyss, Vast Sea Treasure Hunt and Sailing Together) with underwater movement, new Internal Skills, martial arts and mounts. It also brings Beggar's Eight Absolutes techniques, the Mirage Floating Light medicine line, a reworked Mirage Secret Realm set in Shipwreck Dream, an Internal Skill fragment-assembly change, and sweeping combat, auction and interface adjustments.",
+    "keyChanges": [
+      "Raging Sea Abyss is unlocked by speaking with Lin Tiannan at Yanyu Manor (711,1056) and bundles five sub-modes: Raging Sea Contest, Vast Sea Martial Forum, Conch Sound Abyss, Vast Sea Treasure Hunt and Sailing Together.",
+      "The frontier grants underwater Flying Skills, new Internal Skills, new martial arts and mounts; defeating enemies at Ghost Cry Island and elsewhere yields Illustration points, and players cannot leave while in combat or dead.",
+      "Owners of the Penglai Black Turtle can claim the permanent underwater mount Black-Armored Mountain Bearer from Zhou Yixian at the Suzhou Villa.",
+      "New ancient-manual technique for Beggar's Eight Absolutes: Returning Bow Shoots the Hound (Ancient) grants Sun-Shielding, which after a successful parry reduces damage from attacks launched 6 m or more above ground for 5 seconds.",
+      "The Wandering Path Encounter shop sells Returning Bow Shoots the Hound fragment packs (10 fragments combine), while the new Mirage Floating Light medicine line is brewed from South Sea herbs gathered in Raging Sea Abyss modes.",
+      "Mirage Floating Light has basic and advanced crafts; advanced crafts use rare herbs from Shipwreck Dream and Conch Sound Abyss and add special medicinal effects.",
+      "Jianghu Diligent Cultivation season 14 opens after the Aug 28 maintenance, with the Silk of Ink and Pigment outfit for level 30 players who activated Incentive.",
+      "Jianghu Undertaking is added under My Jianghu, letting players commission tasks with items earned from Raging Sea Abyss; more undertakings will be added over time.",
+      "Splendid Rivers and Mountains openers can find Secret Code packs in the daily 100-activity reward, and new costume items arrive: Cangwu Green Lattice short staff, Tide-Chime Conch waist ornament and Cloud Silk Coral back ornament.",
+      "Yellow Emperor's Golden Slips now warn when a sealed slip is assigned a sub-set, and a slip with a pending assignment can no longer be sealed; item refinement, bracer tempering and weapon inscription now support Four Seas Wanderer Blade and Blood Moon Yin-Yang Art.",
+      "Mirage Secret Realm rotates to Shipwreck Dream inside Raging Sea Abyss: depth bands (shallow water above 85, ruins from 85 to 200, rift below 200) scramble qi on entry until calmed, and treasure weight is capped by the player's carry capacity with total value converted to score.",
+      "The Mirage Secret Realm shop adds the once-per-day Vast Sea Gift pack with a chance at Secret Code packs, and the mode's new surprise chests spawn 15 minutes in with map markers.",
+      "Several Jianghu Internal Skills gain extra effects once their Nine Yin Records and layer requirements are met: Poison Toad Classic, Defiant Heretic Art, Blood Sea Blade Aura, Heart Studio Seal and Ruoshui Divine Code.",
+      "Internal Skill fragment assembly now returns study notes before the fifth-Internal Luoyang Gu Plague event, and between the fifth and sixth events players can trade notes with Zhang Liwei at Luoyang (1163,480), covering seven Jianghu Internal Skills.",
+      "Yue Family Spearplay is toned down: Cold Gold Night Song range drops to 8 m and its fixed damage and coefficients are reduced until the move reaches layer 7.",
+      "General's March, Taixuan Inlaid Flower Swordplay, Phantom Weeping Thrust, Brahma Swordplay, Snow Studio Swordplay and Roaming Dragon Swordplay pages 1-10 now drop from Jianghu Hero gift boxes earned in Heart Demon, treasure hunting, sect raids and bounty modes.",
+      "Mirror of Ten Thousand Shadows timing now excludes time spent in non-combat stages, time on the post-battle purchase screen, and time between exiting and re-entering the run.",
+      "Guild Master's Wonder Dart: 100 darts and 4 Broken Gold trade for a dart pack at Tang Tianxing (Tangmen 1037,-127); equipped darts add heavy damage to King's Judgment against airborne targets and expire at the end of each month.",
+      "Anonymous bidding is added to World Auction and Ghost Market: default is non-anonymous, a toggle switches to anonymous, and other players then see *** instead of the top bidder's name.",
+      "Peak Masters bosses (Luo Xingxing, Wasteland Grey Wolf, Jianmu Parasite and Yin Fu Zi) now ignore all debuffs and damage from beyond 15 m, with the same rule extended to the first and second Internal Skill stages.",
+      "Social blessing now shows who conquered you within 12 hours (blocking life-protection blessings), and attribute buffs from blessing are temporarily disabled while existing buffs remain usable.",
+      "Fixes: vanishing character models, the East Manor sword-forging quest, undeletable identity-outfit effects, Carefree Supernatural clearing its own buffs, Corpse Robe Classic duration text, and Mirror of Ten Thousand Shadows stage errors."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3794",
+    "sourceNote": "Update notice · v2.0.1.548 · live Aug 28",
+    "zh": {
+      "title": "山海同袍",
+      "summary": "山海同袍開啟怒海迷淵大型玩法，於煙雨莊林天南處進入，內含怒海爭鋒、瀚海論武、螺音幽淵、瀚海尋寶、禦舟共渡等子玩法，並帶來水下輕功、新內功、新武學與新坐騎；另新增打狗八絕武技、蜃影浮光藥物、沉船遺夢玄機秘境、江湖承辦與多項戰鬥與介面調整。",
+      "keyChanges": [
+        "於煙雨莊（711,1056）與林天南對話開啟怒海迷淵，內含怒海爭鋒、瀚海論武、螺音幽淵、瀚海尋寶、禦舟共渡等子玩法。",
+        "海底提供水下輕功、新內功、新武學與新坐騎；擊敗鬼哭島等敵人可獲圖解點，戰鬥或死亡狀態下無法退出怒海迷淵。",
+        "擁有「蓬萊玄龜」者可在蘇州亦莊周逸仙處領取永久水下坐騎「玄甲負山」。",
+        "新增古譜【打狗八絕】招式「回弓射犬（古譜）」武技-蔽日：招架成功後5秒內降低來自距地面6米以上攻擊的傷害。",
+        "俠路相逢商店新增「回弓射犬（古譜）」殘卷包，集滿10張可合成；新增藥物蜃影浮光，以怒海迷淵取得的南海藥材煉製。",
+        "蜃影浮光分普通與進階煉製，進階需沉船遺夢、螺音幽淵的珍貴藥材，成品附帶特殊效果。",
+        "「勤修江湖」第十四期於8月28日維護後開啟，30級並啟動激勵可領「丹青散帛」服飾。",
+        "【我的江湖】新增「江湖承辦」，可用怒海迷淵取得的道具委託處理事務，後續將持續更新。",
+        "錦繡江山開啟後，每日100活躍度禮包有機會開出「秘典禮包」；新增風物志短棍蒼梧青琅、腰飾鳴汐螺、背飾雲綃珊瑚。",
+        "黃帝金簡：已封存金簡指定副套路時增加提示，副套路未替換或放棄前無法封存；裝備淬煉、銘兵、寶物招式洗煉新增【四海浪客刀】、【血月陰陽術】。",
+        "玄機秘境推出沉船遺夢並移至怒海迷淵：水深85以上為淺海、85至200為廢墟、200以下為裂谷，入場真氣混亂須調息；寶藏重量受自身負重限制，總價值換算積分。",
+        "玄機秘境商店新增每日限購1個的「瀚海贈禮」，並新增15分鐘後刷新的「驚喜寶箱」，位置會在地圖標示。",
+        "部分江湖內功在達成九陰志與層數要求後獲得額外效果，涵蓋毒蛤經、逆天邪功、血海刀罡、心齋秘篆、若水神典。",
+        "江湖內功殘卷拼接調整：五內事件前每消耗1本殘卷返還1本研習心得，五內後六內前可至洛陽張立偉（1163,480）轉換，涉及七門江湖內功。",
+        "岳家槍法「寒金鳴夜」系列射程降至8米，固定傷害與加成係數下調，修煉至7層後恢復。",
+        "【將軍行】、【太玄鑲華劍譜】、【魅泣刺】、【梵行劍法】、【雪齋劍法】、【游龍劍法】1至10層書頁改由心魔、挖寶、踢館、兇神惡煞等玩法的「江湖俠士禮盒」取得。",
+        "萬影鏡天計時優化：非戰鬥關卡、戰鬥結束購買介面停留、退出至再次進入的時間皆不計入通關時間。",
+        "「門主奇鏢」：100枚飛鏢加4碎金於唐門唐天行（1037,-127）兌換暗器包，對空中目標額外增傷，每月月底過期。",
+        "世界競拍與鬼市競拍新增匿名競拍：預設非匿名，可切換匿名，匿名時其他玩家看到***隱藏競價者角色名。",
+        "絕頂高手、羅星星、荒原蒼狼、建木寄生獸、陰符子免疫所有負面狀態與15米外傷害，並新增一內、二內階段規則。",
+        "社交祈福顯示12小時內攻克記錄，期間無法使用生活保護祈福；暫時關閉祈福的屬性實力加成，已獲得加成仍可使用。",
+        "修正：角色模型消失、東方世家鑄劍藏劍任務、身份裝效果無法刪除、悠然神通異常清除增益、屍衣經時長描述、萬影鏡天挑戰關卡異常。",
+        "其他調整：門派第三套武技書頁移至門派高階兌換商店，俠路相逢禁用【星河劍律】，五仙教入門彈琴失敗也可完成，生活開光取消讀條。"
       ],
-      sourceNote: "改版公告 · v2.0.1.548 · 8月28日上線"
+      "sourceNote": "改版公告 · v2.0.1.548 · 8月28日上線"
     }
   },
- { id: "3746", date: "2026-06-16", titleEn: "Outfit storage and the War Spirit combat system", type: "systems", summary: "This update adds identity-outfit/costume storage with two timing modes (direct countdown or equip-day countdown) and a universal exchange for school treasure books. In Chivalrous Path Encounter, War Spirit is generated from parries and solid hits and automatically replaces Rage when switching Internal Skills; Internal attributes form a Yang/Tai Chi/Yin damage-reduction triangle, and equipment attribute requirements are ignored in the mode. Beacon Smoke Within Reach is tightened: entry requires Internal Skill cultivation ≥270,000,000, defense score gain is halved, and reward distribution shrinks from 400 to 150 players. The patch also includes QoL and combat fixes.", keyChanges: ["Outfit storage: identity outfits/costumes stored with direct countdown or equip-day countdown rules.", "School treasure books can be exchanged into a universal redemption item/token.", "Chivalrous Path Encounter: War Spirit replaces Rage for Internal Skill switching; Yang/Tai Chi/Yin form a damage-reduction triangle; equipment attribute requirements ignored in mode.", "Beacon Smoke Within Reach: participation requires Internal Skill cultivation ≥270,000,000, defense score gain halved, total rewarded players reduced 400→150.", "Other adjustments/fixes: pathing optimization; removed weekly reward; effect duration aligned to skill state. Fixes include damage-reduction effect cleared on death, Internal Skill switching no upper limit, and missing martial-art effect playback."], sourceUrl: "https://9y.bfage.com/news/detail/3746", sourceNote: "Update notice · v2.0.1.541 · live Jun 18",
-    zh: {
-      title: "身份裝收納與戰意值戰鬥系統",
-      summary: "本次更新新增身份裝/時裝收納，支援直接計時與裝備後計時兩種規則，並新增門派重要藏書通用兌換。俠路相逢新增戰意值，破防/格擋/實招命中可獲得戰意值，切換內功時自動以戰意值取代怒氣消耗；陽剛、太極、陰柔內功形成減傷三角，模式內忽略裝備屬性要求。咫尺烽煙調整：參與門檻為內功研修達2.7億以上、防守積分獲取減半、獎勵分配人數由400人調整為150人。另含多項優化與修正。",
-      keyChanges: [
-        "身份裝/時裝收納：提供直接計時與裝備後計時兩種規則。",
-        "門派重要藏書可兌換為通用兌換道具。",
-        "俠路相逢：戰意值取代切換內功怒氣消耗；陽剛/太極/陰柔形成減傷三角；模式內忽略裝備屬性要求。",
-        "咫尺烽煙：內功研修≥2.7億門檻、防守積分獲取比例減半、獎勵人數400→150。",
-        "其他調整/修正：優化蛟珠島家園尋路；移除長風鏢局周常獎勵天風玉牌；血海魔刀錄橫行無忌裝備龍歸外觀武技特效時長與狀態一致。修正武林爭鋒免傷效果死亡後清除、玄機秘境內功切換無上限、部分武學特效不播放等問題。"
+  {
+    "id": "3746",
+    "date": "2026-06-16",
+    "titleEn": "Outfit storage and the War Spirit combat system",
+    "type": "systems",
+    "summary": "This update adds identity-outfit and costume storage with two timing modes plus a universal exchange for school important books. Wandering Path Encounter gains the War Spirit system, which is built through counters and pays the rage cost of switching Internal Skills, along with element-based damage reduction and element-free equipment bonuses. Beacon Smoke Within Reach is retuned, and a long list of combat, auction and interface fixes is included.",
+    "keyChanges": [
+      "Identity outfits and costumes can be stored by right-clicking the item; stored items are viewed and equipped in the new Character Attributes > Equipment > Costume tab, with unexpired items listed under Activated.",
+      "On the first login after the update, currently worn identity outfits and costumes are automatically stored and re-equipped.",
+      "Stored outfits use one of two timers: a direct countdown of the remaining duration, or a per-day countdown that deducts one day on the first equip each day.",
+      "School important books can be converted: any 1 book becomes 1 Book Universal Exchange token at the book disciple of a school, hidden sect or faction.",
+      "Spend 5 tokens plus 1 Book Exchange Voucher, bought from the disciple for 100 taels of whole silver, to claim any 1 school important book.",
+      "Other additions: the God Water Palace Emei shop adds Golden Summit Buddha Light pages 6 and 7, and Mirror of Ten Thousand Shadows starts a new season with two waist ornaments replacing the old rewards.",
+      "Beacon Smoke Within Reach now requires 270 million Internal Skill research to join, defense points are halved, and the reward pool shrinks from 400 to 150 players.",
+      "Beacon Smoke Within Reach fix: entering through World's End Neighbor no longer leaves some entry restrictions unapplied.",
+      "Wandering Path Encounter adds War Spirit: successful counters within 8 m build it, with 3 points for a guard break, 2 for a parry, 2 per solid hit on an unparried target and 3 for a single-target solid move that counters a feint.",
+      "War Spirit automatically covers the rage cost when switching Internal Skills inside Wandering Path Encounter.",
+      "In Wandering Path Encounter, fixed attribute bonuses on equipment and illustrations ignore their required Internal Skill element, so they stay active across element switches while still capped by the active skill's equipment limit.",
+      "Elemental defense triangle in Wandering Path Encounter: running Yang-Gang cuts incoming Yin-Rou move damage by 12%, Tai Chi cuts Yang-Gang by 12%, and Yin-Rou cuts Tai Chi by 12%.",
+      "The Wandering Path Encounter shop adds treasure skill refinement tickets, the Girdle Vessel opening manual, the Girdle Vessel spirit-pivot text and a mask costume.",
+      "Other adjustments: Jiao Zhu Island home pathing improved, the Sky Wind Jade token was removed from Changle Escort weekly rewards, and Blood Crow Dart stacks up to 100,000.",
+      "The Outer Domain Relic treasure map now lasts 3 days instead of 1 and no longer spawns treasure in the Desert Beyond the Pass.",
+      "Wulin Contention: the top 2 players on the losing side no longer lose rank stars, and Crimson Slaughter Solo Staff's Xuanming Opening now scales its Crimson Slaughter level with the Red Water Contain parry move.",
+      "Fixes: Wulin Contention's damage reduction no longer vanishes on death, and Mirage Secret Realm no longer allows unlimited Internal Skill switching.",
+      "Fixes: some martial arts effects failed to play, and the God Water Palace headpiece's 2-second cooldown reduction now applies to Startling Snow Thrust's Proud Snow Soul-Frost.",
+      "Fixes: Mirage Challenge handbook purchase prices displayed wrong, the Eclipse Heaven Unity Jade external defense reduction did not apply, and the fusion material interface displayed incorrectly.",
+      "Fixes: Raging Spirit Jade's Wrath-Wound level 3 damage bonus did not apply, Carefree insight fragment enlightenment levels displayed wrong, and cross-server play could block wearing identity outfits and costumes.",
+      "Fixes: Mirror of Ten Thousand Shadows multiplier stacking was wrong, Wanghui Isle hidden-sect ranks were wrong, and the Ancient Tomb entry quest Jianghu Inquiry was adjusted."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3746",
+    "sourceNote": "Update notice · v2.0.1.541 · live Jun 18",
+    "zh": {
+      "title": "身份裝收納與俠路相逢戰意",
+      "summary": "本次改版新增身份裝與時裝收納功能（可直接計時或裝備後按天計時），並開放門派重要藏書通兌；俠路相逢新增戰意值系統，以虛實架克制累積戰意，切換內功時自動頂替怒氣消耗，並加入屬性招式減傷與裝備屬性需求忽略。另調整咫尺烽煙條件與獎勵人數，並修正多項戰鬥與介面問題。",
+      "keyChanges": [
+        "身份裝與時裝可右鍵收納，收納後在新版人物屬性-裝備-服裝分頁查看與裝備，未過期的已收納項目列於已啟動分頁。",
+        "更新後首次登入時，身上穿著的身份裝與時裝會自動收納並重新裝備。",
+        "收納後可選直接計時（按剩餘時效倒數）或裝備後計時（按天扣除，當日再次裝備不重複扣）。",
+        "門派重要藏書可於各門派、隱世、勢力藏書弟子處，將任意1本兌換成1個「藏書通兌」。",
+        "消耗5個「藏書通兌」與1張「藏書兌換券」（弟子處以整銀100兩購買），可兌換任意門派重要藏書1本。",
+        "其他新增：神水宮峨眉武學商店增加【金頂佛光】第六、七頁書頁；萬影鏡天更新賽季，新增2個風物志腰飾替換原獎勵。",
+        "咫尺烽煙參與條件提高至內功研修2.7億以上，防守積分獲取比例減半，獎勵分配人數由400人降為150人。",
+        "咫尺烽煙修正：經天涯比鄰進入時，部分條件限制未生效的問題。",
+        "俠路相逢新增戰意值：8米內成功虛實架克制可獲得，破防3點、格擋2點、實招擊中未招架每擊2點、單體鎖定實招克制虛招3點。",
+        "俠路相逢中切換內功時，戰意值將自動頂替切換所需的怒氣消耗。",
+        "俠路相逢中，裝備與圖解本的固定屬性加成忽略所需內功屬性，切換不同屬性內功仍生效，但仍受內功可發揮裝備實力上限限制。",
+        "俠路相逢屬性減傷：運行陽剛內功降低12%陰柔招式傷害，運行太極降低12%陽剛傷害，運行陰柔降低12%太極傷害。",
+        "俠路相逢商店新增寶物技能洗練券、「帶脈」開通心法、靈樞遺策-帶脈與面具風物志。",
+        "其他調整：優化蛟珠島家園尋路，移除長風鏢局周常的天風玉牌獎勵，血鴉鏢疊加上限提高至10萬。",
+        "「外域遺珍」藏寶圖有效時間由1天改為3天，並移除塞外大漠的寶藏位置。",
+        "武林爭鋒失敗方前2名不再扣除段位星數；赤煞獨武棍「玄冥開」破防後的赤煞等級改與架招「赤水容」功力關聯。",
+        "修正：武林爭鋒免傷效果死亡後被清除，玄機秘境內功切換無上限。",
+        "修正：部分武學特效不播放；神水宮金裝頭飾「回氣時間減少2秒」對驚雪刺「傲雪驚魂-霜雪」不生效。",
+        "修正：蜃境挑戰手冊購買價格結算顯示錯誤，蝕天同心玨外功防禦減防不生效，融合材料介面顯示異常。",
+        "修正：蘊武玉玨盛怒-傷3級增傷不生效，逍遙心得殘篇頓悟武學等級顯示錯誤，參與跨服玩法後身份裝與時裝無法穿戴。",
+        "修正：萬影鏡天倍率疊加錯誤，望輝洲隱世門派介面職位錯誤，並優化古墓派入門任務「江湖打探」。"
       ],
-      sourceNote: "改版公告 · v2.0.1.541 · 6月18日上線"
+      "sourceNote": "改版公告 · v2.0.1.541 · 6月18日上線"
     }
   },
- { id: "3713", date: "2026-04-28", titleEn: "Myriad Forms Contend: Mirage Challenge season three and combat rebalance", type: "systems", summary: "Myriad Forms Contend adds new advanced techniques for Changle Workshop short-staff Impermanence Balance and launches Mirage Challenge Season 3 “Nurtured Martial Arts” with the jade set, jade-score-based skill bonuses, and a season handbook/reset. Jianghu Notables warehouse space increases by 174 slots and old expansion vouchers are removed. Wulin Contention starts a new season on Apr 30 and its ranged damage reduction becomes a permanent battlefield effect (15% beyond 8m, +15% beyond 15m, total 30%) instead of a revive pick. The patch also includes broad martial-art rebalances and QoL/fix changes.", keyChanges: ["Impermanence Balance : new with range/damage/self-healing effects.", "Mirage Challenge S3 : season reset, set effects tied to jade score, season handbook.", "Warehouse/QoL: Jianghu Notables warehouse +174 slots; old expansion vouchers removed; first 6 effect/combo slots cost 0; / appearance moved from to; life-skill bound materials auto-stored.", "Wulin Contention: new season Apr 30; ranged damage reduction becomes permanent battlefield effect (8m -15%, 15m extra -15%, total -30%).", "Balance/fixes: rebalances for Royal Guards Blood Killing Blade, Wudang Clear Wind Sword, Xingtian Ganqi Secret Record, Emei Golden Summit Soft Palm and other verified skills. Fix: “ ” no longer abnormally cleared by - /."], sourceUrl: "https://9y.bfage.com/news/detail/3713", sourceNote: "Update notice · v2.0.1.538 · live Apr 30",
-    zh: {
-      title: "萬象爭鋒：蜃境挑戰第三季與武學平衡調整",
-      summary: "「萬象爭鋒」為長樂坊短棍套路無常衡新增無常武技，並開啟蜃境挑戰第三季「蘊武悟心」，推出蘊武玉玨套裝、依玉玨評分觸發的武技加成與賽季手冊/重置。江湖名俊倉庫增加174格，舊擴容憑證移除。武林爭鋒4月30日開啟新賽季，遠程減傷改為戰場永久效果（8米外-15%、15米外再-15%，共-30%），不再由復活選取。同時包含多項武學平衡、便利調整與修正。",
-      keyChanges: [
-        "無常衡新增無常武技：強化射程、傷害與回血效果。",
-        "蜃境挑戰第三季「蘊武悟心」：賽季重置、蘊武玉玨套裝與玉玨評分加成、賽季手冊。",
-        "倉庫/便利：江湖名俊倉庫+174格、舊擴容憑證移除；效果武技槽與連招武技槽前6格武技點消耗為0；惡名昭彰/窮凶極惡出現時機由二內調整為三內；生活職業部分綁定材料自動收入保管箱。",
-        "武林爭鋒：4月30日開新賽季；遠程減傷改為永久戰場效果（8米外15%、15米外再15%，合計30%）。",
-        "平衡/修正：錦衣衛血殺刀法、武當清風劍法、刑天城干戚秘錄、峨眉金頂綿掌等武學調整。修正星河劍律「星圖」被玉影風聲-簫音/斂影逃形異常清除的問題。"
+  {
+    "id": "3713",
+    "date": "2026-04-28",
+    "titleEn": "Myriad Forms Contend: Mirage Challenge season three and combat rebalance",
+    "type": "systems",
+    "summary": "Myriad Forms Contend adds Unpredictable techniques to Changle Workshop's advanced short-staff set Impermanence Balance and launches Mirage Challenge season 3, Nurtured Martial Arts, with Nurturing Jade, jade-score bonuses and a season handbook. Jianghu Notables warehouse space jumps to 174 slots, Wulin Contention starts a new season with permanent range-based damage reduction, and a broad martial arts rebalance touches Blood Slaughter Saberplay, Clear Wind Swordplay, Ganqi Secret Record, Yue Family Spearplay and Emei's Golden Summit Cotton Palm.",
+    "keyChanges": [
+      "Changle Workshop's advanced short-staff set Impermanence Balance gains Unpredictable techniques: Ghostly Measure deals slightly more damage and adds 3 m of range.",
+      "Heaven and Earth Rise-Fall (Unpredictable) deals bonus damage without needing the Authority state, and with neither Authority nor Response it immediately grants a 4-second Impermanence Balance state.",
+      "Impermanence Swaying Shadow deals more damage, gains 15% more while in Authority, and restores 15% of lost health on startup while in Response.",
+      "Mirage Challenge season 3, Nurtured Martial Arts, opens as Bewitching Gu ends, adding Nurturing Jade and its set effects in place of the Thousand Gu armguard.",
+      "Nurturing Jade technique bonuses unlock at a jade score of 2000, and the new season handbook pays rewards by level, with levels also purchasable.",
+      "Old season ornaments are automatically dismantled into materials for the Nurturing Treasury, and Bewitching Gu score rewards can no longer be claimed after the switch.",
+      "Jianghu Diligent Cultivation season 13 opens Apr 30 with the Unbound Wind Cloak outfit; season 11's Night Ferry costume moves to the Jiuyin Mall.",
+      "Diligent Cultivation incentive pack 3 adds 400 Qi Gathering Pills and 1 Heritage Token, both limited to servers that have not yet opened the ninth Soul Shatter record.",
+      "New costume long staff Ink-Dyed Frost Bamboo; using its card grants the Yue Family Spearplay appearance technique from the mysterious tailor in each main city.",
+      "Suzhou's Wanling shop adds Broken Star Chart exchange from Beggar's Chicken, Daughter's Red, Demon-Eating Powder and other items, and the Ghost Market auctions new items on May 3.",
+      "The Wandering Path Encounter shop adds the Cloud Mist Snow Green pack, and Yao Zhiyi in Suzhou (390,765) trades Rainbow Rings for the Silver Radiance Ring from Changle Workshop.",
+      "Wulin Contention's new season opens Apr 30 with a permanent battlefield effect: damage taken from beyond 8 m is reduced 15%, and beyond 15 m by another 15%, for 30% total.",
+      "Mirage Secret Realm now fights in Tianshou City, grants two new free-hand moves, rotates its NPC martial arts and chest drops, spawns warhorses in the stable area and changes some mask effects.",
+      "The Mirage Secret Realm shop adds Snow Lotus Pill, Qi Gathering Pill and Hunyuan Tendon-Changing Pill exchanges.",
+      "Warehouse expansion: Jianghu Notable storage rises from 18 to 174 slots and is granted automatically (192 slots total including the free 18), while capacity vouchers are removed from the leisure shop, Changle Escort identity and Diligent Cultivation incentives.",
+      "Blood Slaughter Saberplay: Chop Out the Root-Execute adds 2 stacks of Blood Battle Eight Directions on unparried hits, locks Flying Skills for 5 seconds on a crit, and Blood Battle Eight Directions makes the next Cold Blade Drinks Blood free after hitting a downed enemy.",
+      "Wudang Clear Wind Swordplay's Source Clear Stream Clean gains yellow super armor when used on the ground and interrupts and launches unparried enemies once every 20 seconds.",
+      "Xingtian's Ganqi Secret Record adds a heavy strike around the caster to Heaven-Shaking Emperor at layers 1-9, stunning unparried enemies once the Demon Sect Emerges record is complete.",
+      "Yue Family Spearplay's Cold Gold Night Song has a 12-second recovery at layers 1-5, and Emei Golden Summit Cotton Palm's Brahma Heart Subdues Demon-Buddha Light deals more damage at layers 1-8.",
+      "Nurturing Jade set damage reduction per layer rises to 40/45/50/55/60/65/65/70% at layers 5-12, up from 25/30/35/40/45/50/50/60%.",
+      "Other adjustments: the first 6 effect and combo technique slots cost 0 points, Notorious and Desperate Villain spawn from the third Internal record instead of the second, and more surnames were added.",
+      "Other adjustments: bound profession materials auto-deposit into storage, school technique packs include ultimate technique books, and servers with sixth-Internal Convergence can get 1-2 bound Rainbow Rings from the daily 100-activity pack.",
+      "Fix: Star River Sword Code's Star Chart effect is no longer wrongly cleared by Jade Shadow Wind Sound-Flute or Shadow Concealment."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3713",
+    "sourceNote": "Update notice · v2.0.1.538 · live Apr 30",
+    "zh": {
+      "title": "萬象爭鋒",
+      "summary": "萬象爭鋒為長樂坊高階短棍【無常衡】新增無常武技效果，並開啟蜃境挑戰第三賽季「蘊武悟心」，加入蘊武玉玨、玉玨評分加成與賽季手冊；江湖名俊倉庫提升至174格，武林爭鋒新賽季加入常駐距離減傷，另調整血殺刀法、清風劍法、干戚秘錄、岳家槍法與金頂綿掌等武學。",
+      "keyChanges": [
+        "長樂坊高階短棍【無常衡】新增無常武技：「鬼魅量裁-無常」略微提升傷害並增加3米射程。",
+        "「天地低昂-無常」造成額外傷害無需處於「權」狀態，若自身無「權」或「應」則立即進入4秒「無常衡」狀態。",
+        "「無常晃影-無常」提升傷害，處於「權」時額外提升15%招式傷害，處於「應」時起手恢復已損失血量的15%。",
+        "蜃境挑戰第三賽季「蘊武悟心」開啟，「煞蠱惑心」賽季結束，新增蘊武玉玨及套裝效果，替換千蠱臂鎧。",
+        "玉玨評分達2000分可解鎖蘊武武技功能；新增蜃境挑戰手冊，提升等級取得獎勵，亦可購買等級。",
+        "舊賽季紋飾自動分解為材料，可至蘊武寶庫兌換新賽季紋飾；「煞蠱惑心」積分獎勵停止發放。",
+        "「勤修江湖」第十三期4月30日開啟，30級並啟動激勵可領「不系風氅」；第十一期「夜渡滄溟」上架九陰商城。",
+        "勤修激勵禮包（三）新增匯氣丹400與傳武令1，兩者僅限九陰志魂碎九重開啟前取得。",
+        "新增風物志長棍「墨染霜筠」，使用卡牌後可至各主城神秘裁縫處領取【岳家槍法】外觀武技書。",
+        "蘇州萬靈商店新增殘破星圖兌換，可用叫花雞、女兒紅、噬魔散、上等胭脂等兌換；5月3日鬼市拍賣行上新。",
+        "俠路相逢商店新增「雲嵐雪青禮包」；蘇州姚之易（390,765）可用五彩環兌換銀曜環（長樂坊）。",
+        "武林爭鋒新賽季4月30日開啟，新增常駐效果：8米外傷害降低15%，15米外再降低15%，合計30%。",
+        "玄機秘境改在天守城戰鬥，提供兩個全新散手招式，江湖人與寶箱掉落的武學內功全部更換，養馬場出現戰馬，部分面具效果改變。",
+        "玄機秘境新增雪蓮丹、匯氣丹、混元易筋丹兌換。",
+        "倉庫擴展：江湖名俊由18格提升至174格並直接獲得（含免費18格共192格），休閒點商店、長風鏢局與勤修激勵的倉庫擴容憑證移除。",
+        "血殺刀法「斬草除根-行刑」命中未招架額外添加2層血戰八方，暴擊未招架禁輕功5秒；「血戰八方」命中倒地敵人的下一次「寒鋒飲血」免怒氣。",
+        "武當清風劍法「源清流潔」地面釋放獲黃霸體，命中未招架打斷並擊飛，每20秒觸發一次。",
+        "刑天干戚秘錄「驚天帝」1-9層新增重擊周圍敵人，九陰志魔宗乍現完成後可擊暈未招架敵人。",
+        "岳家槍法「寒金鳴夜」1-5層調息改為12秒；峨眉金頂綿掌「梵心降魔-佛光」1-8層提升傷害。",
+        "蘊武玉玨套裝減傷提升：5至12層依序為40%、45%、50%、55%、60%、65%、65%、70%，原為25%至60%。",
+        "其他調整：效果與連招武技前6個槽位武技點消耗為0；惡名昭彰、窮凶極惡改於三內倭寇跳樑出現；新增若干姓氏。",
+        "其他調整：部分綁定生活材料自動收入保管箱，門派武技包加入鎮派武學武技書，六內會意功伺服器每日100活躍度禮包可獲1-2個綁定五彩環。",
+        "修正：古譜【星河劍律】的「星圖」效果不再被【玉影風聲-簫音】與【斂影逃形】異常清除。"
       ],
-      sourceNote: "改版公告 · v2.0.1.538 · 4月30日上線"
+      "sourceNote": "改版公告 · v2.0.1.538 · 4月30日上線"
     }
   },
- { id: "3645", date: "2026-01-07", titleEn: "Changle Workshop joins the Reclusive Factions", type: "sect", summary: "Forging Swords, Returning Home adds Changle Workshop as a new Reclusive Faction. Players can join via linked sect Wuxu, as an unaffiliated wanderer, or through random encounter. It brings hidden-weapon Woven Net Needle, short-staff Impermanence Balance, two Tai Chi Internal Skills, and a reverse Bladder Meridian with six acupoint gates up to 216 cycles (max grants strong parry/Internal conversion bonus). Members gain (+200% gathering and cultural crafting) and dedicated crafting stations in five life-skill halls. Mysterious Secret Realm also gains the new Jianghu Internal Skill and related currency/shop adjustments, plus the - estate activity.", keyChanges: ["New Reclusive Faction Changle Workshop: 3 entry routes (Wuxu linked sect / wanderer / random encounter), +, two Tai Chi Internal Skills, reverse Bladder Meridian to 216 cycles.", "Faction bonus: gives +200% gathering/cultural crafting and dedicated crafting points in five life-skill halls.", "Mysterious Secret Realm: adds (1-36 layers via, 37-75 via +) and new settlement currency; adjusted some positions.", "Other adjustments/fixes: purchase confirmation; extra reward time adjusted to 6 days; - / - hit-rate effect requires 6-layer training. Fixes include + weapon display, damage abnormal, Wuxu unable to use Wuxu scattered-move book pages. Wulin Contention new season opens 2026-01-09.", "Extra source 3646 expansion announcement listed but source body was not extractable; details not guessed."], sourceUrl: "https://9y.bfage.com/news/detail/3645", extraSources: [{ url: "https://9y.bfage.com/news/detail/3646", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · v2.0.1.532 · live Jan 9",
-    zh: {
-      title: "長樂坊加入隱士門派",
-      summary: "「鑄劍歸廬」新增隱士門派長樂坊，可透過關聯門派巫墟、無門無派江湖入門或奇遇拜入。門派帶來暗器織羅針、短棍無常衡、兩門太極內功與可修至216周天的逆行足太陽筋經（六穴位，滿層強化格擋/內功化解）。入門獲百工神技（採集與文化類生活心得+200%）並在五種生活職業打造台新增專屬打造點。玄機秘境同步新增江湖內功晦明日月鑒與晦明點結算/兌換調整，並新增青山隱-後山家園玩法。",
-      keyChanges: [
-        "新增隱士門派長樂坊：巫墟關聯/江湖入門/奇遇三種入門；織羅針+無常衡、兩門太極內功、逆行足太陽筋經六穴位至216周天。",
-        "門派加成：百工神技使採集與文化類生活心得提升200%，五種生活職業打造台新增專屬打造點。",
-        "玄機秘境：新增晦明日月鑒（1-36層玄機點兌換，37-75層晦明點+玄機點兌換）與結算貨幣晦明點；調整部分機緣金寶箱位置。",
-        "其他調整/修正：青山隱商鋪購買二次確認；幫會認證一內額外獎勵時間調整為6天；岳家槍法寒金鳴夜-精忠、干戚秘錄武雄怒-刑天命中效果需修煉至6層。修正絳夜銀瀾+拭劍尋蝶落腳點武器顯示、破風砂傷害異常、巫墟宗派無法使用巫墟散招書頁。武林爭鋒新賽季2026/1/9開啟。",
-        "附加來源3646（版本公告）已列出但正文無法擷取，未推測內容。"
+  {
+    "id": "3645",
+    "date": "2026-01-07",
+    "titleEn": "Changle Workshop joins the Reclusive Factions",
+    "type": "sect",
+    "summary": "Forging Swords, Returning Home adds Changle Workshop as a new hidden sect, entered from linked sect Wuxu, as an unaffiliated wanderer or through a random encounter. It brings the Woven Net Needle hidden weapon and Impermanence Balance short staff, two Tai Chi Internal Skills, and the reverse Bladder Meridian with six gates up to 216 cycles. The patch also adds Green Mountain Retreat's back hill, a new Jianghu Internal Skill, Mirage Secret Realm currency, and King's Judgment dart changes.",
+    "keyChanges": [
+      "Changle Workshop joins as a new hidden sect: Wuxu disciples enter through the linked-sect quest, unaffiliated and sectless wanderers through mail guidance, and lucky players through a random encounter.",
+      "Signature martial arts are the hidden-weapon Woven Net Needle and the short-staff Impermanence Balance, backed by two Tai Chi Internal Skills: Great Skill Seems Clumsy Classic and Self and Object as One.",
+      "The new reverse Bladder Meridian of the Foot-Taiyang requires 180 layers of the normal meridian, the Hidden Sects Nine Yin record, and a Changle Workshop advanced Internal Skill.",
+      "At 216 cycles with Self and Object as One at layer 81, the reverse meridian greatly boosts Internal Skill conversion on a successful block for 6 seconds, then goes on a 1-minute recovery.",
+      "Sect perk Hundred Crafts mastery raises gathering and culture-craft life insight by 200% and stacks with other bonuses; smiths, artisans, tailors, herbalists and poison masters gain Changle Workshop crafting spots in the Hundred Crafts Pavilion.",
+      "Jianghu Diligent Cultivation season 12 opens after the Jan 9 maintenance with the Maple Ember Flowing Sunset outfit for level 30 players who activated Incentive.",
+      "Green Mountain Retreat's back hill opens from the home estate: players follow Uncle Da to explore it, and the Pine Wind Shop adds the Smoke Willow Roam costume and two blueprints.",
+      "New costume items: single swords Jade-Cut Spring and Radiant Glory, plus the Muffled Breath mask in blue, green, purple and red.",
+      "New appearance technique books Blood Slaughter Saberplay-Thunder Prison and Nine Arrows Nine Strategies-Ink Abyss are exchanged from the Suzhou martial envoy shop, and buying them does not affect acquisition of the original weapons.",
+      "Gift boxes for Blade of Return-Thunder Prison and Coiled Dragon Flame Bow-Ink Abyss arrive, and the Companion shop adds new spirit-pivot texts, breakthrough keys and related items.",
+      "New Jianghu Internal Skill Radiant Sun-Moon Mirror is earned from Mirage Secret Realm and Peak Masters, and Zhou Yixian's shop adds meridian-opening manuals.",
+      "Mirage Secret Realm now pays the new Radiant Points currency at settlement, spendable in the new shop, while old Mystery Points keep their existing functions.",
+      "The Mirage shop sells Radiant Sun-Moon Mirror pages 1-36 for Mystery Points and pages 37-75 for Radiant Points plus Mystery Points, and surprise chests spawn 15 minutes into a run.",
+      "Tangmen's King's Judgment change: crafted darts trade 1:1 for Guild Master's Wonder Darts at Tang Tianxing, and equipped darts add heavy damage to King's Judgment against airborne targets, similar to Bone-Shattering Coin Dart but unable to stack with it.",
+      "Wonder Darts expire at midnight on the first day of the following month, and the exchange event is planned to run about two months, to around February 2026.",
+      "Beacon Smoke Within Reach: players under life-skill protection can no longer enter, and life-protection effects are cleared inside the scene.",
+      "Other adjustments: Green Mountain Retreat purchases need a second confirmation, the guild verification first-Internal bonus runs 6 days, and several exchange requirements were added.",
+      "Adjustments: the Fire Wash Terrace treasure refinement screen hides the Qian Fugui dialogue, the epiphyllum exchange adds rare-item vouchers, and Corpse-Bone Mystic Record's Ghost Play now needs the Wokou Rampage record.",
+      "Fixes: weapon display when using landing points with the Crimson Night Silver Wave and Wipe Sword Seeking Butterfly costumes, Wind-Breaking Sand damage, and Wuxu sect members being unable to use Wuxu free-hand pages.",
+      "Fixes: Sky's End Pavilion disciples seeing Qingyi Pavilion as Xingmiao Pavilion, plus wrong treasure limits and spirit-object icon dragging in the new character panel.",
+      "Other: Wulin Contention's new season opens on Jan 9, 2026."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3645",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3646",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · v2.0.1.532 · live Jan 9",
+    "zh": {
+      "title": "鑄劍歸廬",
+      "summary": "鑄劍歸廬新增隱世門派長樂坊：巫墟弟子可經關聯門派拜入，無勢力無門派者可依郵件指引或奇遇入門。門派帶來暗器【織羅針】、短棍【無常衡】、兩門太極內功與足太陽筋經·逆行，另有青山隱後山、新江湖內功【晦明日月鑒】、玄機秘境晦明點與唐門閻王貼調整。",
+      "keyChanges": [
+        "長樂坊作為新隱世門派登場：巫墟弟子可經掌門處關聯門派任務拜入，無勢力無門派者可依郵件指引，亦有機會透過奇遇入門。",
+        "門派武學為暗器【織羅針】與短棍【無常衡】，搭配太極內功【大巧若拙經】與【物我同契功】。",
+        "新增足太陽筋經·逆行：需足太陽筋經180層、開啟九陰志隱世門派劇情並學習長樂坊高階內功。",
+        "逆行修至216周天且【物我同契功】達81層，格擋成功時大幅提高內功化解6秒，觸發後調息1分鐘。",
+        "門派特色百工神技使採集與文化類生活心得提高200%並可疊加；鐵匠、巧匠、裁縫、藥師、毒師打造台新增長樂坊專屬打造點。",
+        "「勤修江湖」第十二期於1月9日維護後開啟，30級並啟動激勵可領「楓燼流霞」。",
+        "青山隱後山玩法開放，可經家園山莊領路人進入並跟隨達叔探索；松風鋪新增風物志煙柳任行與相關圖紙。",
+        "新增風物志單劍「玉裁春」、「焜煌」，以及面具「掩息」藍、綠、紫、紅四色。",
+        "新增外觀武技書【血殺刀法】·雷獄、【神箭九策】·墨淵，於蘇州尚武大使（390,768）兌換，購買與學習不影響原外觀武器取得。",
+        "歸覲刀匣·雷獄禮花與盤龍騰焰弓·墨淵禮花上架，結伴同行商店增加靈樞遺策、突破要訣等項目。",
+        "新增江湖內功【晦明日月鑒】，可從玄機秘境、絕頂高手等玩法取得；周逸仙商店增加經脈打通口訣與靈樞遺策。",
+        "玄機秘境結算新增貨幣「晦明點」，用於新兌換商店，原「玄機點」功能維持不變。",
+        "玄機秘境商店新增【晦明日月鑒】1-36層以玄機點兌換、37-75層以晦明點加玄機點兌換；開始15分鐘後刷新兩個驚喜寶箱並在地圖標示。",
+        "唐門閻王貼調整：鐵匠飛鏢可於唐天行（唐門1037,-127）1:1兌換「門主奇鏢」，對空中目標額外增傷，不能與【碎骨錢鏢】同時生效。",
+        "「門主奇鏢」於次月1日0點統一過期，兌換活動預計舉辦約2個月，至2026年2月左右。",
+        "咫尺烽煙：生活狀態保護中的玩家無法進入，場景內生活保護效果會被清除。",
+        "其他調整：青山隱商鋪購買增加二次確認，幫會認證一內額外獎勵時間改為6天，並新增多項兌換條件。",
+        "調整：火浣台寶物洗煉介面隱藏錢富貴對話，丹藥雜物兌換新增奇珍兌換券，蝕骨通玄錄「鬼戲」需開啟倭寇跳樑。",
+        "修正：同時裝備「絳夜銀瀾」與「拭劍尋蝶」使用落腳點時武器顯示錯誤、破風砂傷害異常、巫墟宗派無法使用巫墟散招書頁。",
+        "修正：天涯海閣弟子在江湖歷程選擇青衣閣卻顯示星渺閣，以及新版人物屬性寶物極限值顯示與靈物圖示拖出異常。",
+        "其他：武林爭鋒新賽季於2026年1月9日開啟。"
       ],
-      sourceNote: "改版公告 · v2.0.1.532 · 1月9日上線"
+      "sourceNote": "改版公告 · v2.0.1.532 · 1月9日上線"
     }
   },
- { id: "3599", date: "2025-10-29", titleEn: "Beacon Smoke Within Reach: cross-server guild supply raids", type: "mode", summary: "Beacon Smoke Within Reach adds a cross-server guild supply-raid mode for servers with the sixth Internal chapter open. Guilds stock three warehouses through Mon–Thu weekly tasks; on Friday defenders protect garrison generals while attackers cross servers to defeat enemy generals and seize supplies. Rewards go to World Auction and are distributed to top 400 merit contributors and the guild master with top combined merit. The patch also adds Star River Sword Code tier 12, Wuxu Ritual/Mourning technique variants, and new treasure forbidden zone Dark Void Sea-Pacifying Tribulation, plus martial adjustments and bug fixes.", keyChanges: ["Beacon Smoke Within Reach: Mon–Thu warehouse stocking, Fri cross-server defense/attack over garrison generals and supplies; World Auction rewards shared by top 400 merit contributors and top-combined-merit guild master.", "New content: Star River Sword Code breakthrough to tier 12; Wuxu signature/sect techniques gain Ritual and Mourning variants; new treasure forbidden zone.", "Balance/adjustments: multiple “ ” effect additions (/ / etc.); no longer alters school ultimate effects, unified as Youth Origin; stack limit 100; shop adds; adds / /.", "Fixes: acquisition text code, mall-purchased package cannot repair, effect triggers self Internal debuff, and other verified fixes.", "Extra source 3600 expansion announcement listed but source body was not extractable; details not guessed."], sourceUrl: "https://9y.bfage.com/news/detail/3599", extraSources: [{ url: "https://9y.bfage.com/news/detail/3600", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · v2.0.1.527 · live Oct 31",
-    zh: {
-      title: "咫尺烽煙：跨服幫會物資爭奪",
-      summary: "「咫尺烽煙」新增六內伺服器跨服幫會物資爭奪玩法：週一至週四透過周常任務為三座倉庫累積物資，週五防守方守護鎮守將軍、進攻方跨服擊敗敵方將軍奪取物資；獎勵經世界競拍分配給功勳前400名與綜合功勳第一幫主。同時新增星河劍律第12層參悟、巫墟祭儀/咒殤武技變體、秘寶禁地溟墟鎮海劫，並包含武學調整與修正。",
-      keyChanges: [
-        "咫尺烽煙：週一至週四累積三倉物資，週五跨服攻守鎮守將軍與物資；世界競拍獎勵分配給功勳前400名與綜合功勳第一幫主。",
-        "新增內容：星河劍律第12層參悟；巫墟鎮派/門派套路新增祭儀、咒殤武技；新增秘寶禁地溟墟鎮海劫。",
-        "調整/平衡：多項「筋經蛻武」效果（滅宇劈/歸凡吟/天魔波等）；小體型不再改變門派絕學效果，統一為稚元效果；心齋秘篆疊加上限100；授業學分兌換新增傲仙玥；俠路相逢禁用武學新增九嶷冥罡/九歌神降/無涯劍法。",
-        "修正：心硯禪典獲取方式顯示代碼、商城購買包裹無法修理、玄機秘境儺面招式效果觸發自身內功減益等已驗證問題。",
-        "附加來源3600（版本公告）已列出但正文無法擷取，未推測內容。"
+  {
+    "id": "3599",
+    "date": "2025-10-29",
+    "titleEn": "Beacon Smoke Within Reach: cross-server guild supply raids",
+    "type": "mode",
+    "summary": "Beacon Smoke Within Reach adds a cross-server guild supply war for servers with the sixth Internal record open: guilds stock three warehouses through Monday-to-Thursday quests, then on Friday defend their garrison generals or cross servers to seize enemy supplies, with rewards auctioned and shared by the top 400 merit earners and the leading guild master. The patch also raises Star River Sword Code to layer 12, adds Wuxu set techniques, a new secret treasure forbidden zone, and reworks the small-body bonus into the Nascent Origin system across every school ultimate.",
+    "keyChanges": [
+      "Beacon Smoke Within Reach is a cross-server guild supply war open only to servers that have unlocked the sixth Internal record, Demon Traces Emerge.",
+      "Guilds join from Guild > Diplomacy > Beacon Smoke Within Reach, and guild activity must exceed 120 points to take part.",
+      "Monday to Thursday players complete one weekly quest at each of three locations, earning merit while stocking that location's warehouse with supplies; the weekly quests began Nov 3.",
+      "Friday's one-hour contest is open to members of guilds that own a base or have used a Beacon Overlord Token, which drops from Peak Masters about 5 times a week.",
+      "Defenders guard their server's garrison general and preserve a share of supplies every minute for merit, while attackers cross servers, defeat enemy generals and seize a percentage of the scene's supplies and merit.",
+      "A defeated garrison general returns after 10 minutes, and when time runs out the top 400 on personal merit plus the master of the guild with the highest combined merit share the World Auction payout by final supply volume.",
+      "Because the Oct 31 maintenance missed that week's quest phase, the first contest had no supplies to fight over and therefore no rewards.",
+      "Star River Sword Code layer 12 comprehension: with any move learned to layer 11, visit Cheng Wanli in Suzhou (280,1066) and spend 6 code fragments plus 150 Broken Star Charts per move.",
+      "New Wuxu set techniques: Nine Songs Divine Descent gains Rite effects and Heavenly Maiden Curse gains Curse Mourning effects.",
+      "New secret treasure forbidden zone Mingxu Suppresses the Sea Calamity debuts, and the secret treasure handbook adds entries for it, Hengyun Valley, Hidden King Peak and Yin-Yang Inverted Palace.",
+      "The new forbidden zone appears continuously for its first 5 weeks, and a festival quest is available from the mysterious smith at Suzhou Villa (305,735) on third-Internal and later servers.",
+      "The mysterious smith also exchanges the Thousand Gu armguard, and new costume items arrive: single sword Dragon Flame plus the Blood Amber and Azure Ruyi Pendant waist ornaments.",
+      "Meridian Transformation continues: Vajra Demon Chant Staff's Exterminating Universe Cleave, Return to Mortal Chant and Heavenly Demon Wave gain new effects, as do Brahma Swordplay's Lone Walk, Wind God Scatter and Ten Thousand Miles Soaring.",
+      "Small body no longer changes school ultimate extra effects and now only lowers Internal energy cost, while every ultimate receives a default-on Nascent Origin effect.",
+      "Nascent Origin examples: Shaolin Mercy Ferry Staff adds 20% hit during its aura, Jinyiwei Soul-Searching Lock speeds the player after Shadow Shift, and Beggar Dragon-Subduing Palm slows unparried targets by 50%.",
+      "Nascent Origin also covers Tianshan Heaven-Peak Swordplay, Junzitang Yin-Yang Great Compassion Ode, Joyful Sect Eight Gates Golden Lock, Emei Allure Thrust, Wudang Supreme Goodness Water Sword, Tangmen Hidden Void Blade and Mingjiao Sun-Moon Chain Spear.",
+      "Kunlun Plain Secluded Order, Xingtian Mystic Mace Record and Wuxu Star Net Formula receive Nascent Origin effects as well.",
+      "School ultimate rebalances: Shaolin's Five Aggregates Emptiness aura caps at 5 enemies and reduces move damage taken, and Beggar's Twin Dragons Leave the Sea becomes a 15 m single-target move reaching 20 m at layer 7.",
+      "Further rebalances: Tianshan's Falling Snow Dyes Separation stacks up to 5 for damage reduction, Junzitang's Ten Years Apart extends Bewildered to 5 seconds, and Emei's Parting Thrust extra effect is now exclusive to Wulin Contention.",
+      "Other adjustments: Heart Studio Seal fragments stack to 100, the teaching credit shop adds Aoxian Yue, Wandering Path Encounter bans Nine Yi Dark Charge, Nine Songs Divine Descent and Boundless Swordplay, and the treasure repair library covers the new Wuxu techniques.",
+      "Fixes: Heart Inkstone Zen Code's acquisition text displayed source code, mall packages could not be repaired, Mirage masks triggered the wearer's own Internal Skill debuffs, and the musician's Autumn Leaves Dance intro failed.",
+      "Fixes: the Taiji Sword manual technique display after equipping, and Heavenly Maiden Curse's Thousand-Eye Gaze causing super-armor errors."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3599",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3600",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · v2.0.1.527 · live Oct 31",
+    "zh": {
+      "title": "咫尺烽煙",
+      "summary": "咫尺烽煙新增跨服幫會物資爭奪戰，僅限已開啟六內九陰志的伺服器：週一至週四完成周常任務為三處倉庫囤積物資，週五守衛本服鎮守將軍或跨服奪取敵服物資，獎勵經世界競拍分給個人功勳前400名與綜合功勳第一的幫主。另開放星河劍律第12層、巫墟套路武技、新秘寶禁地溟墟鎮海劫，並將小體型加成改為各門派絕學通用的「稚元」效果。",
+      "keyChanges": [
+        "咫尺烽煙為跨服幫會物資爭奪玩法，僅限已開啟九陰志魔蹤乍現（六內）的伺服器。",
+        "可從幫會-外交-咫尺烽煙介面參與，參與幫會活躍度須超過120點。",
+        "週一至週四可至本服三處地點各完成一次周常任務，獲得功勳並為該地點倉庫累積物資（周常11月3日開啟）。",
+        "週五展開1小時爭奪戰，擁有駐地或使用過「霸主令」的幫會成員可參加；霸主令由絕頂高手掉落，每週約5個。",
+        "防守方守護鎮守將軍，每分鐘為本服保留部分物資並獲功勳；進攻方跨服擊敗敵服將軍，可奪取場景物資的一定比例與功勳。",
+        "鎮守將軍重傷10分鐘後重返戰場；結束後依各服物資量發獎，經世界競拍分給個人功勳前400名與綜合功勳第一的幫主。",
+        "10月31日維護後已錯過當週周常階段，該週爭奪戰無物資可爭奪，因此沒有獎勵。",
+        "星河劍律第12層：任一招式上限達11層後，可至蘇州（280,1066）找程萬里，每招消耗6本殘卷與150本殘破星圖參悟。",
+        "巫墟套路新增武技：【九歌神降】祭儀武技與【天姝咒】咒殤武技。",
+        "新增秘寶禁地溟墟鎮海劫，秘寶手冊同步新增溟墟鎮海劫、橫雲谷、隱王峰與陰陽顛倒宮內容。",
+        "新禁地前5週持續出現；三內以上伺服器可至蘇州亦莊神秘打鐵師（305,735）接取禁地慶典任務。",
+        "神秘打鐵師新增千蠱臂鎧兌換；新增風物志單劍龍炎，腰飾血珀與青靄如意佩。",
+        "筋經蛻武持續追加：金剛魔吟杵「滅宇劈」、「歸凡吟」、「天魔波」與梵行劍法「踽踽獨行」、「風神灑落」、「萬里崢嶸」獲得新效果。",
+        "小體型不再影響門派絕學額外效果，僅降低內力消耗；各門派絕學統一獲得預設啟動的「稚元」效果。",
+        "稚元示例：少林慈航普渡棍「五蘊皆空」氣場期間提升20%命中，錦衣衛天地搜魂鎖「移魂換影」落地後大幅提速，丐幫降龍掌法「雙龍出海」使未招架目標減速50%。",
+        "稚元效果亦涵蓋天山天嶽劍法、君子堂陰陽大悲賦、極樂八門金鎖、峨眉傾城刺、武當上善若水劍、唐門隱空刃與明教日月連環槍。",
+        "昆侖素幽令、刑天玄鐧錄與巫墟星羅訣同樣加入稚元效果。",
+        "門派絕學調整：少林「五蘊皆空」氣場影響人數提升至最多5人並降低所受招式傷害；丐幫「雙龍出海」改為15米單體，7層後達20米。",
+        "更多調整：天山「落雪染離殤」可疊5層落雪減傷，君子堂「十年生死兩茫茫」茫然延長至5秒，峨眉離別刺額外效果改為武林爭鋒專屬。",
+        "其他調整：心齋秘篆殘卷疊加上限100，授業學分商店新增傲仙玥，俠路相逢禁用九嶷冥罡、九歌神降與無涯劍法，寶物修復庫納入巫墟新武技。",
+        "修正：心硯禪典獲取方式顯示代碼、商城包裹無法修理、玄機秘境儺面招式觸發自身內功減益、琴師《梧葉舞秋風》前曲異常。",
+        "修正：【太陰劍訣】裝備武技後架招特效顯示異常，以及【天姝咒】「凝千目」導致霸體異常。"
       ],
-      sourceNote: "改版公告 · v2.0.1.527 · 10月31日上線"
+      "sourceNote": "改版公告 · v2.0.1.527 · 10月31日上線"
     }
   },
- { id: "3547", date: "2025-08-21", titleEn: "Mountain and Sea Arcana: Wuxu sect and the Mysterious Secret Realm", type: "sect", summary: "Mountain and Sea Arcana adds Wuxu, a sect focused on short staves, concealed weapons, and Tai Chi Internal Skills (5 martial-art sets, 7 Internal Skills, reverse Bladder Meridian). The Bone-Eating Arcane Record story mode includes daily divination buffs and two world bosses (,). Mysterious Secret Realm is a cross-server preset-gear PvPvE extraction mode: register Mon–Sun 20:00–20:10, set initial gear/martial/Internal/mask before entry, loot crates and eliminate rivals, then extract for; masks grant effects and set martial/Internal slot limits, and participation requires Internal Skill points by tier (36/42/57/67/90/111). The update also adds ancient-score Star River Sword Code and opt-in Meridian Martial Transformation (“ ”) effects for 15 existing Jianghu sets.", keyChanges: ["Wuxu sect: 5 martial-art sets, 7 Tai Chi Internal Skills, reverse Bladder Meridian; Bone-Eating Arcane Record adds daily divination, 2 world bosses, and related rewards.", "Mysterious Secret Realm: cross-server preset-gear PvPvE loot/extract (Mon–Sun 20:00–20:10 signup), masks/slots, rewards, and -based Internal Skill point entry gates.", "New martial systems: Star River Sword Code and opt-in Meridian Martial Transformation for 15 Jianghu sets (enable/disable via NPC quests, once per day).", "Adjustments: specific Jianghu set “ ” effect additions (e.g., effects) and related balance tuning; task compatibility when equipped with / /; death removes and allows direct revive; various wind display optimizations.", "Fixes: long-axe use restriction, for -, companion bug, and other verified fixes. Extra source 3548 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3547", extraSources: [{ url: "https://9y.bfage.com/news/detail/3548", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · v2.0.1.524 · live Aug 22",
-    zh: {
-      title: "山海玄機：巫墟宗派與玄機秘境",
-      summary: "「山海玄機」新增巫墟宗派（短棍、暗器、太極內功，5套武學、7門內功、逆行足太陽筋經）。巫墟秘聞「蝕骨通玄錄」提供每日占星卜卦增益與兩隻世界首領（陰符子、建木寄生獸）。玄機秘境為跨服配裝平衡PvPvE掠奪撤離玩法：週一至週日20:00-20:10報名，入場前設定初始裝備/武學/內功/儺面，掠奪寶箱、擊敗試煉者並撤離獲玄機點；儺面影響特效與可裝備槽位，參與門檻依九陰志階段要求內功點數（36/42/57/67/90/111）。另新增古譜武學星河劍律，並為15套江湖武學加入可選「筋經蛻武」效果。",
-      keyChanges: [
-        "巫墟宗派：5套武學、7門太極內功、逆行足太陽筋經；蝕骨通玄錄含每日卜卦、兩隻世界首領與相關獎勵。",
-        "玄機秘境：跨服配裝平衡PvPvE掠奪撤離（週一至週日20:00-20:10報名），儺面/槽位設定、玄機點兌換獎勵、依九陰志內功點數門檻。",
-        "武學系統：新增古譜星河劍律；15套江湖武學新增可選筋經蛻武（NPC接取/移除，每日一次）。",
-        "調整：將軍行等套路筋經蛻武效果調整；裝備太極拳/撚花功/打狗八絕（古譜）武技仍可完成古譜演練；宗派戰重傷後可直接復活；風物志展示優化等。",
-        "修正：華山師門大會可用長斧套路、專用灌注丹無法灌注太玄鑲華劍譜-飛弦乘風、可幫助伴侶修煉會意功等已驗證問題。附加來源3548已列出但正文無法擷取。"
+  {
+    "id": "3547",
+    "date": "2025-08-21",
+    "titleEn": "Mountain and Sea Arcana: Wuxu sect and the Mysterious Secret Realm",
+    "type": "sect",
+    "summary": "Mountain and Sea Arcana introduces Wuxu, a sect built on short staves, hidden weapons and Tai Chi Internal Skills, with five martial-art sets, seven Internal Skills and its own meridian. It opens the Bone-Eating Arcane Record story mode with daily divination and two Wuxu world bosses, plus the Mysterious Secret Realm, a cross-server preset-gear PvPvE extraction mode. A large Meridian Transformation pass adds new effects to more than a dozen Jianghu sets, and expansion packs can now merge their durations.",
+    "keyChanges": [
+      "Wuxu joins as a new sect with five martial arts: Snake-Smear Chant (single sword and flute), Heavenly Maiden Curse (hidden weapon and pellet), Nine Yi Dark Charge, Nine Songs Divine Descent as the sect ultimate and Star Net Formula as the sect secret study.",
+      "Wuxu Internal Skills cover the first through sixth chapters plus Convergence: Nuo Mask Nine Turns, Silkworm Molt Art, Mystic Breath Art, Corpse Robe Classic, Wu Xian Classic, Wu Lei Tian Zhang and Wuxu Convergence.",
+      "New Wuxu meridian Foot-Taiyang Tendon Channel and its rare treasure Thunder God Vine; the sect's high-tier exchange shop sells Nine Yi Dark Charge technique books, and Wuxu members can also draw them from school technique packs.",
+      "Wuxu gains a scene waypoint at Cloud Staircase and a Wu-name feature earned from its guidance quest and shown only inside Wuxu scenes.",
+      "Jianghu Diligent Cultivation season 11 opens after the Aug 22 maintenance with the Night Ferry outfit for level 30 players who activated Incentive.",
+      "Bone-Eating Arcane Record is a new story mode under My Combat: follow the Wuxu mystery into the sect, finish chores and modes for revelation rewards, and cast a daily divination for buffs.",
+      "The mode adds Wuxu dance emotes, the free-hand move Ghost Play, and Wuxu world bosses Yin Fu Zi and Jianmu Parasite, whose kills drop rare items into the World Auction.",
+      "Mysterious Secret Realm is a cross-server balanced PvPvE mode: register daily from 20:00 to 20:10 after setting gear, martial arts, Internal Skills and mask, which cannot be changed once inside.",
+      "Inside, players defeat NPCs and open chests for better skills, Internal Skills, mask experience and points, or raid other challengers; extraction, defeat or the event ending pays Mystery Points for the mode shop.",
+      "Entry needs Internal Skill points of 36, 42, 57, 67 or 90 for the first through fifth Nine Yin records, and the preparation scene disables all skills.",
+      "Refinement achievement gift: refining weapons and gear accumulates whole-silver spend, and at the 13-ingot cap players can take one two-layer move bonus into the weapon case.",
+      "Other additions: the ancient manual Star River Sword Code arrives with page exchange at Jiming Post's ancient manual shop, and Ice-Brewed Fire Wine can switch moves into it.",
+      "Combat details gain right-click clearing, new costume short staff Thousand-Faced Shaman with two waist ornaments, and one-click outfit presets now cover Wuxu martial arts.",
+      "Meridian Transformation effects are added across many sets and only activate after consulting Wu Shaqi in the Wuxu Mountain Ghost Cavern (77,-124).",
+      "General's March, Yue Family Spearplay, Frost Proud Palm, Quicksand, Vajra Demon Chant Staff, Chaos Eight Schemes, Broad Martial Conquest Blade, Roaming Dragon Swordplay and Brahma Swordplay all receive new Meridian Transformation effects.",
+      "Sunrise Swordplay, Drunken Eight Immortals, Azure Pavilion's Cloud-Borrowing Moon Manual, Crimson Slaughter Solo Staff, Taixuan Inlaid Flower Sword and Soul-Binding Grapple are also covered.",
+      "Martial arts tuning: Shaolin Flower-Plucking Skill's Seize Void-Zen Heart loses its ground restriction, while Xingtian's Ganqi Secret Record loses its stun and Battle state until layer 10.",
+      "Expansion packs are renamed for clarity and can merge durations by dragging one onto another, including onto expired packs; tailors and artisans sell mergeable pack blueprints and the mall sells pickup-bound versions.",
+      "Other adjustments: ancient-manual drill quests stay completable while using Taiji Fist, Flower-Plucking Skill or Beggar's Eight Absolutes techniques, sect war clears serious-injury state, and guild pursuit caps scale with guild level from 10 to 50 players.",
+      "Fixes: the Huashan sect master tournament no longer allows long-axe sets, specialized infusion pills now infuse Taixuan's Flying String Rides Wind, and partners can no longer cultivate Convergence for each other.",
+      "Other: the True Martial Splendor Festival is entered from Cui Wen in Suzhou (344,772), and Wulin Contention's new season opens Aug 22 at 18:00."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3547",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3548",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · v2.0.1.524 · live Aug 22",
+    "zh": {
+      "title": "山海玄機",
+      "summary": "山海玄機新增宗派巫墟，以短棍、暗器與太極內功為核心，帶來五套武學、七門內功與足太陽經筋；同步開放蝕骨通玄錄劇情玩法（含每日占星卜卦與兩隻世界首領）及跨服平衡玩法玄機秘境。另為將軍行、岳家槍法、傲雪淩霜掌等十餘套江湖武學加入筋經蛻武效果，擴充包亦可合併有效期。",
+      "keyChanges": [
+        "新增宗派巫墟，武學包含【蛇塗吟】單劍與簫、【天姝咒】暗器彈丸、【九嶷冥罡】短棍、【九歌神降】鎮派短棍與【星羅訣】門派絕學。",
+        "巫墟內功涵蓋一內至六內與會意功：儺面九轉、蠶蛻功、玄息功、屍衣經、巫鹹經、巫雷天章與巫墟會意功，皆為太極屬性。",
+        "新增巫墟經脈足太陽經筋與奇珍雷公藤；宗派高階兌換商店可換九嶷冥罡武技書，巫墟成員使用門派武技包亦可開出。",
+        "巫墟新增雲中階梯落腳點與巫名功能，巫名經引導任務取得，僅在巫墟場景顯示。",
+        "「勤修江湖」第十一期於8月22日維護後開啟，30級並啟動激勵可領「夜渡滄溟」。",
+        "蝕骨通玄錄劇情玩法開放，可於「我的戰鬥」進入，跟隨巫墟秘聞進入巫墟，完成瑣事與玩法取得通玄見聞獎勵，並可每日占星卜卦獲得增益。",
+        "玩法新增巫墟舞蹈表情、散招【鬼戲】，以及巫墟世界首領陰符子與建木寄生獸，擊敗後稀有道具進入世界拍賣，歸屬以團隊傷害計算。",
+        "玄機秘境為跨服平衡玩法，每日20:00至20:10報名，報名前須設定裝備、武學、內功與面具，進入後不可更換。",
+        "秘境內可攻克江湖人士、拾取寶箱取得武學內功、面具經驗與積分，也可掠奪其他試煉者；撤離、被擊敗或活動結束依表現獲得玄機點兌換獎勵。",
+        "參與門檻依九陰志進度為內功點數36、42、57、67、90點；準備場景無法使用技能。",
+        "淬煉有成收納贈禮：淬煉武器裝備累積整銀，達13錠上限可自選一招二層加成收入武器匣，收納後清空累積。",
+        "其他新增：古譜武學【星河劍律】開放，雞鳴驛腰村古譜商店可換星河劍意書頁，玄冰碧火酒可將武學轉為此套路。",
+        "戰鬥詳細資訊新增右鍵清除；新增風物志短棍千相神巫、腰飾綴彩銀翎佩與銅魈覆面墜；一鍵換裝支援巫墟武學。",
+        "新增筋經蛻武效果，須至巫墟山鬼地窟向巫莎琪（77,-124）接取任務取得效果後方可生效。",
+        "將軍行、岳家槍法、傲雪淩霜掌、流沙、金剛魔吟杵、亂勢八謀、廣武征霸刀、游龍劍法、梵行劍法等套路招式獲得筋經蛻武新效果。",
+        "旭日劍法、醉八仙、青衣閣留雲借月笈、赤煞獨武棍、太玄鑲華劍與纏魂擒拿手亦同步加入筋經蛻武效果。",
+        "武學調整：少林撚花功「擒空-禪心」移除地面限制；刑天干戚秘錄「驚天帝」移除眩暈並增冷却、「棄斷顱」不再獲得百戰狀態，修煉至10層恢復。",
+        "擴充包統一命名並可合併有效期，同名綁定擴充包可拖放疊加，已使用或失效的亦可疊加；裁縫與巧匠出售可合併圖紙，商城上架拾取綁定版本。",
+        "其他調整：裝備太極拳、撚花功、打狗八絕古譜武技仍可完成古譜演練；宗派戰重傷後取消重傷狀態可直接復活；幫會追擊人數上限依幫會等級為10至50人。",
+        "修正：華山師門大會不可再使用長斧套路，龍虎易筋丹等專用丹藥可灌注【太玄鑲華劍譜】「飛弦乘風」，並修復可幫伴侶修煉會意功的問題。",
+        "其他：可從蘇州崔文（344,772）進入風華鎮參與真武風華節；武林爭鋒新賽季8月22日18點開啟。"
       ],
-      sourceNote: "改版公告 · v2.0.1.524 · 8月22日上線"
+      "sourceNote": "改版公告 · v2.0.1.524 · 8月22日上線"
     }
   },
- { id: "3505", date: "2025-06-25", titleEn: "Together in Chivalrous Shadow: companions and tournament expansion", type: "systems", summary: "Together in Chivalrous Shadow replaces master-disciple with Companion Travel: pair in Suzhou, build shared journey progress, track partner with a token, and exchange fragments to raise martial-arts cultivation caps. Mirage Mirrorscape adds a two-player ladder, endless mode after stage 60, four new artifacts, and card changes. Chivalrous Path Encounter expands from test to a fuller mode with objectives, shop, rankings, and a championship. Mounts move into a unified collection interface with Riding Mastery. The patch also rehomes several sect move pages, adjusts acquisition text, and includes QoL/fixes.", keyChanges: ["Companion Travel: replaces master-disciple; shared journey progress, partner tracking, and cultivation-fragment exchange.", "Mirage Mirrorscape: 2-player challenge/ranking, endless mode after stage 60, 4 new artifacts, card adjustments.", "Chivalrous Path Encounter: objectives, shop, rankings, and championship (test → fuller mode).", "Mounts/UI: unified mount collection interface and Riding Mastery skill.", "Adjustments/fixes: moved / / pages to (removed from high-tier shop); updated / acquisition descriptions; bound blood-mei darts auto to storage. Fixes include compensation not activated cross-server, hidden-sect entry text, typo. Other: renamed →. Extra source 3509 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3505", extraSources: [{ url: "https://9y.bfage.com/news/detail/3509", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Jun 27",
-    zh: {
-      title: "俠影同舟：結伴同行與錦標賽擴充",
-      summary: "「俠影同舟」以結伴同行取代師徒玩法：可於蘇州結伴、累積歷程值、以信感應同伴位置並兌換殘篇提升武學參悟上限。萬影鏡天新增雙人挑戰/排行榜、60關後無盡模式、四件新神器與卡牌調整。俠路相逢由測試擴充為含戰鬥目標、商店、排行榜與錦標賽的完整玩法。坐騎整合至新收藏介面並新增騎術精通。同時包含武學書頁兌換調整、描述更新與修正。",
-      keyChanges: [
-        "結伴同行：取代師徒玩法，新增歷程獎勵、同伴感應與參悟殘篇兌換。",
-        "萬影鏡天：雙人挑戰/排行榜、60關後無盡模式、四件新神器與卡牌調整。",
-        "俠路相逢：新增戰鬥目標、商店、排行榜與錦標賽。",
-        "坐騎/介面：坐騎整合至收藏介面，新增騎術精通。",
-        "調整/修正：傾柯衛足/伏暉/搬山書頁改由傳功長老兌換並移除高階兌換商店對應項；更新雪齋劍法/陪風刀法武技獲取描述；綁定血梅鏢道具自動收入保管箱。修正蜃境集結陰陽蹺脈補償跨服未啟動、隱世門派入門文字、春秋天遠訣虛無縹緲錯字。其他：絕世風物誌單劍北冥之寒更名寒影風蕭。附加來源3509已列出但正文無法擷取。"
+  {
+    "id": "3505",
+    "date": "2025-06-25",
+    "titleEn": "Together in Chivalrous Shadow: companions and tournament expansion",
+    "type": "systems",
+    "summary": "Together in Chivalrous Shadow retires the master-disciple system and replaces it with Companion Travel: pairs meet in Suzhou, build shared journey progress and redeem rewards. Mirage Mirrorscape starts a new season with a two-player challenge ladder, an endless mode past stage 60, four new artifacts and reworked cards. Wandering Path Encounter adds objectives, a shop, leaderboards, a tournament and season move bonuses, while mounts move to a new collection system with durations and presets.",
+    "keyChanges": [
+      "The master-disciple system closes and related Jianghu Assistance content is removed, so players should redeem disciple rewards promptly; Companion Travel replaces it.",
+      "Notables can team up at Suzhou (1041,874) with the wanderer Xiaoyao Ke, open the panel from My Jianghu, and accumulate Journey points to unlock rewards.",
+      "Claimed companion rewards are marked; re-pairing resets Journey progress, and rewards already claimed convert into 150 Memory Bamboo Slips when reached again.",
+      "Mirage Mirrorscape adds a two-player challenge mode with its own speedrun leaderboard, where duo scores count only for the duo ranking.",
+      "An endless mode opens after clearing stage 60, though speedrun points stop accruing from stage clears; four new artifacts replace the old ones and several new card effects arrive.",
+      "The Meditation mode is reworked and its talents reset, with a 10,000-point cap and 1000 base points granted on login; boss card effects can now be deleted.",
+      "New costumes: single sword Crimson Night Silver Wave, and the Fortune Drum and Peace Drum back ornaments, sold in the mall after maintenance.",
+      "Move-page exchanges for Joyful Sect's Bone-Eroding Heart Piercer, Mingjiao's Wisdom King Shadow Blade, Shaolin's Flower-Plucking Skill, Wudang's Supreme Goodness Water Sword and Xingtian's Ganqi Secret Record move from the high-tier shop to the transmission elders.",
+      "Wandering Path Encounter selects season martial arts with a three-layer move bonus that requires the weapon case to be unlocked.",
+      "Wandering Path Encounter adds battle objectives, a shop, a leaderboard and a tournament; objectives pay Hero Points for the shop, which do not reset between seasons but have a storage cap.",
+      "The test-season tournament opens July 1 at 20:00, leaderboards pay monthly on the 1st at 00:05 (ranks 1-4 get 200 Wash Tickets, 5-10 get 15), and the top four earn the Broken Wave Marrow Gold sword costume for 30 or 15 days.",
+      "Qualifiers and tournaments now allow martial art parry moves during the preparation phase.",
+      "Test martial arts receive their new effects in Wandering Path Encounter first, including Taixuan's Flying String Rides Wind, Brahma's Long Whistle Across Mountains, Flowing Sand's Thick Accumulation-Red Earth and Yue Family's Cold Gold Night Song.",
+      "Mounts are collected through a new system in Character Attributes: using a horse whistle records the mount and adds duration, and the first summon each day deducts one day.",
+      "The mount panel lets players check owned mounts and mount costumes; the Riding Mastery skill summons a random checked mount, learned from the novice quest or bought from martial school masters.",
+      "Other adjustments: Snow Studio Swordplay and Accompany Wind Blade acquisition text now points to the forbidden-zone mall, Hidden King Peak and Yin-Yang Inverted Palace, and bound Blood Plum Darts auto-deposit into storage.",
+      "Storage stacks for some items rise from 99,999 to 999,999, the Jinling eclipse token icon changes, and forbidden-zone shop profession packs are adjusted.",
+      "Fixes: the Mirage assembly compensation for the Yin-Yang Heel Meridian now activates after entering cross-server, and the hidden-sect entry text in the sect preview was corrected.",
+      "Fixes: a typo in Spring-Autumn Far Journey's Ethereal move, Mirage Mirrorscape errors, missing Jianghu Assistance story points from quick mission completion (granted retroactively), and incomplete marriage dates in the marriage panel.",
+      "Other: the peerless costume single sword North Sea Cold is renamed Cold Shadow Wind Whistle."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3505",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3509",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Jun 27",
+    "zh": {
+      "title": "俠影同舟",
+      "summary": "俠影同舟關閉師徒玩法並以「結伴同行」取代：江湖名俊可組隊至蘇州與逍遙客結伴，累積歷程值解鎖獎勵。萬影鏡天新賽季加入雙人挑戰與競速榜、60關後無盡模式、4個新神器與卡牌調整；俠路相逢新增戰鬥目標、商店、排行榜、錦標賽與賽季武學加成；坐騎改為收錄制並可按天扣除時效。",
+      "keyChanges": [
+        "師徒玩法關閉，江湖助力中師徒相關內容移除，請盡快兌換師徒獎勵；結伴同行正式取代師徒系統。",
+        "江湖名俊可組隊至蘇州（1041,874）找逍遙客結伴，於「我的江湖」開啟介面，累積歷程值解鎖獎勵。",
+        "已領取的結伴獎勵會標記；解除後重新結伴需重累歷程值，再次達到已領取獎勵時改為150點記憶竹簡。",
+        "萬影鏡天新增雙人挑戰模式與雙人競速排行榜，雙人積分僅計入雙人競速排名。",
+        "通過第60關後開放無盡模式，通關不再累積競速積分；新增4個神器替換舊神器，並新增多種卡牌效果、調整舊卡牌。",
+        "攝念玩法調整並重置天賦，攝念點上限改為1萬，上線可獲1000點基礎攝念點；新增BOSS卡牌效果刪除功能。",
+        "新增風物志單劍「絳夜銀瀾」與背飾「招福鼓」、「平安鼓」，維護後上架商城。",
+        "極樂蝕骨摧心掌「傾柯衛足」、明教明王斷影刀「伏暉」、少林撚花功「搬山」、武當上善若水劍「夢回首」、刑天干戚秘錄「定太平」書頁兌換移至傳功長老。",
+        "俠路相逢選擇賽季武學進入對戰可獲所選套路三層招式加成，需開啟武器匣後生效。",
+        "俠路相逢新增戰鬥目標、玩法商店、排行榜與錦標賽；完成目標得俠客點兌換商店道具，俠客點不隨賽季清除但有儲存上限。",
+        "測試賽季錦標賽7月1日20:00開啟；排行榜每月1日00:05發獎，1-4名200張浣洗券、5-10名15張，前四名另得「斷浪髓金」單劍30天或15天。",
+        "海選賽與錦標賽準備期現在可以使用武學架招。",
+        "測試套路新效果先在俠路相逢生效，包括太玄鑲華劍「飛弦乘風」、梵行劍法「長嘯山海」、流沙「厚積薄發-赤地」與岳家槍法「寒金鳴夜-精忠」。",
+        "坐騎改為收錄制：使用馬哨收錄坐騎並增加時效，每日首次召喚扣1天時效，當日再次召喚不扣。",
+        "新版人物屬性-坐騎介面可勾選已收錄坐騎與坐騎類風物志，騎術精通技能會召喚已勾選且有時效的坐騎，可從新手任務或各地武館師傅取得。",
+        "其他調整：雪齋劍法與陪風刀法武技獲取途徑改為禁地商城、隱王峰、陰陽顛倒宮；綁定血梅鏢自動收入保管箱。",
+        "保管箱部分道具堆疊上限由99999提升至999999，金陵日食兌換憑證圖示調整，禁地商店生活職業禮包調整。",
+        "修正：蜃境集結實力補償勾選陰陽蹺脈但跨服後未啟動，以及門派預覽介面隱世門派入門條件描述。",
+        "修正：春秋天遠訣「虛無縹緲」描述錯字、萬影鏡天報錯、使命任務快速完成未獲江湖助力劇情值（更新後補發）、我的姻緣結婚時間顯示不全。",
+        "其他：絕世風物誌單劍「北冥之寒」更名為「寒影風蕭」。"
       ],
-      sourceNote: "改版公告 · 6月27日上線"
+      "sourceNote": "改版公告 · 6月27日上線"
     }
   },
- { id: "3468", date: "2025-05-07", titleEn: "Chivalrous Path Encounter: cross-server duels and Mirage season two", type: "mode", summary: "Chivalrous Path Encounter launches a 1v1 cross-server ladder with stat balancing and progress-based brackets: monthly open qualifiers feed a knockout championship for the top 32 (test period had daily attempt limits and no seasonal shop). Mirage Challenge Season 2 adds Hidden Dragon Phantom Village, Thousand Gu Armguard growth with five set-effect paths, and a season reward reset. Mirror-Flower-Moon Saber and Heavenly Vault Sword Art join Jianghu art shops. The patch also includes martial adjustments and community/QoL fixes.", keyChanges: ["Chivalrous Path Encounter (1v1): stat balancing by progress, monthly qualifiers → top 32 knockout championship (test: daily limits, no seasonal shop).", "Mirage Challenge S2: Hidden Dragon Phantom Village, Thousand Gu Armguard with 5 set-effect paths, season reward reset.", "New Jianghu arts: Mirror-Flower-Moon Saber and Heavenly Vault Sword Art.", "Adjustments/fixes: (/ /); shows sect position titles; distinguish breakthrough / icons; stall sales over silver cap mailed with tax. Fixes include animation skip after watched, relog model stuck, bag-full task submit interruption."], sourceUrl: "https://9y.bfage.com/news/detail/3468", sourceNote: "Update notice · live May 9",
-    zh: {
-      title: "俠路相逢：跨服一對一與蜃境第二季",
-      summary: "「俠路相逢」新增跨服一對一競技玩法，依進度分組並平衡數值：每月海選賽取得資格，前32名次月進行淘汰賽錦標賽（測試期每日次數限制、未開放賽季商店）。蜃境挑戰第二季新增隱龍詭村副本、千蠱臂鎧五種套裝效果與獎勵重置。鏡花水月刀、天穹劍法加入江湖武學商店。另含武學調整與社群/便利修正。",
-      keyChanges: [
-        "俠路相逢一對一：依進度分組數值平衡，每月海選賽→前32強淘汰賽（測試：每日次數限制、無賽季商店）。",
-        "蜃境挑戰第二季：隱龍詭村、千蠱臂鎧五種套裝效果、獎勵重置。",
-        "新增江湖武學：鏡花水月刀、天穹劍法。",
-        "調整/修正：將軍行大君制六合/戰馬若龍虎/登高望天山新增效果；宗派頻道顯示門派職位稱號；區分內功突破要訣/秘訣圖示；擺攤售出超出可攜帶整銀將郵寄並收稅。修正陰陽顛倒宮已觀看動畫無法跳過、沙海護航重登卡模型、背包滿提交任務中斷等。"
+  {
+    "id": "3468",
+    "date": "2025-05-07",
+    "titleEn": "Chivalrous Path Encounter: cross-server duels and Mirage season two",
+    "type": "mode",
+    "summary": "Chivalrous Path Encounter launches as a 1v1 cross-server ladder grouped by Nine Yin record progress, with balanced Internal levels and meridians: monthly qualifiers feed a 32-player knockout championship, and the test period caps daily attempts at 100 while withholding the season shop. Mirage Challenge season 2 adds Hidden Dragon Phantom Village and the Thousand Gu Armguard growth system with five set paths. Mirror Flower Water Moon Blade and Sky Vault Swordplay debut, and a wide martial arts pass previews new move effects in the duel mode.",
+    "keyChanges": [
+      "Jianghu Diligent Cultivation season 10 opens after the May 9 maintenance with the Frost Porcelain Vermilion Rainbow outfit, while season 8's Purple Cloud Gilded Robe moves to the mall.",
+      "Mirage Challenge adds Hidden Dragon Phantom Village, and its growth mode becomes the Thousand Gu Armguard with 5 set effects covering damage, recovery, mitigation and support, activated by ornaments earned in the mode.",
+      "The Mirage assembly interface adds Go to Mirage and Leave Team buttons, a prompt when the team is full that offers immediate travel, and an automatic assembly chat channel replacing the old chat button.",
+      "Chivalrous Path Encounter opens from My Combat as a 1v1 cross-server ladder grouped by server Nine Yin record progress, balancing Internal levels and meridian cycles so players meet similar opponents.",
+      "Qualifiers run from the 2nd to the end of each month with ongoing matchmaking and score rewards, and the top 32 per group enter a knockout championship on the 1st of the next month.",
+      "During the test period daily attempts are capped at 100, season quests and the exchange shop stay closed, and the June 1 championship phase does not run.",
+      "New costumes: the Hidden Spring Waterskin waist ornament and the Fox Trick mask; new Jianghu ultimate arts Mirror Flower Water Moon Blade and Sky Vault Swordplay arrive through the Wulin Contention and Wandering Path shops.",
+      "Refinement, inscription and treasure skill refinement support both new sword sets, and Zhou Yixian (Suzhou 320,732) adds rare-item vouchers traded from any two identical rare items, expiring monthly.",
+      "General merchants exchange normal arrows for hidden-appearance Hidden Feather Arrows, and the Conquer Jianghu mode starts a new season with reset rewards.",
+      "General's March: Great Lord Rules the Six Directions and Sword Dance Leaps Like Lightning reach 15 m after applying Disarm and Abandon, Steed Like Dragon-Tiger extends Dragon Majesty to 15 seconds and adds a 3-second disarm, and Rising Heights gains 1 second of yellow super armor when used airborne.",
+      "Yue Family Spearplay: Rustling Rain Rest becomes a ranged single-target move that knocks down airborne unparried targets with a 10-second recovery, while Relentless Advance-Devoted can be used 4 times in a row with knock-up from the second use.",
+      "Cold Gold Night Song-Devoted becomes a ranged single-target move boosted by melee power that stuns unparried targets and consumes Devotion for brief yellow super armor; Wrath Bristles lets Relentless Advance or Long River Sunset follow without recovery; Heroic Zeal grants extra Devotion on a parry.",
+      "Frost Proud Palm: Standing in Snow lowers healing by up to 100, Falling Snow Freezes knocks back enemies 2 m on startup and 5 m on recovery, and Snow Fetus Plum Bone cleanses movement limits for up to 3 allies and the caster for 7 seconds.",
+      "Frost Proud Palm continues: Wild Goose Treads Snow has a clearer description, Snow Sea Ice Mountain becomes a 6 m area with per-hit stuns and a final knockback, and Clouds Rise Snow Flies becomes a ranged pull that gains 5 m of range when used airborne.",
+      "Quicksand: Earth-Splitting Quake is usable in the air and stomps unparried targets into the ground for 2 seconds, Thick Accumulation-Red Earth is single-target with 3 m more range and an 8-second recovery, and Sand Gull Skims Waves disarms for 3 seconds instead of paralyzing.",
+      "Vajra Demon Chant Staff: Vengeful Wind knocks down instead of up, Pure Harmony leaves a Demon Shadow for 10 seconds, Heavenly Demon Wave dashes 15 m with 1 second of untargetability, and Wandering Chant becomes untargetable.",
+      "Chaos Eight Schemes, Broad Martial Conquest Blade and Roaming Dragon Swordplay gain their new effects, including a 4-stack Tendon Sever for the conquest blade and manual yellow super armor for Roaming Dragon.",
+      "Brahma Swordplay, Sunrise Swordplay, Drunken Eight Immortals, Azure Pavilion's Cloud-Borrowing Moon Manual, Crimson Slaughter Solo Staff, Taixuan Inlaid Flower Sword and Soul-Binding Grapple also receive new move effects.",
+      "Other martial arts: Dragon-Subduing Palm (Peerless) and Sacred Plum Secret (Ancient) raise lock-on priority at layer 10, while Xingtian's Ganqi Secret Record loses its stun and Battle state below layer 10 and returns at layer 6 in stages from May 9.",
+      "Other adjustments: the sect channel shows sect ranks, breakthrough manual icons are differentiated, stall sales above the silver carry cap are mailed with tax applied, and banner construction dialogue is removed with a 1-second cooldown.",
+      "Fixes: the Yin-Yang Inverted Palace cutscene can be skipped after first viewing, mounted characters no longer get stuck on a second login during Sand Sea Escort, and submitting quests with a full bag no longer interrupts them.",
+      "Fixes: Sky's End Pavilion trial time text, and the Golden Crow Island meteor quest now grants Red Crystal value."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3468",
+    "sourceNote": "Update notice · live May 9",
+    "zh": {
+      "title": "俠路相逢",
+      "summary": "俠路相逢正式開放1對1跨服競技，依九陰志進度分組並平衡內功等級與經脈周天，每月海選後由各組前32名晉級錦標賽；測試期每日上限100次，暫不開放賽季任務、商店與6月錦標賽。蜃境挑戰第二賽季新增隱龍詭村，成長玩法改為千蠱臂鎧並提供五種套裝特效；同時新增鏡花水月刀、天穹劍法與大量武學招式調整。",
+      "keyChanges": [
+        "「勤修江湖」第十期於5月9日維護後開啟，30級並啟動激勵可領「霜瓷朱霓」；第八期「紫雲鎏霞衫」上架商城。",
+        "蜃境挑戰新增隱龍詭村，成長玩法改為千蠱臂鎧，具5種套裝特效分別對應傷害、回復、減傷與輔助，以完成蜃境取得的紋飾啟動。",
+        "蜃境集結介面新增「前往蜃境」、「退出隊伍」按鈕，隊伍滿時提示並可選擇即刻前往，集結後自動新增專屬聊天頻道。",
+        "俠路相逢為1對1跨服競技，依九陰志進度分組並平衡內功等級、經脈周天，可從「我的戰鬥」進入。",
+        "海選賽為每月2日至月末，系統兩兩匹配、勝場累積排位積分；各組前32名於次月1日進行淘汰賽爭奪賽季獎勵。",
+        "測試期間每日參與次數上限100次，暫不開放賽季任務與兌換商店，亦不開啟6月1日錦標賽階段。",
+        "新增風物志腰飾藏泉水囊與面具狐譎；新增江湖絕技【鏡花水月刀】、【天穹劍法】，分別由武林爭鋒與俠路相逢玩法商店兌換。",
+        "淬煉、銘兵、寶物技能洗煉支援兩套新絕技；周逸仙（蘇州320,732）新增奇珍兌換券，可用任兩件相同奇珍兌換，月底過期。",
+        "雜貨商可用普通箭矢兌換隱藏外觀的隱翎箭矢；征戰江湖開啟新賽季並重置賽季獎勵。",
+        "將軍行：大君制六合與劍舞躍遊電在附加棄甲投戈後5秒內射程變15米；戰馬若龍虎龍威延長至15秒並附加繳械3秒；登高望天山空中釋放多1秒黃霸體。",
+        "岳家槍法：瀟瀟雨歇改為遠程單體可擊落空中未招架目標、調息10秒；長驅河洛-精忠可連用4次，第2次起附帶擊飛。",
+        "寒金鳴夜-精忠改為遠程單體並受近身威力加成、可直接擊暈未招架目標、每擊消耗精忠獲得短暫黃霸體；怒髮衝冠可接長驅河洛或長河落日；壯懷激烈招架成功額外獲得精忠。",
+        "傲雪淩霜掌：立雪求道降低目標氣血恢復最多100點，落雪凝霜起手震飛2米、收招震飛5米，雪胎梅骨可為最多3名隊友及自身解除並7秒免疫移動限制。",
+        "傲雪淩霜掌續：飛鴻踏雪描述更清晰，雪海冰山範圍改6米並逐擊擊暈、末擊震飛，雲起雪飛改為遠程單體可拉近目標、空中釋放範圍加5米。",
+        "流沙：裂地震可空中使用並將未招架目標踩入土中2秒；厚積薄發-赤地改單體、射程加3米、調息8秒；沙鷗掠波改為繳械3秒。",
+        "金剛魔吟杵：淩叱風改擊倒，清淨和留下存在10秒的魔影，天魔波衝刺15米並1秒不可選中，歸凡吟釋放期間不可選中。",
+        "亂勢八謀、廣武征霸刀與游龍劍法獲得新效果，其中廣武征霸刀的斷筋可疊4層，游龍劍法黃霸體改為手動釋放。",
+        "梵行劍法、旭日劍法、醉八仙、青衣閣留雲借月笈、赤煞獨武棍、太玄鑲華劍與纏魂擒拿手同步獲得新招式效果。",
+        "其他武學：降龍掌法（絕世）與聖梅秘訣（古譜）10層後提高鎖定優先級；刑天干戚秘錄10層以下移除眩暈與百戰狀態，5月9日起修煉至6層分段恢復。",
+        "其他調整：宗派頻道顯示門派職位稱號，突破要訣圖示區分，擺攤貨款超過攜帶上限改以郵件寄送並扣官稅，建造王旗移除對話並增加1秒冷卻。",
+        "修正：陰陽顛倒宮動畫看過後可跳過，沙海護航騎乘狀態二次登入卡模型，背包滿時提交任務導致任務中斷。",
+        "修正：天涯海閣海閣試煉開啟時間描述錯誤，金烏島摧毀隕石任務獎勵未給赤晶值。"
       ],
-      sourceNote: "改版公告 · 5月9日上線"
+      "sourceNote": "改版公告 · 5月9日上線"
     }
   },
- { id: "3381", date: "2024-12-25", titleEn: "Red Heart, Chivalrous Spirit: Mirage Challenge and bone refinement", type: "progression", summary: "Red Heart, Chivalrous Spirit rebuilds Challenge Forbidden Zones as Mirage Challenge: tiered cross-server instances with matchmaking, scoring, a gathering hub, and seasonal buffs. Marrow Washing and Bone Refining add 7 bone-bead slots and 7 attributes; second-grade jade equipment, Equipment Case, and Illustrated Manual Binding turn jade set bonuses into permanent per-move stars. Twelve reverse-meridian effects require 216 cycles plus a specific 81-layer hidden Internal Skill. Five preview martial-art reworks go live. The patch also adjusts auctions, adds effect, and includes fixes.", keyChanges: ["Mirage Challenge: tiered cross-server instances replacing Challenge Forbidden Zones (matchmaking, scoring, hub, seasonal buffs).", "Marrow Washing/Bone Refining: 7 bone-bead slots, 7 attributes, new enhancements.", "Jade/progression: second-grade jade equipment, Equipment Case, Illustrated Manual Binding (jade set bonuses become permanent move stars).", "Reverse meridians: 12 extra effects require 216 cycles and a specific 81-layer hidden Internal Skill.", "Other: 5 preview martial reworks live; auction last-minute extension/min-bid rules and anonymous auction display; effect +32 and lower costs; expires end of month (pre-update items unchanged); forget-move 200. Fixes include weapon-switch keeping old bonus, damage type, revive UI. / time windows added. Extra source 3382 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3381", extraSources: [{ url: "https://9y.bfage.com/news/detail/3382", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Dec 27",
-    zh: {
-      title: "赤心俠骨：蜃境挑戰與洗髓煉骨",
-      summary: "「赤心俠骨」將挑戰禁地重構為蜃境挑戰：分層跨服副本、配對、評分、集結樞紐與賽季增益。洗髓煉骨新增七個骨珠孔與七種屬相；二品玉裝、裝備匣與圖解本裝訂將玉裝套裝加成轉為永久招式星數。12種逆脈額外效果需216周天並搭配指定81層隱世內功。五套預告武學改動正式實裝。另調整競拍規則、增加效果武技槽並含修正。",
-      keyChanges: [
-        "蜃境挑戰：取代挑戰禁地的分層跨服副本（配對、評分、集結與賽季增益）。",
-        "洗髓煉骨：七孔骨珠、七屬相與強化系統。",
-        "玉裝/養成：二品玉裝、裝備匣、圖解本裝訂（玉裝套裝加成轉為永久招式星數）。",
-        "逆脈：12種額外效果需216周天與指定81層隱世內功。",
-        "其他：五套預告武學實裝；競拍最後1分鐘延長/最低加價規則與匿名競拍；效果武技槽+32並大幅降低武技點消耗；翡翠娃娃淬煉券調整為月底過期（更新前已獲得不變）；淡忘招式修為200。修正換武器保留舊加成、圖解效果回生傷害類型、天勢逆境復活介面等。新增福利寶箱/赤心俠骨贈禮時間窗口。附加來源3382已列出但正文無法擷取。"
+  {
+    "id": "3381",
+    "date": "2024-12-25",
+    "titleEn": "Red Heart, Chivalrous Spirit: Mirage Challenge and bone refinement",
+    "type": "progression",
+    "summary": "Red Heart, Chivalrous Spirit rebuilds the Challenge Forbidden Zones into Mirage Challenge: tiered cross-server runs with scoring, timed layers, season buffs and an assembly hub. Marrow Washing and Bone Refining adds 7 bone-bead slots and 7 aspects, while grade-2 jade equipment, the Equipment Case and Illustrated Manual Binding turn jade set bonuses into permanent per-move stars. Twelve reverse meridians gain extra effects, the World Auction adds anonymous bidding and anti-snipe rules, and most sect daily quests are streamlined.",
+    "keyChanges": [
+      "Jianghu Diligent Cultivation season 9 opens after the Dec 27 maintenance with the Abyssal Battle Spirit outfit for level 30 players who activated Incentive.",
+      "Twelve reverse meridians gain extra effects at 216 cycles with the matching Internal Skill at layer 81, such as Yangming Large Intestine restoring 20 parry stamina per second and Foot-Shaoyin Kidney raising the parry stamina cap by 3500.",
+      "Challenge Forbidden Zones are renamed Mirage Challenge and layered by difficulty, with stronger monsters and more Feng Shui the deeper players go; timed clears unlock higher layers.",
+      "Mirage Challenge is entered cross-server through Mirage Assembly, scores each zone separately, and grants season buffs for clearing a zone's layer-10 timed challenge, up to 6 stacks that apply everywhere.",
+      "Season 1 is a carnival season: extra drops scale with layer difficulty up to 10 items until Apr 30, 2025, and reaching 10,000 total score mails all season cosmetic rewards, with everything but the title deferred to season 2.",
+      "Marrow Washing and Bone Refining opens under My Combat: clearing Mirage Challenge yields bone beads and materials, and 7 beads can be active at once across two sets, Bone Bead-Quench and Bone Bead-Chime.",
+      "Bone beads come in 7 aspects (Return to Void, Green Bamboo, Mystic Poison, Open Heaven, Star Sink, Cloud Sea and Forged Bone) that empower matching forbidden-zone martial arts, with Forged Bone applying to every set.",
+      "Beads can be strengthened 12 times with bone-refining shards and 9 times with spirit liquids, dismantling returns shards and liquids, and 10 stone milk exchange for any bead slot.",
+      "Grade-2 jade equipment drops from Mirage Challenge clears up to 10 Spirit Jade points a week and dismantles into shard points; it cannot be refined or have attributes reset, and none of its slots carry move bonuses.",
+      "The Equipment Case stores jade gear with move-power bonuses on head, bracers, leggings and weapon: the item disappears permanently and each star adds 10% move power, capped at 30% per move, with +10% items excluded.",
+      "Illustrated Manual Binding at Scholar disciples or Liu Xile in Suzhou (317,733) merges manuals of the same set with different move bonuses into one all-set manual while keeping other stats and the child manuals; it charges a per-set fee, with the first use free except for ancient-manual or higher martial arts.",
+      "World Auction now extends the timer by 1 minute on late bids with minimum increments of 5% and 50 taels, and anonymous bidding hides bidder and winner names unless the player is the bidder or winner.",
+      "Peak Masters' Poison King, Three-Claw Snow Ape, Fire Qilin and Blaze Qilin now appear after Splendid Rivers and Mountains opens, and Heavenly Adversity entry requires that record plus 51 Internal points.",
+      "School updates add moves and technique synergies for Jinyiwei Blood Slaughter, Joyful Bone-Eroding Heart Piercer, Xingtian Ganqi Secret Record, Shaolin Flower-Plucking Skill, Beggar Lotus Palm, Mingjiao Wisdom King Shadow Blade, Wudang Supreme Goodness Water Sword, Tangmen King's Judgment and Emei Parting Thrust.",
+      "Other martial arts: Tianshan Swordplay gains 10% base yellow damage at layer 10, free-hand Seal Strategy and Ten Thousand Silence gain hit rate, and wrist guards support Dragon-Subduing Palm (Peerless) refinement and inscription.",
+      "Desert Wind Waves: Sand Sea Escort adds power and fame requirements, and servers that have not finished Demon Traces Emerge lose ancient-manual fragments and half their Internal Skill fragments from the mode.",
+      "Home and guild quality of life: cottages, wooden, brick and stone houses gain Feng Shui effects, maids get 30- and 90-day terms, and cushion and hug-bear meditation effects now stack.",
+      "Wulin Contention season 3 runs Dec 27 to Feb 28, disabling last season's reverse-meridian and penetration effects, closing school duels, and changing Jianghu Sword Forum ranks, bans and rewards to Martial Essence points.",
+      "Sect trials, the Dressing Pavilion, faction one-click joining and a long list of sect daily quests (Xu Family Village, Golden Needle Shen, Beast Manor, Flower Palace, First Pavilion, Rootless Sect, Tianlun Temple and Azure Pavilion) are simplified, with many tasks now payable through the Busy Hero fee.",
+      "Fixes: switching weapons mid-move kept the old weapon bonus, Resurrection illustration damage type, Heavenly Adversity revive UI, tournament rewards, Vast Sea Treasure Hunt ancients not auto-used or deleted, and the Hundred Families Robe with Vermilion single sword idle model.",
+      "The welfare chest event grants the Red Heart Chivalrous Spirit gift at 30 and 60 minutes online, with packs openable from 21:10 to 23:30."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3381",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3382",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Dec 27",
+    "zh": {
+      "title": "赤心俠骨",
+      "summary": "赤心俠骨將挑戰禁地重塑為蜃境挑戰：跨服分層、限時解鎖、挑戰評分、賽季增益與蜃境集結，並開放洗髓煉骨，可同時啟動7顆骨珠、區分7種屬相。另新增二品玉裝、裝備匣與圖解本裝訂，讓玉裝招式加成永久化；十二條逆脈獲得額外效果，世界競拍加入匿名與延時規則，各門派日常玩法亦大幅簡化。",
+      "keyChanges": [
+        "「勤修江湖」第九期於12月27日維護後開啟，30級並啟動激勵可領「蒼淵戰意」。",
+        "十二條逆脈在216周天且對應內功達81層後獲得額外效果，例如手陽明大腸經逆行每秒回復20點招架耐力，足少陰腎經逆行提高招架耐力上限3500點。",
+        "挑戰禁地更名蜃境挑戰，依難度分層，層數越高怪物越強、風水越多，完成限時挑戰可解鎖更高層數。",
+        "蜃境挑戰經蜃境集結跨服進入，每個禁地單獨計分，通關限時第10層可獲賽季增益，最多6層且全場景生效。",
+        "第一賽季為狂歡賽季：額外掉落依層數提升、最多10件，至2025年4月30日；總評分達10000將以郵件發放全部賽季外觀獎勵（稱號除外順延至第二賽季）。",
+        "洗髓煉骨於「我的戰鬥」開放：通關蜃境挑戰獲得骨珠與寶材，可同時啟動7顆骨珠，分為骨珠-淬與骨珠-鳴兩套。",
+        "骨珠分7種屬相：還空、青筠、玄毒、開天、星沉、雲海、鍛骨，分別強化對應禁地武學，鍛骨適用所有武學。",
+        "骨珠可用煉骨碎片強化12次、靈液靈漿靈髓淬髓9次，分解返還碎片與靈液，10份石乳可至石乳寶庫兌換任意部位骨珠。",
+        "蜃境挑戰通關可獲「靈玉-二品」，每週上限10點，可分解為碎玉點兌換指定部位二品玉裝；二品玉裝不可精煉、不可重置屬性，開光亦無招式加成。",
+        "裝備匣可收納帶招式威力加成的頭、護腕、綁腿與武器玉裝，裝備永久消失，每顆星代表威力+1成，每招最多+3成，+1成的招式無法收納。",
+        "圖解本裝訂可於各主城書生徒弟或蘇州劉喜樂（317,733）使用，須集齊同套路不同招式加成的綁定圖解本，裝訂後主圖解本變為全套加成，其餘屬性與子圖解本不變，費用依套路收取，首次免費（古譜及以上武學不適用）。",
+        "世界競拍最後1分鐘若有人加價則重新計時1分鐘，最低加價為當前價5%且不低於50兩；新增匿名競拍，僅競拍者與成交者本人可見名字。",
+        "絕頂高手鳩毒王、三爪雪猿、火麒麟、業火麒麟改於錦繡江山開啟後現世；天勢逆境需錦繡江山開啟且內功點數達51。",
+        "門派武學調整：錦衣衛血殺刀法、極樂蝕骨摧心掌、刑天干戚秘錄、少林撚花功、丐幫蓮花掌、明教明王斷影刀、武當上善若水劍、唐門閻王帖與峨眉離別刺新增招式或武技聯動。",
+        "其他武學：天山劍法第10層基礎黃字傷害提高10%，散招封韜、萬寂命中率大幅提升，護腕新增降龍掌法（絕世）淬煉與銘兵。",
+        "漠西風濤：沙海護航新增實力與名望限制；未完成魔蹤乍現的伺服器不再產出古譜殘卷，內功殘卷與古譜殘卷產量減半。",
+        "家園與幫會：草屋、木屋、磚屋、石屋增加風水效果，丫鬟新增30天與90天期限，蒲團與抱抱熊內修效果可同時存在。",
+        "武林爭鋒第三賽季為2024年12月27日至2025年2月28日，上賽季逆脈與穿透效果失效，關閉門派會武，江湖論劍調整段位、禁用武學與獎勵為精武點。",
+        "宗門試煉、梳妝閣、勢力一鍵入門與徐家莊、金針沈家、百獸莊、移花宮、第一軒、無根門、天輪寺、青衣閣等日常玩法大幅簡化，並可用「大俠很忙」花費整銀完成。",
+        "修正：招式釋放中切換武器保留舊武器加成、回生圖解傷害類型、天勢逆境復活介面、武道大會獎勵、瀚海尋寶古董未自動使用亦未刪除、百家衣配朱顏單劍待機模型。",
+        "福利寶箱活動上線滿30與60分鐘可領「赤心俠骨贈禮」，各禮包於21:10至23:30開啟。"
       ],
-      sourceNote: "改版公告 · 12月27日上線"
+      "sourceNote": "改版公告 · 12月27日上線"
     }
   },
- { id: "3348", date: "2024-11-06", titleEn: "Swift Sword, Fleet Horse: Wulin Contention PvP mode", type: "mode", summary: "Swift Sword, Fleet Horse introduces Wulin Contention, a ranked cross-server PvP system that inherits Ancient Tomb Battlefield ratings. It includes three arenas with different rules/bans: rookie arena, sect-arts-only arena, and rank-gated Jianghu sword forum. New techniques arrive for Enchanting Tear Stab and Raging Wind One-Blade Slash, sect forbidden zones drop scattered moves that can interrupt guardian skills, and preview reworks for several signature arts roll out early. The patch also closes Ancient Tomb Battlefield and adjusts training/group-practice content.", keyChanges: ["Wulin Contention: three ranked cross-server arenas (rookie, sect-arts-only, Jianghu sword forum with bans) inheriting Ancient Tomb ratings.", "New techniques: Enchanting Tear Stab and Raging Wind One-Blade Slash; sect forbidden zones drop scattered moves to interrupt guardian skills.", "Preview signature-art reworks rolled out ahead of season.", "Other adjustments: closed; only, max 5 players/10 rounds, ~15s per round (~3 min total); (5→1, no, added fire torch). Extra source 3350 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3348", extraSources: [{ url: "https://9y.bfage.com/news/detail/3350", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Nov 8",
-    zh: {
-      title: "輕劍快馬：武林爭鋒對戰玩法",
-      summary: "「輕劍快馬」新增武林爭鋒：繼承古墓戰場段位與積分，分為新秀對決場、門派會武場與江湖論劍場三種跨服競技場並各有武學限制。魅泣刺、狂風一刀斬新增武技，宗派禁地掉落可打斷守關招式的散招，多套鎮派武學預告改動提前上線。另關閉古墓戰場並調整團練內容。",
-      keyChanges: [
-        "武林爭鋒：三種規則不同的跨服排位競技場（繼承古墓戰場段位/積分），含門派會武與江湖論劍禁用規則。",
-        "新增武技：魅泣刺、狂風一刀斬；宗派禁地掉落可打斷守關將軍特殊招式的散招。",
-        "多套鎮派武學預告改動提前實裝。",
-        "其他調整：關閉古墓戰場；團練僅保留形意劍之先鋒陣、最多5人/10輪、約15秒/輪約3分鐘；葉家相關調整（滅火5→1、葉樓凱取消禁地殺手、趙家大院增火把）。附加來源3350已列出但正文無法擷取。"
+  {
+    "id": "3348",
+    "date": "2024-11-06",
+    "titleEn": "Swift Sword, Fleet Horse: Wulin Contention PvP mode",
+    "type": "mode",
+    "summary": "Swift Sword, Fleet Horse introduces Wulin Contention, a ranked cross-server PvP system inheriting Ancient Tomb Battlefield ratings, with three battlefields, adjustable preset meridians and sect-colored enemy markers. It adds Enchanting Weeping Thrust and Raging Wind One-Blade Slash techniques, sect forbidden-zone scattered moves, return-action costumes and a permanent horse whistle. Forbidden zones switch to personal loot with simplified routes, Heart Demon rewards double, and guild and Desert Wind Waves routines are eased.",
+    "keyChanges": [
+      "Wulin Contention inherits Ancient Tomb Battlefield ranks and scores, splits into 3 battlefields, ends at 23:30, updates its scene, lets players adjust preset meridians after entering, and marks allies red or blue while enemies show their sect effect.",
+      "New techniques: Enchanting Weeping Thrust gains Sunset Glow and Raging Wind One-Blade Slash gains Wild Slash, both exchanged from the Desert Wind Waves Fine Cast shop.",
+      "Sect forbidden-zone scattered moves are learned from each sect's forbidden-zone instructor and work only inside forbidden zones, interrupting guard charge-ups or dispelling a guard buff; they are deleted if the player leaves the sect.",
+      "Costume collection gains Return Action effects, with Wipe Sword Seeking Butterfly and Charged Dash added, plus the permanent Ultimate Horse Whistle firework, dagger skin Molten Night Gold, bow Golden Mist Bow and outfit Secret Flame Ripples.",
+      "Once a sect's Convergence page 5 unlocks, Peak Masters can drop Rainbow Rings exchanged at Yao Zhiyi in Suzhou (390,765) for any hidden sect's Silver Radiance Ring, and a bag button opens the Dressing Pavilion tattoo screen.",
+      "Ancient Tomb Battlefield closes; team training keeps only the Xingyi Sword Vanguard Formation with up to 5 players and 10 rounds, cuts rounds to about 15 seconds, and raises cultivation conversion to 30% solo and 100% with five players.",
+      "Teaching now starts every hour on the hour with 20 rounds per session, shorter preparation and practice phases, and 12 credits per practice round across 5 rounds (daily cap still 60).",
+      "Forbidden-zone weapon effects expire in the new season's Challenge Forbidden Zones and then work only in Jianghu and pre-season secret treasure zones, exclusive with new season effects; old weapons trade for new materials at the forbidden-zone merchant.",
+      "Forbidden zones switch to personal loot by default, the Hidden Guard mode closes with its rewards moved to the forbidden-zone shop, cutscenes auto-skip after first viewing, and the shop adds Arhat Fist pages 7-9 plus beginner Heaven's Will Score and Green Bamboo Sword Intent.",
+      "Jianghu forbidden zones get a festival quest from the mysterious smith at Suzhou (305,735), stop dropping exploration points and weapons, reset loot daily at 05:00, and have lower boss health and damage with simplified routes.",
+      "Zone-specific simplifications: Dusk Village cuts fire spots from 5 to 1, Qingyun Fort skips the nine-grid trap, Dragon Gate Inn and Phoenix Manor remove killers, Goose Gate and Jinling Change cut persuade steps, and Desert Ghost City skips the maze and removes Thunder Walker's random immunity.",
+      "Challenge forbidden zones add scoring and weekly challenge objectives in place of clear points, personal loot resets Monday at 00:00, and trash mobs with special moves ignore displacement unless a sect scattered move removes the buff.",
+      "Secret treasure forbidden zones are entered only from the current week's tab in the Secret Treasure Vault, the handbook moves there, Heaven's Will Score and Green Bamboo Sword Intent pages drop in all of them, and boss chests add high-value rare drops kept off the World Auction.",
+      "Treasure Map Secrets: Outer Domain Relic can teleport players to the treasure and open a mystery entrance, while the Four Directions Lanterns, Find the Eight Trigrams, Escort the Relic and Rescue Comrades events are streamlined.",
+      "Heart Demon: Devil-Repelling Token runs give double rewards, including double base rewards, doubled meditation acceleration and 8 card flips with the first two free, plus double Sword Points and one assist reward instead of two.",
+      "Heart Demon continues: the no-sect mirror art becomes Mantis Fist, max difficulty no longer drops reputation items, and a token cannot be used again the same day after rewards are claimed.",
+      "Guilds: rank certification contribution is halved, one escort grants 50 activity once per day, and a Daily Escort quest at any city escort master pays 40 goods vouchers, with full bags submitted later in Chengdu.",
+      "Desert Wind Waves: Sand Sea Escort leaderboards publish at 18:50, camel and fame levels are aligned, camels at level 1 go straight to the parcel on cross-server entry, and the main screen adds story guidance.",
+      "Wulin Contention test moves are documented as preview effects active only inside the mode, covering Xingtian, Joyful, Shaolin, Jinyiwei, Mingjiao, Beggar, Emei and Wudang sets.",
+      "Emei Parting Thrust and Wudang Supreme Goodness Water Sword receive new moves and effects, including Dream Turn Back and Void Gaze stunning unparried enemies for 3 seconds with 30% Internal hit for 8 seconds.",
+      "Xingtian, Joyful, Jinyiwei, Shaolin, Mingjiao and Beggar gain new moves or technique synergies: Stabilize the Peace, Bone Chisel, Blood-Washed Rivers and Mountains, Move Mountain, Hidden Radiance and Lotus Palm's Lotus Qi interactions."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3348",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3350",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Nov 8",
+    "zh": {
+      "title": "輕劍快馬",
+      "summary": "輕劍快馬推出武林爭鋒，繼承古墓戰場段位與積分，分為三個戰場，入場後可調整預設經脈，敵方頭頂顯示所屬宗派特效。另新增魅泣刺「夕顏」、狂風一刀斬「狂斬」武技與宗派禁地散招、回程動作風物志與永久馬哨；禁地改為個人拾取並簡化流程，心魔獎勵翻倍，幫會與漠西風濤日常同步優化。",
+      "keyChanges": [
+        "武林爭鋒繼承古墓戰場段位與積分，分為三個戰場，結束時間改為23:30，更新場景，入場後可調整預設經脈，隊友顯示紅藍特效、敵方顯示所屬宗派特效。",
+        "新增武技：【魅泣刺】「夕顏」與【狂風一刀斬】「狂斬」，可於漠西風濤精絕遺鑄商店兌換。",
+        "宗派禁地散招由各宗派禁地散招師傅傳授，僅能在禁地施展，用於打斷守衛蓄力或驅散其增益；叛離門派時散招會被刪除。",
+        "風物志新增回程動作特效，加入「拭劍尋蝶」與「蓄勢疾馳」，另有永久馬哨絕地禮花、匕首外觀夜色熔金、弓金嵐弓與服飾秘色焱漣。",
+        "宗派會意功第五頁開啟後，擊敗絕頂高手有機率獲得五彩環，可至蘇州姚之易（390,765）兌換任意隱世門派銀曜環；背包新增直達梳妝閣拓印介面按鈕。",
+        "古墓戰場關閉；團練僅保留形意劍先鋒陣，最多5人、10輪，每輪約15秒，修為轉化提升為單人約30%、五人100%，五人於風水寶地團練可獲保護。",
+        "授業改為每整點開場，每場20局，縮短準備與演練時間，演練5輪、每輪成功12學分（每日上限仍60），頓悟規則不變。",
+        "禁地武器特效將於新賽季挑戰禁地失效，之後僅在江湖禁地與賽季前秘寶禁地生效，且與新賽季特效互斥；舊禁地武器可向商人兌換新材料。",
+        "禁地改為個人拾取模式，禁地隱衛暫時關閉、獎勵移至禁地商城，動畫看過後自動跳過，商城新增羅漢拳7-9層與入門篇天志譜、青筠劍意。",
+        "江湖禁地新增禁地慶典任務（蘇州305,735神秘打鐵師），不再投放探索點與禁地武器，拾取每日5點重置，首領血量與傷害下調、流程簡化。",
+        "各禁地簡化：暮色之村滅火點由5處降為1處，青雲堡跳過九宮格機關，龍門客棧與鳳凰山莊移除禁地殺手，雁門關與金陵變取消勸降環節，大漠鬼城跳過迷宮並移除雷行空隨機免傷。",
+        "挑戰禁地新增評分與每週挑戰目標取代通關點數，個人拾取許可權每週一0點重置，小怪特殊招式不再受位移影響，須以宗派散招打斷或驅散。",
+        "秘寶禁地僅能從秘藏通寶本週分頁進入，秘寶手冊移至該介面，天志譜與青筠劍意全書頁於所有秘寶禁地掉落，首領寶箱新增高價值稀有掉落且不上世界競拍。",
+        "寶圖秘聞：「外域遺珍」可傳送至寶藏座標並創建神秘入口，四方起燈、尋八卦、運秘寶與救治難友流程優化。",
+        "心魔：驅魔令心魔與助力心魔獎勵翻倍，基礎獎勵雙份、內修加速時間翻倍、翻牌8次且前兩次免費，仗劍點翻倍，助力獎勵次數改為1次。",
+        "心魔續：無門派俠士鏡像武學改為螳螂拳，最高難度不再掉落江湖聲望道具，當日領取獎勵後無法再次使用驅魔令。",
+        "幫會：品級認證貢獻減半，運鏢一次得50活躍度、每日一次，各大城市鏢師處新增每日押鏢任務獎勵40收貨憑證，背包滿可至成都補交。",
+        "漠西風濤：沙海護航排行榜改於18:50發佈，駱駝與名望等級對齊，駱駝1級即可跨服直送包裹，主介面新增主線引導。",
+        "武林爭鋒測試武學以文字標註先行效果，僅在玩法內預設啟動，涵蓋刑天、極樂、少林、錦衣衛、明教、丐幫、峨眉與武當套路。",
+        "峨眉離別刺與武當上善若水劍新增招式與效果，包括夢回首，以及空凝眸改為眩暈未招架敵人3秒並提升30%內功命中8秒。",
+        "刑天、極樂、錦衣衛、少林、明教與丐幫獲得新招式或武技聯動：定太平、傾柯衛足、血洗山河、搬山、伏暉與蓮花掌蓮花真氣機制。"
       ],
-      sourceNote: "改版公告 · 11月8日上線"
+      "sourceNote": "改版公告 · 11月8日上線"
     }
   },
- { id: "3292", date: "2024-08-28", titleEn: "Lost City in the Sand Sea: Western Desert faction conflict", type: "zone", summary: "Lost City in the Sand Sea adds Western Desert Waves, a faction mode where players join one of two standings and PK penalties shift with faction alignment. Ancient Tomb Battlefield leaves testing and becomes a full season with activity scores, performance protection, surrender votes, and an 86-layer starting rank. The update adds broad Jianghu content (new arts, scattered move, qinggong), new advanced techniques for nearly every sect, and +8 effect-technique slots, along with many balance adjustments and fixes.", keyChanges: ["Western Desert Waves: new faction standings with alignment-based PK/ rules and related rewards/progression.", "Ancient Tomb Battlefield: full-season launch with activity scores, performance protection, surrender votes, and 86-layer starting rank.", "New martial content: multiple Jianghu arts, scattered move, qinggong; new advanced techniques across nearly every sect; effect-technique slots increased by 8.", "Other adjustments: 2024/9/1 20:00 auction items; new season and reward reset; tasks add “cannot enter group in combat” restriction; extensive school/Jianghu move tuning listed in source notice.", "Fixes: verified bug fixes included in the source notice (see sourceUrl for full list)."], sourceUrl: "https://9y.bfage.com/news/detail/3292", sourceNote: "Update notice · live Aug 30",
-    zh: {
-      title: "沙海迷城：漠西勢力對抗",
-      summary: "「沙海迷城」新增漠西風濤勢力玩法，玩家加入不同立場後戕屠值/PK規則隨陣營關係變化。古墓戰場新賽制由測試轉為正式賽季，加入活躍度、戰績保護、投降投票與86層起始段位。更新同時加入多套江湖武學、散招黃泉惡水、輕功游沙行，幾乎所有門派獲新武技，效果武技槽增加8格，並含大量平衡調整與修正。",
-      keyChanges: [
-        "漠西風濤：新勢力立場與陣營關係對應的戕屠/PK規則與獎勵。",
-        "古墓戰場：正式賽季化，加入活躍度、戰績保護、投降投票與86層起始段位。",
-        "武學內容：多套江湖武學、散招黃泉惡水、輕功游沙行；各門派大量新增武技；效果武技槽+8。",
-        "其他調整：2024/9/1 20:00鬼市拍賣行上架競拍；征戰江湖新賽季與獎勵重置；蘇州小敏相關任務增加戰鬥中不可進分組限制；來源公告含大量門派/江湖招式平衡調整。",
-        "修正：來源公告包含已驗證修正項目（完整清單見sourceUrl）。"
+  {
+    "id": "3292",
+    "date": "2024-08-28",
+    "titleEn": "Lost City in the Sand Sea: Western Desert faction conflict",
+    "type": "zone",
+    "summary": "Lost City in the Sand Sea adds Western Desert Waves, a faction conflict mode where players explore the desert or join one of several standings and PK outcomes shift with faction alignment. Ancient Tomb Battlefield leaves testing as a full season with activity points, merit-based rank protection and surrender votes. The update adds three Jianghu arts, a scattered move and a desert qinggong, gives hidden sects and most schools new technique synergies, and closes two Golden Crow Isle modes.",
+    "keyChanges": [
+      "Jianghu Diligent Cultivation season 8 opens after the Aug 30 maintenance with the Purple Cloud Gilded Robe outfit for level 30 players who activated Incentive.",
+      "Ancient Tomb Battlefield's full season adds 20 activity per victory pack (7 per week) and battlefield merit that can be spent to activate manual rank-star protection.",
+      "Ancient Tomb Battlefield also improves the rookie and renowned matchmaking groups and the Internal Skill state on entry, auto-equips school techniques for servers before Demon Traces Emerge, and adds a surrender vote at 8 minutes when one side leads by 5 captures.",
+      "Western Desert Waves opens from My Combat: players explore freely or join factions whose standings decide the rewards and kill penalties when attacking other players.",
+      "New Jianghu arts Heaven-Gazing Formula, Floating Light Guide and Carefree Supernatural, plus the scattered move Yellow Springs Foul Water and the Sands Walking qinggong.",
+      "New illustration manuals for Green Bamboo Sword Intent, Heaven's Will Score, Heaven-Sealing Palm, Elephant-Swallowing Classic, Spirit Treasure Box and the three new arts, along with Kan Jing waist ornaments and the Nightless Boat camel mount.",
+      "Hidden-sect advanced arts gain techniques: Nianluo Dam's Rouge Blood-Red Beauty, Changle Escort's Yue Family Spearplay-Devotion, Wanghui Isle's Phantom Desire Sword, Huashan's Wind Walk Sword Formula, Ancient Tomb's Luo Shen Swordplay and God Water Palace's Startling Snow Thrust.",
+      "Jinyiwei: Soul-Lost Saberplay gains Thousand Souls and becomes Yang damage, while Blood Slaughter's Chop Out the Root-Execute reaches 25 m and a crit sets up a free Cold Blade Drinks Blood within 10 seconds.",
+      "Junzitang: Boundless Swordplay gains Billowing Sea, Swift Water Single Mind applies Billowing Sea to unparried targets, and Cave Heaven Flute's Cold Light Drift raises range without Flute Rhyme Nine Accomplishments.",
+      "Xingtian: Heart Mace Manual gains Hundred Battles and becomes Gang damage, while Ganqi Secret Record's Heroic Wrath pulls unparried targets instead of dashing and Heaven-Shaking Emperor loses its charge time.",
+      "Beggar Spirit Snake Staff gains Spirit Poison, and Wudang Twofold Swordplay gains Twofold and becomes Yin damage with Clear Wind's Turbid Jing-Clarity Soaring granting Soaring on airborne use.",
+      "Tianshan Nine Yi Swordplay gains Water Sever and becomes Yin damage, while Heaven Mountain Swordplay's Ten Thousand Li Ice Seal works without running the school Internal Skill.",
+      "Tangmen Split Light Catch Shadow Thrust gains Catch Shadow, King's Judgment's King Throws His Brush-Hell reaches 10-12 m, and Impermanence Shake-Hell adds 15% external crit damage.",
+      "Shaolin Arhat Staff gains Buddhist School, Mingjiao Wisdom King Shadow Blade gains Shadow Breaker, and Kunlun Cleansing Tassel Swordplay gains Cleansing Tassel and becomes Soft damage with hallucination and 25% hit effects.",
+      "Joyful Bone-Eroding Heart Piercer gains Soul Devour and becomes Tai Chi Yin damage, while Life-Chasing Thirteen Swords gains Forest stacks, knock-up and yellow super armor.",
+      "Emei Cloud Glow Thrust gains Cloud Smoke; attacking during Divine Walk Untraceable now ends the Divine Walk state, and technique slots gain 8 more with cheaper unlocks and automatic refunds.",
+      "Wrist guards support Bone-Eroding Heart Piercer's Poison Torrent Wicked Mist refinement, and refinement and inscription extend to Floating Light Guide, Carefree Supernatural, Heaven-Gazing Formula, Spirit Treasure Box and Elephant-Swallowing Classic.",
+      "Golden Crow Isle clarifies reputation and jade point caps, removes some shop exchanges, and closes the Heretic Corruption and Wokou Raid modes.",
+      "Other: the Ghost Market auctions on Sep 1 at 20:00, Conquer Jianghu starts a new season with reset rewards, and Suzhou Xiao Min's quests block group entry during combat.",
+      "Fixes: teleporting through the Outer Domain Relic portal in combat, costume quality display in the Dressing Pavilion, the Jade Sheng Han effect clashing with masks, identifying masked players through interactions, and defection compensation after joining a hidden sect via a linked sect.",
+      "Other: Ancient Tomb Battlefield's new season opens Aug 30, and test-season memorial costumes are mailed within 5 working days."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3292",
+    "sourceNote": "Update notice · live Aug 30",
+    "zh": {
+      "title": "沙海迷城",
+      "summary": "沙海迷城推出漠西風濤，玩家可自由探索沙漠或加入不同勢力，依雙方立場決定擊敗其他俠士的戕屠與獎勵；古墓戰場轉為正式賽季，新增活躍度、戰場功績段位保護與投降投票。另新增瞻天訣、浮光引、悠然神通、散招黃泉惡水與輕功游沙行，並為隱世門派與各派武學加入大量武技聯動。",
+      "keyChanges": [
+        "「勤修江湖」第八期於8月30日維護後開啟，30級並啟動激勵可領「紫雲鎏霞衫」。",
+        "古墓戰場正式賽季新增活躍度：獲得凱旋禮包可得20點活躍度，每週限7次；累積戰場功績可手動啟動段位星數保護。",
+        "古墓戰場優化新秀與名揚四海分組及入場內功狀態，未完成魔蹤乍現的伺服器入場自動裝備宗派武學武技，並新增8分鐘、領先5人時可發起的投降投票。",
+        "漠西風濤可於「我的戰鬥」進入，玩家可自行探索或加入勢力，主動擊敗其他俠士時依雙方勢力決定戕屠與獎勵。",
+        "新增江湖武學【瞻天訣】、【浮光引】、【悠然神通】，散招【黃泉惡水】與輕功【游沙行】。",
+        "新增上述三套武學及青筠劍意、天志譜、封天掌、吞象典、靈寶奇匣的圖解本；新增堪驚系列腰飾與駱駝坐騎不夜舟。",
+        "隱世門派高階武學新增武技：念蘿壩胭脂血-紅顏、長風鏢局岳家槍法-精忠、望輝洲幻欲劍-幻欲、華山風行劍訣-驚風、古墓洛神劍法-洛神、神水宮驚雪刺-霜雪。",
+        "錦衣衛：失魂刀法新增千魂並改為陽傷害；血殺刀法「斬草除根-行刑」射程提高至25米，暴擊後10秒內下一招寒鋒飲血免消耗。",
+        "君子堂：無涯劍法新增滄海，碧水一心命中未招架附加滄海；洞天簫法「寒光浮動」無需簫韻九成即可提升射程。",
+        "刑天：心鐧笈新增百戰並改為剛傷害；干戚秘錄「武雄怒-刑天」改為拉近未招架目標、「驚天帝-刑天」移除蓄力。",
+        "丐幫靈蛇棒法新增靈毒；武當兩儀劍法新增兩儀並改為陰傷害，清風劍法「濁涇清渭-翔天」空中出手即獲翔天。",
+        "天山九嶷劍法新增水絕並改為陰傷害；天山劍法「萬里冰封」無需運行門派內功亦可獲得加成。",
+        "唐門分光捉影刺新增捉影；閻王帖「閻王擲筆-鬼獄」範圍提升至10至12米，「無常抖索-鬼獄」提高外功暴擊傷害15%。",
+        "少林達摩棍法新增佛宗；明教明王斷影刀新增破影；昆侖濯纓劍法新增濯纓並改為柔傷害，「一醉千日」附加致幻、「靜裡乾坤-月海」提高命中25%。",
+        "極樂蝕骨摧心掌新增噬魂並改為太極陰傷害；追命十三劍新增森羅層數、擊飛與黃霸體效果。",
+        "峨眉雲霞刺新增雲煙；神行無蹤期間施展攻擊招式將退出神行，效果武技槽新增8格並降低解鎖武技點，已消耗點數自動退還。",
+        "護腕新增蝕骨摧心掌「毒瀧惡霧」淬煉與銘兵；淬煉銘兵擴及浮光引、悠然神通、瞻天訣、靈寶奇匣與吞象典。",
+        "遠渡金烏優化名望與璞玉點上限顯示，下架部分商店道具，關閉異教侵蝕與倭寇突襲玩法。",
+        "其他：9月1日20點鬼市拍賣行上新，征戰江湖新賽季並重置獎勵，蘇州小敏相關任務新增戰鬥中不能進分組的限制。",
+        "修正：戰鬥中仍可經外域遺珍傳送、梳妝閣部分風物志品質顯示異常、玉笙寒特效與面具衝突、對蒙面人使用交互動作可得知真名、叛師後經隱世與關聯門派加入新門派無法領取補償。",
+        "其他：古墓戰場新賽季8月30日維護後開啟，測試賽季紀念風物志於5個工作日內郵寄發放。"
       ],
-      sourceNote: "改版公告 · 8月30日上線"
+      "sourceNote": "改版公告 · 8月30日上線"
     }
   },
- { id: "3247", date: "2024-06-19", titleEn: "A Thousand Warriors, Ten Thousand Forms: draft combat and battlefield rework", type: "mode", summary: "A Thousand Warriors, Ten Thousand Forms adds Myriad Manifestations, a draft-based combat mode with two sub-modes where players randomly assemble Internal Skills, moves, and equipment. Ancient Tomb Battlefield enters a rework test with cross-server matching, stat compensation, and three rank tiers. Three hidden-sect Internal Skill lines gain 81-layer caps with new advanced techniques. All treasure forbidden zones move into the Secret Treasure Currency rotation, and four forbidden-zone weapon types are added (heavy sword, fist blade, brush, fan). The patch also includes adjustments and fixes.", keyChanges: ["Myriad Manifestations: draft combat with two sub-modes (random Internal Skills/moves/equipment).", "Ancient Tomb Battlefield rework test: cross-server matching, stat compensation, three rank tiers.", "Hidden-sect progression: three more Internal Skill lines raised to 81 layers with new advanced techniques.", "Treasure forbidden zones: all moved into rotation (opens at /; two random zones weekly; single-zone stages no rotation); special drops unchanged, world-auction items enter; draw times Mon/Tue.", "Other adjustments/fixes: 4 new forbidden-zone weapon types (/ / /); NPC for starter-task items;; →. Fixes include change issue, / icon, Internal image misalignment. Extra source 3249 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3247", extraSources: [{ url: "https://9y.bfage.com/news/detail/3249", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Jun 21",
-    zh: {
-      title: "千人萬象：抽取式戰鬥與古墓戰場改版",
-      summary: "「千人萬象」新增森羅萬象抽取式戰鬥玩法（兩種子模式，隨機組合內功、招式與裝備）。古墓戰場新賽制進入測試，加入跨服配對、數值補正與三段位分場。三門隱世高階內功上限提升至81層並新增武技。所有秘寶禁地納入秘藏通寶輪替，並新增重劍、拳刃、筆、扇四種禁地武器。另含調整與修正。",
-      keyChanges: [
-        "森羅萬象：兩種子模式的抽取式戰鬥，隨機組合內功/招式/裝備。",
-        "古墓戰場新賽制測試：跨服配對、數值補正、三段位分場。",
-        "隱世進度：三門隱世高階內功上限提升至81層並新增武技。",
-        "秘寶禁地：統一納入秘藏通寶輪替（九陰志天心取米/鎮派後開啟，每週隨機兩個；單一禁地階段不輪替）；特殊掉落不變，世界競拍物品進入秘藏通寶榜；週一/週二開獎。",
-        "其他調整/修正：新增重劍/拳刃/筆/扇禁地武器；第一軒NPC可購買入門任務道具；大明交易行可查覺夢丹；門派貢獻銀品質武器條件由三內調整為鎮派。修正浮花訣(墨玦)剛柔陰陽太極變化、青筠劍意/天志譜圖示、群鋒問武內功圖片錯位。附加來源3249已列出但正文無法擷取。"
+  {
+    "id": "3247",
+    "date": "2024-06-19",
+    "titleEn": "A Thousand Warriors, Ten Thousand Forms: draft combat and battlefield rework",
+    "type": "mode",
+    "summary": "A Thousand Warriors, Ten Thousand Forms adds Myriad Manifestations, a draft-based combat mode whose two sub-modes have players assemble Internal Skills, moves and gear from random offers, with a win-point leaderboard for Pass the Gates. Ancient Tomb Battlefield enters a cross-server test season with stat compensation and three rank tiers. Three hidden-sect Internal Skill lines reach layer 81 with new techniques, forbidden-zone weapons expand to four new types, and secret treasure zones adopt the Secret Treasure Vault draw.",
+    "keyChanges": [
+      "Three hidden-sect Internal Skills rise to layer 81 (141 Internal points): Five Immortals' Flower Rain Five Spirits Code, Blood Saber Hall's Heretic Saber Force and Divine Mechanism Camp's Ghost Valley Mystic Records.",
+      "Matching advanced techniques arrive: Five Immortals' Gu Moon Immortal Ring Formula-Gu Moon, Blood Saber Hall's Blood Saber Formula-Blood Madness and Divine Mechanism Camp's Mad Dragon Eight Howls-Dragon Howl.",
+      "Ancient Tomb Battlefield enters a new-format test from Jun 21 to Jul 30: cross-server matching with Internal Skill compensation based on server progress, across 3 battlefields with bans and rank requirements.",
+      "Test rewards: one Rare Treasure for playing a match each week and two for a win, mailed the following week, with no other rewards during the test.",
+      "Reverse meridians list Shaolin and Emei at +800 Internal energy and Junzitang at +15 qinggong cap, with scale-point manuals to open God Water and other reverse meridians once rewards go live.",
+      "Myriad Manifestations opens from My Combat with two sub-modes, Pass the Gates and Gather Around the Stove, where players draft Internal Skills, moves and gear from random offers to build a kit.",
+      "Pass the Gates adds win points that feed its leaderboard.",
+      "New costume twin daggers Purple Snow Silver Bloom, whose card grants the Heaven-Cutting Earth-Destroying Thrust appearance technique Purple Snow from the mysterious tailor.",
+      "The Daming auction house's manual tab adds a technique-book category, and the new Jianghu art Heaven-Sealing Palm is earned from Myriad Manifestations.",
+      "The martial arts panel adds previews for move techniques and costume effects, and forbidden-zone weapons expand to heavy swords, fist blades, brushes and fans.",
+      "A mysterious smith at Suzhou (305,736) sells gold-jade tier 3-7 forbidden-zone weapon packs for heavy sword, fan, fist blade and brush.",
+      "Secret treasure forbidden zones adopt the Secret Treasure Vault mode on servers that finished Heaven's Heart Takes Rice, opening two random zones a week with prize draws on Monday and Tuesday.",
+      "Hengyun Valley keeps only the Qin King route, closing Gongshu Xuan's line.",
+      "Move tuning: Golden Deer Divine Saber's Storm adds Thunder on unparried hits, Broad Martial Conquest Blade's Fluttering Wings knocks down enemies within 5 m on the second hit, and Radiant Blade reduces damage by 35% when the attacker targets someone else.",
+      "More tuning: Cloud-Rending Eight Arrows' Flying Arrow Startles Thunder grants Earthshaker Qi, and Fog Veils the Sky becomes manually usable at 3 stacks and hides up to 5 allies.",
+      "World Auction bids above 200 taels or 5 ingots that exceed the previous bid eightfold get a red warning, and the higher tier requires re-entering the price.",
+      "Other adjustments: First Pavilion adds a shop NPC for entry-quest items, the auction house can search Awakening Dream Pills, and silver-quality weapons now need the Heaven's Heart Takes Rice record.",
+      "Mirror of Ten Thousand Shadows runs in February, April, June, August, October and December from 00:10 to 23:30.",
+      "Glazed Talismans and Silver Radiance Rings from Sky's End Pavilion, Xingmiao Pavilion and Damo Sect move from the item bag to the quest bag.",
+      "Fixes: Floating Flower Formula (Ink Jade) could fail to change its Gang-Rou-Yin-Yang-Tai Chi type, plus wrong Green Bamboo Sword Intent and Heaven's Will Score page icons.",
+      "Fixes: internal skill image misalignment in the group martial contest, a wrong Joyful technique NPC coordinate, some Golden Crow Isle hidden chests not opening, and missing techniques in the martial contest."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3247",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3249",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Jun 21",
+    "zh": {
+      "title": "千人萬象",
+      "summary": "千人萬象推出森羅萬象，玩家在「過關斬將」與「圍爐煮酒」兩種模式中，從隨機提供的內功、招式與裝備組建套路對戰，過關斬將另設勝場積分排行榜。古墓戰場進入跨服新賽制測試，提供進度補償與三個段位戰場；五仙教、血刀堂、神機營高階內功提升至81層並新增武技，禁地武器擴充重劍、拳刃、筆、扇。",
+      "keyChanges": [
+        "三門隱世高階內功提升至81層（內功點數141）：五仙教【花雨五靈典】、血刀堂【邪刀煞勁】、神機營【鬼谷玄功錄】。",
+        "對應高階武學新增武技：五仙教蠱月仙環訣-蠱月、血刀堂血刀訣-血·狂、神機營狂龍八嘯-龍嘯。",
+        "古墓戰場新賽制測試期為2024年6月21日至7月30日：全區跨服匹配，未完成六內的伺服器依九陰志進度補償內功，分為3個有禁用與段位要求的戰場。",
+        "測試期每週參與一場可獲1個稀世珍寶、獲勝一場可獲2個，於次週統一發放，其餘獎勵暫不提供。",
+        "逆脈效果包含少林、峨眉內力上限+800與君子堂輕功上限+15，正式投放獎勵後可取得靈樞遺策·尺澤（逆煉）與天樞（逆煉）開通神水等逆脈。",
+        "森羅萬象可於「我的戰鬥」進入，分「過關斬將」與「圍爐煮酒」，玩家需從隨機給出的內功、招式與裝備中選取組建套路作戰。",
+        "過關斬將新增勝場積分，作為排行榜依據。",
+        "新增風物志雙刺「紫雪銀華」，解鎖卡牌後可至各主城神秘裁縫領取【天絕地滅刺】外觀武技書「紫雪」。",
+        "大明交易行秘笈標籤新增武技書分類；新江湖武學【封天掌】可從森羅萬象取得。",
+        "武學介面新增招式武技與風物志特效預覽；禁地武器新增重劍、拳刃、筆、扇類型。",
+        "蘇州（305,736）神秘打鐵師出售重劍、扇、拳刃、筆的金玉三至七品禁地武器包。",
+        "秘寶禁地於完成九陰志天心取米的伺服器開啟秘藏通寶模式，每週隨機開放兩個禁地，獎池分別於週一、週二開獎。",
+        "橫雲谷關閉公輸玄線路，僅保留秦王線。",
+        "武學調整：金鹿神刀「風暴」命中未招架額外獲得雷霆；廣武征霸刀「翩厲羽翼」第2擊擊倒5米內未招架敵人，「海宇輝刀」在攻擊者非以自身為目標時減傷35%。",
+        "裂雲八箭「飛矢驚雷」獲得震地氣勁，「亂霧遮天」在3層以上可主動施展，霧區可令最多5名友方隱身。",
+        "世界競拍出價超過200兩且為上次8倍、或超過5錠且為上次8倍時出現紅色提示，後者需再次輸入價格。",
+        "其他調整：第一軒新增商店NPC販售入門任務道具，大明交易行可查詢覺夢丹，銀品質武器兌換條件改為天心取米。",
+        "萬影鏡天改於2、4、6、8、10、12月開放，每日時間為0:10至23:30。",
+        "天涯海閣、星渺閣、達摩派的琉璃符與銀曜環由物品包裹移至任務包裹。",
+        "修正：浮花訣（墨玦）部分情況無法改變剛柔陰陽太極、青筠劍意與天志譜書頁圖示錯誤。",
+        "修正：群鋒問武內功圖片錯位、極樂武技獲取NPC座標錯誤、金烏島部分目隱寶箱無法開啟、武道爭鋒部分武學缺少武技。"
       ],
-      sourceNote: "改版公告 · 6月21日上線"
+      "sourceNote": "改版公告 · 6月21日上線"
     }
   },
- { id: "3213", date: "2024-04-24", titleEn: "Spring Mountain Hidden Courtyard: hidden-sect progression overhaul", type: "progression", summary: "Spring Mountain Hidden Courtyard raises three hidden-sect Internal Skill lines (,,) to 81 layers and adds new advanced techniques tied to heart demons, treasure hunting, and forbidden zones. The update opens treasure forbidden zone Spring Mountain Hidden Courtyard and Jianghu forbidden zone Tide Lane, adds a bound-item storage box, and raises the learnable move cap to 800. Sect defection is rebuilt into standard and special modes (opened at). Two Jianghu arts and Mirage Mirrorscape easy mode are also added.", keyChanges: ["Hidden-sect progression: / / caps raised to 81 with new advanced techniques for heart demon/treasure hunting/forbidden zones.", "New forbidden zones: Spring Mountain Hidden Courtyard (treasure) and Tide Lane (Jianghu).", "QoL/progression: bound-item storage box; learnable move cap raised to 800.", "Sect defection reworked into standard/special modes; defection availability adjusted to (was).", "Other adjustments/fixes: / gain heart-demon/treasure/forbidden-zone effects; removed condition; split and into (claim at); bound materials yield bound items. Fixes include mirror scene+ skill unusable,, missing physics. Extra source 3214 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3213", extraSources: [{ url: "https://9y.bfage.com/news/detail/3214", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Apr 26",
-    zh: {
-      title: "春山隱庭：隱世門派進度改版",
-      summary: "「春山隱庭」將貝葉禪經、天遊訣、影流訣上限提升至81層，並新增與心魔、挖寶、禁地相關的高階武技。新增秘寶禁地春山隱庭與江湖禁地潮之巷，新增綁定物品保管箱，招式可習得上限提升至800。叛師系統重構為一般/特殊叛師，開放時機調整為九陰志倭寇跳樑。另新增兩套江湖武學與萬影鏡天簡單模式。",
-      keyChanges: [
-        "隱世內功：貝葉禪經/天遊訣/影流訣上限81層，新增心魔/挖寶/禁地相關高階武技。",
-        "新禁地：秘寶禁地春山隱庭、江湖禁地潮之巷。",
-        "便利/養成：新增綁定物品保管箱；招式可習得上限提升至800。",
-        "叛師重構：分為一般叛師與特殊叛師；開放由九陰志錦繡江山調整為倭寇跳樑。",
-        "其他調整/修正：驚鴻刀法/青雲掌法增加心魔、挖寶、禁地效果；移除勢力出師卸載寶物條件；風物志與招式特效拆分為外觀武技書（神秘裁縫領取）；雞鳴驛古譜商店綁定材料產出綁定道具。修正鏡像場景匹配天梯武學不可用、靈均華章穿模、天涯芳信無物理效果。附加來源3214已列出但正文無法擷取。"
+  {
+    "id": "3213",
+    "date": "2024-04-24",
+    "titleEn": "Spring Mountain Hidden Courtyard: hidden-sect progression overhaul",
+    "type": "progression",
+    "summary": "Spring Mountain Hidden Courtyard raises three hidden-sect Internal Skill lines to 81 layers, adds their advanced techniques, and opens the Spring Mountain Hidden Courtyard secret treasure zone plus the Tide Lane Jianghu forbidden zone. It adds a bound-item storage box, the Secret Treasure Vault ranking draw, and two new Jianghu arts. The move-learning cap rises to 800, and sect defection is rebuilt into Normal and Special modes with a 30-day cooldown.",
+    "keyChanges": [
+      "Jianghu Diligent Cultivation season 7 opens after the Apr 26 maintenance with the Heart Abyss outfit for level 30 players who activated Incentive.",
+      "Three hidden-sect Internal Skills reach layer 81 (141 points): Damo Sect's Palm-Leaf Zen Classic, Sky's End Pavilion's Heavenly Journey Formula and Xingmiao Pavilion's Shadow Flow Formula.",
+      "Matching techniques arrive: Damo's Demon-Subduing Staff-Seal Demon, Sky's End's Spring-Autumn Far Journey-Cloud Sky and Xingmiao's Little Star Swordplay-Star Fall.",
+      "New secret treasure forbidden zone Spring Mountain Hidden Courtyard and Jianghu forbidden zone Tide Lane open, and the Secret Treasure Vault ranking feature debuts with a Spring Mountain guide in the forbidden-zone handbook.",
+      "The storage box opens from the bag: bound items auto-deposit, it starts at 36 slots and expands as item types grow, and each type has a cap with overflow staying in the bag.",
+      "New Jianghu arts Heaven's Will Score and Green Bamboo Sword Intent arrive, Conquer Jianghu starts a new season, and Mirror of Ten Thousand Shadows opens its new season on May 6.",
+      "Mirror of Ten Thousand Shadows speedrun mode stops strengthening the first 3 bosses with cards, Heart Demon can drop school-art gift packs at second to third Internal stages, and brush and sword refinement support the new arts.",
+      "Move learning cap rises to 800, and forbidden-zone arts Startling Swan Saber and Azure Cloud Palm gain stronger effects in Heart Demon, treasure digging and forbidden zones.",
+      "Sect defection moves from Splendid Rivers and Mountains to Wokou Rampage, no longer pays Suzhou Xiao Meili compensation, and splits into Normal and Special modes with a shared 30-day cooldown.",
+      "Normal defection costs 1 Defection Certificate and wipes the old school's quests, 5 arts and all Internal Skills; Special costs the certificate plus 3 Awakening Dream Pills and restores more when joining a new school.",
+      "Awakening Dream Pills expire at the end of each month, and Convergence annotation compensation lasts 30 days.",
+      "Other: faction graduation no longer requires unequipping treasures, costume and move effects are split with appearance technique books claimed from the mysterious tailor, and Jiming Post ancient-manual exchanges now bind based on materials.",
+      "Other: Chengdu's junk dealer buys the Undelivered costume card, and Spring Mountain Hidden Courtyard's vault draw moves to Monday 00:10.",
+      "Fixes: queuing into the ladder from a mirror scene could disable martial arts, the Lingjun Splendor outfit clipped, the Sky's End Letter outfit lacked physics, and the Cloud Interval Immortal Melody hair ornament showed shadows."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3213",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3214",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Apr 26",
+    "zh": {
+      "title": "春山隱庭",
+      "summary": "春山隱庭將達摩派、天涯海閣、星渺閣高階內功提升至81層並新增對應武技，開放秘寶禁地春山隱庭與江湖禁地潮之巷，同步推出秘藏通寶榜單與保管箱功能。另新增江湖武學天志譜、青筠劍意，招式可習得上限提升至800，並將叛師改為一般與特殊兩種模式、冷卻30天。",
+      "keyChanges": [
+        "「勤修江湖」第七期於4月26日維護後開啟，30級並啟動激勵可領「心淵」。",
+        "三門隱世高階內功提升至81層（內功點數141）：達摩派【貝葉禪經】、天涯海閣【天遊訣】、星渺閣【影流訣】。",
+        "對應武學新增武技：達摩伏魔棍法-鎮魔、天涯海閣春秋天遠訣-雲天、星渺閣小天星劍法-星落。",
+        "新增秘寶禁地春山隱庭與江湖禁地潮之巷，同步推出秘藏通寶榜單，禁地密寶手冊新增春山隱庭攻略。",
+        "保管箱可從包裹開啟：部分綁定道具自動存入，初始36格並隨可存種類自動擴充，每種道具有上限，超出部分留在原背包。",
+        "新增江湖武學【天志譜】、【青筠劍意】；征戰江湖開啟新賽季並重置獎勵，萬影鏡天新賽季於5月6日開啟。",
+        "萬影鏡天競速模式前3個首領不再受卡牌強化；二內至三內階段心魔結算有機率獲得鎮派武學札禮包；筆與單劍淬煉新增天志譜、青筠劍意。",
+        "招式可習得上限提升至800，禁地武學驚鴻刀法與青雲掌法在心魔、挖寶、禁地場景中的效果增強。",
+        "叛師開啟條件由錦繡江山改為倭寇跳樑，且叛師後無法再向蘇州蕭昧離領取補償，並分為一般叛師與特殊叛師，兩者冷卻皆為30天。",
+        "一般叛師消耗1枚叛師憑證，清除原門派任務、5套武學與所有內功；特殊叛師另需3枚覺夢丹，加入新門派後可恢復更多內容。",
+        "覺夢丹於每月底24點（次月1日0點）過期，會意功注解補償有效期為30天。",
+        "其他調整：勢力出師不再需要卸載寶物，風物志與招式特效拆分並可於神秘裁縫領取外觀武技書，雞鳴驛古譜商店兌換依材料決定綁定。",
+        "其他：成都破道人可回收風物志卡牌無渡，秘藏通寶春山隱庭開獎時間改為週一0點10分。",
+        "修正：鏡像場景匹配天梯導致武學無法使用、靈均華章服飾穿模、天涯芳信服飾無物理效果、雲間仙籟髮飾顯示陰影。"
       ],
-      sourceNote: "改版公告 · 4月26日上線"
+      "sourceNote": "改版公告 · 4月26日上線"
     }
   },
- { id: "3151", date: "2024-01-10", titleEn: "Green Mountain Hidden Dragon: manor, void realm and campaign PvP", type: "systems", summary: "Green Mountain Hidden Dragon adds Homestead Manor (gathering, construction, delivery orders) and Realm of Void, a solo preset-build gauntlet. Jianghu Campaign consolidates eight older PvP battlefields into a rotating/permanent structure with campaign points. New Peerless Masters groups drop signature-art manuals, and Jianghu Internal Skills Cold Night Art and Drunken Immortal Seal extend existing capstone bonuses. The patch also includes balance, economy, and bug-fix adjustments.", keyChanges: ["Homestead Manor: gathering, building, and delivery-order progression.", "Realm of Void: solo combat gauntlet using preset martial arts/Internal Skills.", "Jianghu Campaign: unifies 8 older PvP battlefields into rotating/permanent modes with campaign points/rewards.", "New progression: Peerless Masters groups drop signature-art manuals; Jianghu Internal / extend capstone bonuses.", "Other adjustments/fixes: retains info after equip; / behavior adjustments; 2024/1/13 20:00 auction; level/count limits adjusted; non- cannot provide. Fixes include teleport, target not refreshing, - inner recovery limit invalid. Extra source 3153 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3151", extraSources: [{ url: "https://9y.bfage.com/news/detail/3153", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Jan 12",
-    zh: {
-      title: "青山隱龍：家園山莊、虛無之境與征戰江湖",
-      summary: "「青山隱龍」新增家園山莊（採集、建造、訂單交付）與虛無之境單人預設配裝試煉。征戰江湖整合拭劍問道、雪龍冰境、古墓戰場等八種舊戰場為輪替/常駐模式並加入征戰點數。絕頂高手新增組別並掉落鎮派武學札，江湖內功寒宵訣、醉仙篆延伸既有內功頂層加成。另含平衡、經濟與修正調整。",
-      keyChanges: [
-        "家園山莊：採集、建造與訂單交付養成。",
-        "虛無之境：預設配裝單人戰鬥試煉。",
-        "征戰江湖：整合八種舊PvP戰場為輪替/常駐模式，加入征戰點數獎勵。",
-        "養成新增：絕頂高手新增組別掉落鎮派武學札；江湖內功寒宵訣/醉仙篆延伸頂層加成。",
-        "其他調整/修正：招式圖解本裝備後快捷欄保留資訊；魔心連環手魔睛迷蹤/魔道橫行調整；2024/1/13 20:00鬼市拍賣行上架；追殺幫會等級/數量限制調整；非江湖名俊無法提供幫會人氣。修正沈家背草可傳送、金烏島下山試煉聖梅秘訣目標不刷新、追命十三劍劍出封喉-森羅內力恢復限制失效。附加來源3153已列出但正文無法擷取。"
+  {
+    "id": "3151",
+    "date": "2024-01-10",
+    "titleEn": "Green Mountain Hidden Dragon: manor, void realm and campaign PvP",
+    "type": "systems",
+    "summary": "Green Mountain Hidden Dragon adds Homestead Manor, where players gather, build and deliver orders to expand their estate, and Realm of Void, a solo gauntlet using preset builds. Jianghu Campaign consolidates eight older PvP battlefields into weekly rotating event fields and permanent fields with campaign points. New Peak Masters groups drop school-art scrolls, and Emei's Golden Summit Buddha Light, Xingtian's Internal Skills and Night Owl items are rebalanced.",
+    "keyChanges": [
+      "New costumes: the White Crane Forgets the Machine outfit, the Clear Splash Umbrella sword sheath (supreme single sword) and Whirlwind Star (supreme saber), plus the bracelets Song of Peach Blossoms, Biting the Green Mountain, Ten Thousand Maple Leaves and Plain Snow.",
+      "Jianghu Diligent Cultivation season 6 runs from Jan 12 to Mar 27 at 23:59 with the Cloud Shade Cold Robe outfit.",
+      "Homestead Manor opens from the estate guide: players gather, build and deliver orders to expand the manor and earn rewards, with Uncle Da's Green Mountain Retreat rewards quest and empty orders refreshing at midnight.",
+      "Realm of Void opens from My Combat: gear, Internal Skills, meridians and arts carry in, but each run can only use 3 preset non-scattered sets, and players clear guardians one by one for rewards.",
+      "Jianghu Campaign consolidates eight battlefields: Sword-Testing Inquiry, Snow Dragon Ice Realm, Into Eternal Night and Villain Valley rotate weekly on Wednesday and Sunday from 18:00 to 23:00, while Ancient Tomb, Ladder Arena, Three Leagues and Sect War stay permanent.",
+      "Campaign quests pay campaign points and campaign score for rewards, Villain Valley revive is improved, and outer-domain identities and shops drop battlefield score requirements.",
+      "Peak Masters' Villain groups now award loot to the team landing the final hit, and two new groups, Notorious and Desperate Villain, spawn at 12:00, 16:00, 20:00 and 22:00 on Splendid Rivers and Mountains servers before Soul Shatter.",
+      "Killing the new bosses grants school-art scrolls that teach the first two layers of school sets at sect masters, with participation rewards within 30 m; the scrolls stop working after Soul Shatter opens.",
+      "New illustration effect Ode: Meridian Guard (levels 1, 2, 3 and 7), quick-bar style Dark Gold, and guild dividend payouts arranged by the guild master.",
+      "Illustration books stay visible in the quick bar after being equipped, Demonic Heart Chain Hand's Demonic Eye Maze now includes self-inflicted Demon Qi damage, and Demonic Path Rampage no longer absorbs self-damage.",
+      "Emei Golden Summit Cotton Palm's Golden Summit Buddha Light is reworked: layers 1-5 reduce damage by 5-25% instead of 50-75%, layers 6-13 extend to 75% with enhanced Brahma Heart at 11-13, and pages 6-13 sell at the transmission elder.",
+      "Emei Three Yang Opens Peace grants Three Yang on ground startup at layers 1-7, while the Convergence auto-triggered Buddha Light requires no active buff and has a 20-second lockout.",
+      "Xingtian's Heavenly General Divine Book and Convergence gain 8% move damage and 20% move damage reduction at layer 5, and Ganqi Secret Record's Heroic Wrath and Tread the Homeland are adjusted.",
+      "Night Owl items: nearby ungrouped Night Owl users show as masked in the team panel, and their info is hidden during team training and teaching.",
+      "Other adjustments: the Ghost Market auctions Jan 13 at 20:00, guild pursuit limits change, non-Notable guild members cannot provide popularity, and four hidden-sect master tournaments require infamy under 2000.",
+      "Fixes: teleporting while carrying grass for the Shen family, Sacred Plum Secret blocking quest objective refreshes on Golden Crow Isle, Life-Chasing Thirteen Swords' Internal recovery lock, trees trapping NPCs, and stun not interrupting casts.",
+      "Fixes: Spring River Flower Moon Night's Last Night's Dream of Falling Flowers crit error."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3151",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3153",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Jan 12",
+    "zh": {
+      "title": "青山隱龍",
+      "summary": "青山隱龍新增家園山莊玩法，可透過採集、建造與交付訂單擴建山莊；虛無之境則以預設三套武學逐關挑戰守衛。征戰江湖整合拭劍問道、雪龍冰境等八個舊戰場，分為每週輪換的活動戰場與常駐戰場；另新增惡名昭彰、窮凶極惡絕頂高手，並重做峨眉金頂佛光與刑天內功。",
+      "keyChanges": [
+        "新增風物志服飾「白鶴忘機」，至尊單劍武器「空濺傘鞘」與至尊單刀「飆星刀鞘」，以及手環歌盡桃花、咬定青山、丹楓萬葉、素雪凝華。",
+        "「勤修江湖」第六期於2024年1月12日至3月27日23:59開放，30級並啟動激勵可領「雲翳寒裳」。",
+        "家園山莊可由山莊領路人前往，透過採集、建造、交付訂單擴建並獲獎勵，達叔處新增青山隱獎勵任務，空訂單次日0點刷新。",
+        "虛無之境可於「我的戰鬥」進入，裝備、內功、經脈與武學皆可帶入，但每次僅能使用已設定的三套非散招套路，逐關挑戰守衛後領取回報。",
+        "征戰江湖整合拭劍問道、雪龍冰境、遁入永夜、惡人谷、古墓戰場、天梯擂臺、三盟爭霸與宗派戰；前四者每週三、日18:00至23:00輪換，其餘依原時間常駐。",
+        "完成征戰任務可獲征戰積分與征戰點，惡人谷復活機制優化，外域武林身份與商店移除戰場積分條件。",
+        "絕頂高手兇神惡煞改由最後一擊團隊拾取，新增惡名昭彰與窮凶極惡兩組，於錦繡江山開啟且魂碎九重未開啟時，每日12、16、20、22點隨機出現。",
+        "擊殺新首領可獲鎮派武學札，於各派掌門學習鎮派套路第一、二層，30米內玩家可獲參與獎；魂碎九重開啟後武學札失效。",
+        "新增圖解效果頌歌：護脈（1、2、3、7級）、快捷欄暗金風格，以及幫會積分分紅功能。",
+        "圖解本放入快捷欄裝備後保留資訊；魔心連環手「魔睛迷蹤」破防後的魔氣縱橫傷害納入自身所受傷害，「魔道橫行」不再吸收自身造成的傷害。",
+        "峨眉金頂佛光重做：1至5層減傷由50%至75%改為5%至25%，6至13層最高75%，11至13層強化下一擊梵心降魔，6至13頁於傳功長老出售。",
+        "峨眉三陽開泰1至7層在地面起手即可獲得三陽；會意功自動觸發的金頂佛光需自身無此狀態且觸發後20秒內無法再釋放。",
+        "刑天天將神書與會意功第五層觀釁伺隙額外增加8%招式傷害、堅如磐石額外減免20%；干戚秘錄「武雄怒」與「踏故土」效果調整。",
+        "夜梟道具調整：組隊介面中附近未組隊的夜梟使用者顯示為蒙面人，團練與授業時無法查看其資訊。",
+        "其他調整：1月13日20:00鬼市拍賣行上新，追殺幫會等級與數量限制調整，非江湖名俊成員無法提供幫會人氣，四個隱世師門大會需戕屠值低於2000。",
+        "修正：沈家背草狀態可傳送、金烏島下山試煉使用聖梅秘訣導致任務目標不刷新、追命十三劍「劍出封喉-森羅」內力恢復限制失效、樹木卡住NPC、僵直未打斷目標招式。",
+        "修正：【春江花月夜】「昨夜閑潭夢落花」暴擊異常。"
       ],
-      sourceNote: "改版公告 · 1月12日上線"
+      "sourceNote": "改版公告 · 1月12日上線"
     }
   },
- { id: "3107", date: "2023-11-08", titleEn: "Golden Crow Dawn: Hidden Sight Harbor and Mirage season three", type: "zone", summary: "Golden Crow Dawn expands Golden Crow Island with Hidden Sight Harbor: new reputations (/ and / / / effects), 20 weekly challenge elites (20 each, weekly, max 200), Wokou Treasure Transport, and weekly Raid on Eight-Eye City (1200 raid reputation, 100, 2000). Island systems gain stats/contribution UI, stronghold random enhancements on 0→1 upgrade, and 10-min stronghold respawn cooldown. Mirage Mirrorscape Season 3 adds mirror blessing (special moves consume), scene mechanic, and season challenge rewards. Heavenly Adversity adds Wed 20:00 - and Fri 20:00 -.", keyChanges: ["Hidden Sight Harbor: reputations, 20 weekly elites (max 200 /week), Wokou Treasure Transport rewards, Raid on Eight-Eye City weekly event.", "Golden Crow Island systems: stats/contribution UI, contribution ranking/rewards expanded to 200, stronghold 0→1 random enhancement (contest phase), 10-min stronghold respawn cooldown.", "Mirage Mirrorscape S3: mirror blessing, scene effect, season challenge -, shop -; old mirror blessing/scene adjusted.", "Heavenly Adversity/other adjustments: team and small-group added; removes Wed/Fri; reward rules and 2023/10/19-10/26 resource rate x4; remove closed / entries; master score weekly reset; deletable; 12s restriction; tied to; annotation removed; auto-block optimization; overflow; entry requires etc.", "Fixes: 13 verified fixes including, target click, camera,,,,,,,,,, 18. Extra source 3108 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3107", extraSources: [{ url: "https://9y.bfage.com/news/detail/3108", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Nov 10",
-    zh: {
-      title: "金烏破曉：目隱港與萬影鏡天第三季",
-      summary: "「金烏破曉」擴充金烏島目隱港：新增目隱港/突襲八目城等聲望與效果、20個每週挑戰精英（每個20金烏值，每週最多200）、倭寇運寶與突襲八目城（1200突襲聲望/100金烏值/2000赤金值）。島上新增統計/貢獻介面、據點0→1隨機強化、據點復活10分鐘冷卻。萬影鏡天第三季加入鏡祝技貫古今（破鏡值釋放特殊招式）、觀天秘術場景機制與賽季挑戰獎勵。天勢逆境新增週三萬年火龜-團隊、週五姑蘇秘藏-小隊。",
-      keyChanges: [
-        "目隱港：聲望、20個每週精英（單次20金烏值/週最多200）、倭寇運寶、突襲八目城每週活動。",
-        "金烏島系統：統計/貢獻介面、貢獻榜與獎勵擴至200人、據點升級1級隨機強化（角逐階段生效）、據點復活10分鐘冷卻。",
-        "萬影鏡天第三季：鏡祝技貫古今、觀天秘術場景效果、賽季挑戰腰飾-溫如玉、商店腰飾-暗浮煙。",
-        "天勢逆境/其他調整：新增萬年火龜-團隊與姑蘇秘藏-小隊；絕頂高手移除週三/五萬年火龜；遠渡金烏倭寇運寶獎勵規則與10/19-10/26資源速率x4；移除關閉玩法介面/成就；西山古墓大師成績週一6點清零；解除敵對書可刪除；策馬奔騰12秒限制；門派裝備兌換綁九陰志；金頂綿掌三陽開泰批註移除；自動招架/授業頓悟灌注溢出優化；秘寶禁地需江湖名俊等。",
-        "修正：13項已驗證修正（查找生活師傅、目標點選、左鍵視角、攻木法式受武器打擊傷害、寂月灣傳送門、臥虎藏龍通用調息、纏手特效描述、萬影殘篇離苦、非參戰入駐地戰、颯風扇訣輕功扣除、小體型幫會服飾模型、攻克敵寇聖梅秘訣計數、廉山宗18重名望）。附加來源3108已列出但正文無法擷取。"
+  {
+    "id": "3107",
+    "date": "2023-11-08",
+    "titleEn": "Golden Crow Dawn: Hidden Sight Harbor and Mirage season three",
+    "type": "zone",
+    "summary": "Golden Crow Dawn expands Golden Crow Island with Hidden Sight Harbor: new reputations, 20 weekly challenge elites, Wokou Treasure Transport and a weekly Raid on Eight-Eye City. Island systems gain achievements, stronghold tuning and adjusted transport rewards. Mirage Mirrorscape opens season 3 with the Skill Through the Ages blessing, Observatory Feng Shui and season challenges, while Peak Masters and Heavenly Adversity reshuffle the Fire Turtle schedule.",
+    "keyChanges": [
+      "Hidden Sight Harbor expands Golden Crow Island with new modes and shops, reputations for Hidden Sight Harbor and Raid on Eight-Eye City, and reputation effects for Lanxi Pavilion, Lianshan Sect, Five Qi Fort and Eight-Eye City.",
+      "Twenty challenge elites in Hidden Sight Harbor each grant 20 Golden Crow points once per week for a weekly maximum of 200, alongside new island quest and event achievements.",
+      "Wokou Treasure Transport: defeating a treasure-bearing Wokou gives the killer's faction 500 faction resources and nearby faction members 50 personal points.",
+      "The expert leisure point shop adds ruler and Flame Order smithing blueprints, and the martial arts panel adds a Favorites feature for Internal Skills, sets, moves and formations.",
+      "Peak Masters removes the Wednesday and Friday night Ten-Thousand-Year Fire Turtle, which moves to Heavenly Adversity as a Wednesday 20:00 team challenge with a Friday 20:00 Gusu Secret Cache squad challenge.",
+      "Team and squad challengers must be in the correct group before combat begins or they are removed from the scene.",
+      "Golden Crow Isle's stronghold daily resource rate is quadrupled from Oct 19 to Oct 26, stronghold guards are retuned, and the Eight-Eye City reputation text error is fixed.",
+      "Mirage Mirrorscape season 3 opens: the Mirror Blessing Heaven-Man Unity becomes Skill Through the Ages, letting players choose a special move paid with Mirror-Break points earned from kills.",
+      "Season 3 updates Mirror Barrier effects, moves and fragment Internal Skill set stats, adds the Observatory Feng Shui effect that stacks Observing Heaven to 10 for random triggers, and adds season challenges rewarding the Warm as Jade waist ornament.",
+      "Luoyang's Mirror Guide shop swaps Blood Battle Universe Red for the season 3 Dark Floating Smoke waist ornament.",
+      "Other: closed modes are removed from the Diligent Cultivation activity list and mission tasks, Five Elements Heavenly Palace and Night Raid on the Imperial City achievements are removed, and Western Mountain Ancient Tomb master scores reset Monday at 06:00.",
+      "Other: hostile books can be deleted, Changle Escort's Scattered Move Spur the Horse gains a 12-second lockout after attacking, and school equipment exchange now depends on the Nine Yin record stage.",
+      "Fixes: nearest life master search, clicking target names, left-mouse camera control, unarmed Attack Wood Formula taking weapon damage bonuses, Silent Moon Bay portals, and Roaming Dragon Swordplay's Crouching Tiger refreshing the shared recovery of other sets."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3107",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3108",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Nov 10",
+    "zh": {
+      "title": "金烏破曉",
+      "summary": "金烏破曉擴建金烏島目隱港，新增目隱港與突襲八目城名望、嵐羲閣等勢力聲望效果、20個每週挑戰精英與倭寇運寶玩法。萬影鏡天開啟第三賽季，鏡祝改為「技貫古今」，新增觀天秘術風水與賽季挑戰；另調整絕頂高手與天勢逆境的首領時程。",
+      "keyChanges": [
+        "金烏島新增目隱港區域與商店，新增目隱港、突襲八目城名望，以及嵐羲閣、廉山宗、五氣堡、八目城名望效果。",
+        "目隱港新增20個挑戰精英，每次擊敗可獲20點金烏值，每個精英每週一次、每週上限200點，另新增任務與活動成就。",
+        "倭寇運寶：擊敗運寶倭寇可使所屬陣營獲得500點陣營資源，50米內同陣營俠士可獲50點個人貢獻。",
+        "專家休閒點商店新增尺與焚天令鐵匠圖紙；武學介面新增「我的最愛」，可收藏內功、套路、招式與陣法。",
+        "絕頂高手移除週三、週五晚的萬年火龜，改於天勢逆境週三20:00團隊挑戰，並新增週五20:00姑蘇秘藏小隊挑戰。",
+        "團隊與小隊活動開始後，不符隊伍類型者將被移出場景，須在開戰前保持正確隊伍。",
+        "金烏島據點守衛強度優化，10月19日至26日據點任務資源累積速率提升為4倍，並修正八目城名望譯文錯誤。",
+        "萬影鏡天第三賽季開啟，鏡祝「天人合一」改為「技貫古今」：入場可選特殊招式，以擊敗對手取得的破鏡值釋放。",
+        "新賽季更新鏡障效果、招式與殘篇內功套裝屬性，新增觀天秘術風水（觀天樓附近暴擊疊加觀天，10層隨機觸發），並新增獎勵腰飾溫如玉的賽季挑戰。",
+        "洛陽鏡天引者商店移除血戰乾坤赤，更換為第三賽季腰飾暗浮煙。",
+        "其他：勤修活動列表與使命任務移除已關閉玩法，成就移除五行天宮與夜探皇城相關內容，西山古墓大師等級成績改為每週一6點清零。",
+        "其他：敵對書可刪除，長風鏢局散手策馬奔騰新增攻擊後12秒內無法使用的限制，門派裝備兌換條件改為對應九陰志階段。",
+        "修正：最近生活師傅搜尋失效、無法點選目標名字、左鍵視角偶爾失靈、徒手攻木法式受武器傷害加成、寂月灣不顯示傳送門、游龍劍法臥虎藏龍刷新通用調息。"
       ],
-      sourceNote: "改版公告 · 11月10日上線"
+      "sourceNote": "改版公告 · 11月10日上線"
     }
   },
- { id: "3065", date: "2023-08-24", titleEn: "Tides Rise over the Azure Sea: Golden Crow Island and manual refinement", type: "zone", summary: "Tides Rise over the Azure Sea opens cross-server Golden Crow Island for servers completing. Players choose (peaceful) or (PvP) before entry (no in-island switch; reselect on re-entry). The island adds faction reputation, base building, and cross-server war for servers completing (allocated by official server strength), opening Aug 28 20:00 with phases including Sat 20:00-21:00. Heavenly Adversity adds team/small-group bosses with 10-min signup and World Auction rewards distributed by contribution. Illustrated Manual refinement adds unlock/wash/transfer (5 unlocks, first wash 4 attributes+1 effect, cost, can improve attribute wash, transfer consumes source/binds target/preserves annotation). New naginata long-staff weapon and Diligent Cultivation term 5.", keyChanges: ["Golden Crow Island: cross-server zone, / entry modes, faction reputation/base building; war for servers, opens 8/28 20:00, Sat 20:00-21:00.", "Heavenly Adversity: team/small-group bosses for servers, 10-min signup, team/party lock after battle start, World Auction rewards by contribution.", "Illustrated Manual refinement: unlock/wash/transfer via; 5 unlocks; first wash 4 attributes+1 effect; improves attribute wash; transfer consumes complete source, binds target, preserves painter annotation (wash probability: see source notice).", "New content: naginata long-staff weapon,, new /, / support, Diligent Cultivation 5th term.", "Other adjustments/fixes: monthly reward timing/5x; 12h, kick 20/day; temporarily closed (invalid, / removed); moved to sects; 8/26 20:00; carry-in aligned with; effective-affix rule change (remove; 3+ must include / /); updated; 49 clears; close /. Fixes: / book pages unusable, slow abnormal. Extra source 3066 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3065", extraSources: [{ url: "https://9y.bfage.com/news/detail/3066", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Aug 25",
-    zh: {
-      title: "碧海潮生：金烏島與圖解本洗煉",
-      summary: "「碧海潮生」開啟跨服金烏島（九陰志錦繡江山二內伺服器），入島前選擇閑雲野鶴或戕屠無常（島內不可切換，需退出重選）。新增陣營名望、據點建設與逐鹿金烏跨服戰事（魔蹤乍現伺服器，依官方綜合實力分配，8/28 20:00開啟，奇襲週六20:00-21:00）。天勢逆境新增團隊/小隊首領（倭寇跳樑後開啟，10分鐘報名，世界競拍獎勵按貢獻分配）。圖解本洗煉新增解鎖/洗煉/轉移：5次解鎖、首洗4屬性+1圖解效果、消耗圖解點，翡翠墨玉璜可提升屬性洗煉，轉移消耗來源本並綁定目標本（保留畫師批註）。新增薙刀與勤修江湖第五期。",
-      keyChanges: [
-        "金烏島：跨服區域，閑雲野鶴/戕屠無常雙模式；陣營名望/據點建設；逐鹿金烏8/28 20:00開啟，奇襲週六20:00-21:00。",
-        "天勢逆境：團隊/小隊首領，10分鐘報名，戰鬥後鎖隊伍，擊敗後世界競拍按貢獻分配。",
-        "圖解本洗煉：解鎖/洗煉/轉移，5次解鎖、首洗4屬性+1圖解效果，圖解點消耗；翡翠墨玉璜提升屬性洗煉；轉移消耗完全本、綁定目標本、保留批註（概率見來源公告）。",
-        "新增內容：長棍薙刀、奇門鐵匠圖紙、風物志/靈寵、簫/重劍淬煉、勤修江湖第五期幽蘭儷。",
-        "其他調整/修正：西山古墓對抗榜改月獎5倍與時間；幫會禪讓12小時公示、踢人20人/日；東海暫關閉並移除落腳點/船夫/使者；門派絕學兌換移至各門派；鬼市拍賣行8/26 20:00；四相逐鹿可帶入與古墓戰場一致；火浣台副套路有效詞條規則調整；跨服天梯禁用更新；玄冥真罡49層清絮亂；關閉私牙交易/離線打工官銀投放。修正心齋秘篆/若水神典書頁無法使用、浮花訣笑春風減速異常。附加來源3066已列出但正文無法擷取。"
+  {
+    "id": "3065",
+    "date": "2023-08-24",
+    "titleEn": "Tides Rise over the Azure Sea: Golden Crow Island and manual refinement",
+    "type": "zone",
+    "summary": "Tides Rise over the Azure Sea opens cross-server Golden Crow Island for servers past Splendid Rivers and Mountains, adding reputation, faction relations, stronghold building and the cross-server Golden Crow Contest. Players choose Peaceful Wanderer or Slaughter Impermanence before entry. The patch also adds Heavenly Adversity, illustration-book refinement with attributes and effects, the naginata weapon type and a broad set of guild, faction-board and quality-of-life changes.",
+    "keyChanges": [
+      "Golden Crow Crossing opens cross-server for servers that completed Splendid Rivers and Mountains, entered from My Combat.",
+      "Players explore the island, build faction relations to activate reputation and morale, and earn martial arts and pills from the factions they support.",
+      "Servers past Demon Traces Emerge get the Golden Crow Contest, a cross-server faction war where players build strongholds and fight for their camp.",
+      "Players choose Peaceful Wanderer or Slaughter Impermanence mode before entering and cannot switch while on the island.",
+      "Server shards pair Formosa (World) with Murong Clan and place Sword Without Name alone, with the contest Sunday 19:30-21:00, raid Saturday 20:00-21:00, auction Sunday 21:15-23:15 and rewards mailed at 23:17.",
+      "Contribution leaderboards reset Monday 00:05, hidden-identity states do not carry in or out, dead players earn no contribution or contest points, and each faction adds a visual effect plus a Swift Travel Pill for movement speed.",
+      "Heavenly Adversity opens to servers past Wokou Rampage with team and squad boss modes, a 10-minute sign-up window, fixed groups once combat starts, and World Auction rewards split by contribution with unsold lots destroyed.",
+      "Illustration refinement arrives: manuals earned from Golden Crow Crossing and other modes are annotated by painters, unlocking 5 times to add extra attributes and illustration effects.",
+      "Refinement costs illustration points from Golden Crow Crossing and daily activity, with the first 3 refinements free of silver for Notables and 5 taels from the fourth.",
+      "The first refinement rolls 4 attributes and 1 illustration effect, later refinements only reset attributes, and spending Emerald Ink Jade Huang can raise rarity and improve effect quality.",
+      "The naginata joins as a new long-staff weapon, with exotic weapon smithing blueprints and new costume items: single sword Plain Wall Dust, pets Snow-Searching Raccoon and Ink-Faced Raccoon, and the banished immortal banner.",
+      "Refinement adds flute and heavy sword support and covers Attack Wood Formula, Nine Thoughts Seal and Spring River Flower Moon Night, with treasure move refinement for those sets plus Rock Melt Slash.",
+      "Jianghu Diligent Cultivation season 5 opens after the Aug 25 maintenance with the Hidden Orchid Pair outfit.",
+      "Western Mountain Ancient Tomb faction boards now post daily at 11:00, and faction and battlefield rank rewards pay monthly on the 1st at 12:00 at five times the old value.",
+      "Guild abdication adds a 12-hour public notice, guild kicks cap at 20 per day excluding voluntary leaves, and cancelling an abdication asks for confirmation.",
+      "Other: the Eastern Sea islands close temporarily, unnamed island waypoints expire, sect ultimate shops move inside each school, and the Ghost Market auctions Aug 26 at 20:00.",
+      "Fixes: some Heart Studio Seal and Ruoshui Divine Code pages were unusable, and Floating Flower Formula's Laughing Spring Wind slow was wrong."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3065",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3066",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Aug 25",
+    "zh": {
+      "title": "碧海潮生",
+      "summary": "碧海潮生為完成錦繡江山的伺服器開啟跨服遠渡金烏：玩家可探索金烏島、經營勢力名望與鬥志，並在逐鹿金烏中跨服建設據點爭奪獎勵，入島前須選擇閑雲野鶴或戕屠無常模式。另新增天勢逆境、圖解本洗煉、長棍武器薙刀，並調整幫會、勢力對抗榜與多項介面。",
+      "keyChanges": [
+        "遠渡金烏於完成九陰志錦繡江山的伺服器開啟，可從「我的戰鬥」進入。",
+        "玩家可在金烏島自由探索、經營各勢力關係以啟動名望與鬥志，並向有貢獻的勢力換取武學與丹藥。",
+        "已完成魔蹤乍現的伺服器開放逐鹿金烏跨服對戰，玩家可在島上建設陣營據點、為陣營累積資源。",
+        "入島前須選擇閑雲野鶴或戕屠無常模式，島內無法自行切換，須退出後重新選擇。",
+        "跨服分區為福爾摩莎（舉世）與慕容世家一區、劍無名一區；角逐期週日19:30至21:00、奇襲週六20:00至21:00、競拍週日21:15至23:15，獎勵23:17郵寄。",
+        "貢獻排行榜週一00:05清榜，藏頭露尾狀態無法帶入或帶出，死亡狀態不計貢獻與逐鹿點，入島依陣營獲得特效並可領取提升移動速度的神行丹。",
+        "天勢逆境於完成倭寇跳樑的伺服器開啟，分團隊與小隊首領，報名10分鐘、開戰後不得換隊，獎勵經世界競拍依貢獻分配，流拍則銷毀。",
+        "新增圖解本洗煉：由遠渡金烏等玩法取得圖解本，經畫師批註後可解鎖5次並洗出額外屬性與圖解效果。",
+        "洗煉消耗圖解點（來自遠渡金烏與每日活躍度），江湖名俊每日前3次免整銀，第4次起每次5兩。",
+        "首次洗煉隨機4條屬性與1條圖解效果，之後僅能重置屬性；額外消耗翡翠墨玉璜可提升稀有度與效果品質。",
+        "新增長棍類武器薙刀、奇門武器鐵匠圖紙；新風物志單劍素壁塵、靈寵照雪狸奴與墨相狸奴、擂旗謫仙。",
+        "淬煉新增簫與重劍類，並支援攻木法式、九思篆、春江花月夜；寶物招式洗煉新增上述套路與岩融斬。",
+        "「勤修江湖」第五期於8月25日維護後開啟，30級並啟動激勵可領「幽蘭儷」。",
+        "西山古墓勢力對抗榜與戰場等級榜改為每日11點放榜，勢力對抗榜獎勵改為每月1日12點發放且為原本5倍。",
+        "幫會禪讓新增12小時公示期，每日踢人上限20人（主動退幫不計），取消禪讓增加確認提示。",
+        "其他：東海蓬萊島、俠客島、無極島暫時關閉，無名小島落腳點失效，門派絕學兌換商店移至各門派內，8月26日20:00鬼市拍賣行上新。",
+        "修正：心齋秘篆與若水神典部分書頁無法使用，晴芳宮浮花訣「笑春風」減速效果異常。"
       ],
-      sourceNote: "改版公告 · 8月25日上線"
+      "sourceNote": "改版公告 · 8月25日上線"
     }
   },
- { id: "3033", date: "2023-06-28", titleEn: "Four Symbols Contend: guild war and the Ink Jade Fairy mode", type: "mode", summary: "Four Symbols Contend adds Ink Jade Fairy with ancient-score, faction Internal, and technique book (sold in Suzhou/Qingfang Palace; target becomes target + 10 within 8m, with extra effects at condition). It also introduces the Four Symbols Contend guild-war mode with its own interface and carry-in rules, plus the new wrapped-fists weapon type/blueprints/trade categories. Little Night Palace is tuned with a guidance buff and boss adjustments.", keyChanges: ["Ink Jade Fairy:,, (8m/10 targets; extra -conditional effects).", "Four Symbols Contend: new guild-war mode with dedicated interface and carry-in rules; adds guild-war kill/enemy-escort stats.", "New equipment/content: wrapped-fists weapon type, blueprints/ /trade categories; adds /; mall adds.", "Other adjustments: no longer drops, adds buff, - tuned (phase 1 5s→10s, all-phase hits →6). Temporarily closed / / (shops moved 903,569); / / Sun spawn 20:00→21:00; / aligned with; moved / / to Suzhou; adds; weekly target adds; to; identity condition; temporarily closed.", "Fixes: 12 verified fixes including, not removed,, lip text swapped,,, damage type display, auto-mount+item skill unusable, match fail, cannot view equipment, shown as, death. Extra source 3034 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/3033", extraSources: [{ url: "https://9y.bfage.com/news/detail/3034", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Jun 30",
-    zh: {
-      title: "四相逐鹿：墨玦仙子與幫會戰",
-      summary: "「四相逐鹿」新增墨玦仙子玩法：古譜武學浮花訣（墨玦）、勢力內功古仙籍、武技書花襲（墨玦）（蘇州高忠旺/晴芳宮雲燕販售；目標改為目標及8米內10目標，滿足九陰志條件有額外效果）。新增幫會戰玩法四相逐鹿（獨立介面與可帶入規則）及纏手武器類型/圖紙/交易分類。小夜宮調整新增東方淩少指導並調整百魔之精-喚雷。",
-      keyChanges: [
-        "墨玦仙子：浮花訣（墨玦）、古仙籍、花襲（墨玦）（8米內10目標，九陰志條件追加效果）。",
-        "四相逐鹿幫會戰：獨立介面與可帶入道具規則；新增幫會戰擊殺/敵對鏢行切磋統計。",
-        "新增內容：纏手武器類型、圖紙/璞具/交易分類；寶物招式洗煉新增浮花訣/浮花訣（墨玦）；商城勢力內功參悟本新增古仙籍減修為消耗。",
-        "其他調整：小夜宮不再掉落禁地武器、增加東方淩少指導、百魔之精-喚雷調整（一階段解除5→10秒，全階段命中全團→6人）。暫關馳援星垂/銀鉤舫/快活島（商店移成都903,569）；三爪雪猿/火麒麟/雙嬌週日20:00→21:00；老八派四內/六內兌換數量與傳功長老一致；隱鱗使者/弈行者/卿雪移至蘇州；洛陽中原物資商人增纏手兌換；六內後幫會戰週目標增江湖內功突破密卷；駐地佔領收益入幫會多寶格；初出茅廬身份條件完善；裝備銘刻暫關。",
-        "修正：12項已驗證修正（望輝洲巡邏望輝卡流程、大俠很忙奉命閹割未刪除、青雲堡郭棣神火飛鴉、易容上下唇文字顛倒、幫會任務描述、無極島攻城炮臺遮擋、幻欲劍龍蛇旋轉傷害屬性顯示、自動上馬用道具技能不可用、雪龍冰境匹配失敗、觀戰無法看裝備、毒蛤經顯示毒蟾功、雲峰決戰準備期魔氣縱橫死亡）。附加來源3034已列出但正文無法擷取。"
+  {
+    "id": "3033",
+    "date": "2023-06-28",
+    "titleEn": "Four Symbols Contend: guild war and the Ink Jade Fairy mode",
+    "type": "mode",
+    "summary": "Four Symbols Contend adds Ink Jade Fairy, a Qingfang Palace storyline that awards the ancient-score Floating Flower Formula (Ink Jade), the faction Internal Skill Ancient Immortal Register and the Flower Raid (Ink Jade) technique. It also launches the Four Symbols Contend guild war with kill and escort tracking, introduces the wrapped-fist weapon type with blueprints and trade categories, and reworks Little Night Palace with a dungeon buff and toned-down Thunder Call.",
+    "keyChanges": [
+      "Ink Jade Fairy opens from its own interface and follows the Qingfang Palace story, introducing the ancient-score art Floating Flower Formula (Ink Jade).",
+      "The faction Internal Skill Ancient Immortal Register arrives for Qingfang Palace, and its insight book in the mall reduces cultivation cost.",
+      "Flower Raid (Ink Jade) is sold by Gao Zhongwang in Suzhou (457,779) and Yun Yan at Qingfang Palace (1776,-705), with Pei Lanbi selling its annotation book.",
+      "Flower Raid (Ink Jade) slightly raises move damage and changes the target to the target plus 10 enemies within 8 m, unlocked at full 3 layers by Splendid Rivers, Wokou Rampage or Soul Shatter record.",
+      "Activating the technique changes the move effects of the whole set, and Floating Flower Formula and its Ink Jade version join the treasure move refinement pool.",
+      "The wrapped-fist weapon type debuts with blueprints and materials, and the auction house adds wrapped-fist weapon and material categories.",
+      "Four Symbols Contend opens to guild members from My Combat, with its own rules and rewards screen, guild-war kill tracking and enemy-guild escort sparring stats.",
+      "Little Night Palace no longer drops forbidden-zone weapons and instead grants Eastern Ling Shao's Guidance: all damage +30%, 30% Yang damage against Guan Caiting, a chance to clear drunkenness against Xie Zongxiao and a chance to ignore music effects against Meng Zizhen.",
+      "Hundred Demon Essence's Thunder Call now takes 10 seconds to dispel in phase one and hits at most 6 players per cast instead of the whole raid.",
+      "Relief for Starfall, Silver Hook Boat and Merry Island is under optimization, so players cannot enter for now and their exchange shops move to Chengdu (903,569).",
+      "The Three-Claw Snow Ape, Fire Qilin and Twin Beauties now appear Sundays at 21:00 instead of 20:00.",
+      "Wudang, Shaolin, Emei, Beggar, Junzitang, Jinyiwei, Tangmen and Joyful fourth-Internal exchanges plus sixth-Internal and art exchanges now cost the same as at the transmission elders.",
+      "The Hidden Scale messenger moves to Suzhou (452,782), the chess walker to (454,782) and Qingxue to (456,777), keeping VIP tickets, Saint Plum Secret insight and Wugue tickets in one district.",
+      "Fixes: the Wanghui patrol event could stall after repeated triggers, Busy Hero did not remove the Ordered Castration effect, and Qingyun Fort boss Guo Di's Fire Crow move behaved incorrectly.",
+      "Fixes: the upper and lower lip text in the makeup screen was reversed, guild quest submission text was wrong, and Wuji Island siege turrets reported a false obstruction."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/3033",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/3034",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Jun 30",
+    "zh": {
+      "title": "四相逐鹿",
+      "summary": "四相逐鹿推出墨玦仙子玩法，晴芳宮古譜武學【浮花訣（墨玦）】、勢力內功【古仙籍】與武技【花襲（墨玦）】同步登場，並開放四相逐鹿幫會戰，加入擊殺與敵對鏢行切磋統計。另新增纏手武器類型與圖紙，小夜宮加入副本增益並下調百魔之精喚雷，多個舊玩法與商人位置一併調整。",
+      "keyChanges": [
+        "墨玦仙子玩法可於專屬介面查看規則，劇情延續晴芳宮，並推出古譜武學【浮花訣（墨玦）】。",
+        "晴芳宮勢力內功【古仙籍】同步登場，商城勢力內功參悟本可減少其修煉修為消耗。",
+        "【花襲（墨玦）】武技書於蘇州高忠旺（457,779）與晴芳宮雲燕（1776,-705）出售，裴蘭壁處另售批註書。",
+        "【破朝霞（墨玦）-花襲（墨玦）】略微提高招式傷害，作用目標改為目標及周圍8米內10個目標，依錦繡江山、倭寇跳樑或魂碎九重進度習得全套3層解鎖。",
+        "啟動武技後本套路招式特效會改變，【浮花訣】與【浮花訣（墨玦）】同步加入寶物招式洗煉庫。",
+        "新增纏手武器類型與圖紙、璞具，交易行新增纏手武器與璞具分類。",
+        "已加入幫會的玩家可從「我的戰鬥-四相逐鹿」查看規則與獎勵，玩法新增幫會戰擊殺統計與敵對幫會鏢行切磋統計。",
+        "小夜宮不再掉落禁地武器，改為提供副本增益「東方淩少的指導」：全傷害提高30%，對關采葶附帶30%陽傷害，對謝宗霄醉酒後有機率清除醉酒，對孟自真機率免疫音律。",
+        "百魔之精喚雷調整：一階段解除時間由5秒延長至10秒，全階段命中人數由全團降至最多6人。",
+        "馳援星垂、銀鉤舫與快活島暫時關閉優化，相關兌換商店移至成都（903,569）。",
+        "三爪雪猿、火麒麟與雙嬌每週日現身時間由20:00改為21:00。",
+        "武當、少林、峨眉、丐幫、君子堂、錦衣衛、唐門與極樂的四內內功兌換，以及六內內功與武學兌換所需道具，統一為與傳功長老處一致。",
+        "隱鱗使者移至蘇州（452,782），弈行者移至（454,782），卿雪移至（456,777），貴賓票、聖梅秘訣參悟與無缺賽事集中於此。",
+        "修正：望輝洲巡邏望輝多次觸發導致卡流程、使用大俠很忙後奉命閹割效果未刪除、挑戰禁地青雲堡首領郭棣神火飛鴉招式異常。",
+        "修正：易容介面上唇與下唇說明顛倒、幫會任務提交描述錯誤、無極島攻城炮臺誤報有遮擋物。"
       ],
-      sourceNote: "改版公告 · 6月30日上線"
+      "sourceNote": "改版公告 · 6月30日上線"
     }
   },
- { id: "2995", date: "2023-04-19", titleEn: "Verses of Intoxicating Fragrance: Little Night Palace and Sunlit Fragrance Palace", type: "zone", summary: "Verses of Intoxicating Fragrance opens treasure forbidden zone Little Night Palace (4/21 18:00 after maintenance) and new zone Sunlit Fragrance Palace with story quest and activity currency. Jianghu art drops from Little Night Palace, while is obtained through Sunlit Fragrance Palace activity. A new lets players preview boss moves and rewards. Diligent Cultivation term 4 “ ” also opens (level 30 + reward).", keyChanges: ["Little Night Palace: new treasure forbidden zone opening 4/21 18:00; new previews boss moves/rewards.", "Sunlit Fragrance Palace: new zone with story quest and activity exchange/currency.", "New Jianghu arts: (Little Night Palace drop), (Sunlit Fragrance Palace activity). Diligent Cultivation term 4 (level 30+).", "Other adjustments: 50→150 and removed 150 /; option (enter couple homestead to place/retrieve when checked); strangers can use furniture but no effect. Lowered difficulty; chat channel adds tab; immune to.", "Fixes: 6 heal value, text display, bag-full target cannot receive title. Extra source 2996 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/2995", extraSources: [{ url: "https://9y.bfage.com/news/detail/2996", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Apr 21",
-    zh: {
-      title: "醉賦晴芳：小夜宮與晴芳宮",
-      summary: "「醉賦晴芳」新增秘寶禁地小夜宮（4/21 18:00維護後開啟）與新區域晴芳宮（劇情任務與活動兌換）。江湖武學醉賦由小夜宮掉落，浮花訣由晴芳宮活動取得。新增秘寶手冊可預覽首領招式與獎勵。勤修江湖第四期「飛香走紅」同步開啟（30級+激勵獎勵）。",
-      keyChanges: [
-        "小夜宮：新秘寶禁地4/21 18:00開啟；新增秘寶手冊可預覽首領招式與獎勵。",
-        "晴芳宮：新區域、劇情任務與活動兌換。",
-        "新江湖武學：醉賦（小夜宮掉落）、浮花訣（晴芳宮活動）。勤修江湖第四期飛香走紅（30級+激勵）。",
-        "其他調整：少俠精修碎銀演武限額50→150兩，關閉整銀演武150雙倍碎銀與神秘高人讚賞；情緣家園傢俱選項（勾選後進入夫妻家園可收回/擺放）；陌生人可使用傢俱但無效果。降低望輝洲舞蹈難度；聊天頻道新增勢力分頁；禁地首領免疫念蘿壩花粉。",
-        "修正：照夜日月輪6層遮天蔽日回血數值、師徒介面文字顯示、背包滿時冰清玉潔煙火目標無法獲得稱號。附加來源2996已列出但正文無法擷取。"
+  {
+    "id": "2995",
+    "date": "2023-04-19",
+    "titleEn": "Verses of Intoxicating Fragrance: Little Night Palace and Sunlit Fragrance Palace",
+    "type": "zone",
+    "summary": "Verses of Intoxicating Fragrance opens the secret treasure forbidden zone Little Night Palace on Apr 21 and the Sunlit Fragrance Palace storyline, which pays activity currency for the new Floating Flower Formula. A secret treasure handbook previews boss moves and rewards, Diligent Cultivation season 4 begins with the Black Clouds Ink outfit, and move detail display plus effect optimization become toggles. Training limits, homestead furniture permissions and a long list of quality-of-life details are also adjusted.",
+    "keyChanges": [
+      "Little Night Palace opens Apr 21 at 18:00 as a secret treasure forbidden zone for parties on servers that have unlocked Demon Traces Emerge.",
+      "The new Jianghu art Drunken Verse is earned through the mode, and the new secret treasure handbook previews boss moves, drops and other details.",
+      "Sunlit Fragrance Palace opens through Tian Ling in Suzhou (300,430), with the Zhang Danling treasure mission from the Suzhou informant (755,488).",
+      "Playing Sunlit Fragrance Palace grants items exchanged for the Qingfang Palace art Floating Flower Formula, whose weapon refinement and treasure washing arrive in a later version.",
+      "Jianghu Diligent Cultivation season 4 opens after the Apr 21 maintenance, giving the Black Clouds Ink outfit at level 30 with Incentive activated.",
+      "Combat settings gain a toggle for detailed move bonus data and another for optimized move effects.",
+      "Wrist-guard refinement now supports Drunken Verse, and the jade doll screen adds quick refinement for refinement tickets after saving the attributes to keep.",
+      "Training limits change: youth refinement raises the silver training cap from 50 to 150 taels, the double-silver bonus after 150 taels closes, and the mysterious master bonus is removed.",
+      "Spouses can now be allowed to handle homestead furniture, while strangers may use furniture without gaining its effects.",
+      "The Wanghui dance is easier, chat channels add a faction tab, and forbidden-zone bosses become immune to Nianluoba pollen.",
+      "Co-op moves now require both partners to know them, covering the Eyebrow Talk Swordplay move Flying Wing Pair and the Linked Heart Swordplay move Hand in Hand.",
+      "Other: the Merry Palace Wugue shop sells the Palace Lord Token, the Ghost Market reopens Apr 22 at 20:00, junk recycling adds Taihua blueprints, and the Oil-Braised Bamboo Shoots text is corrected.",
+      "Fixes: the Night-Lighting Sun-Moon Wheel layer-6 heal value, incomplete master-disciple interface text, and the Ice-Pure Firework failing to grant its title when the target's bag was full.",
+      "Fixes: the Moonlight Flower furniture granted no cultivation, falling to death in the Xingtian sect tournament did not auto-revive, and Xuanming True Aura users wrongly gained Disorder in Starfall City."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2995",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/2996",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Apr 21",
+    "zh": {
+      "title": "醉賦晴芳",
+      "summary": "醉賦晴芳於4月21日開放秘寶禁地小夜宮與晴芳宮玩法，玩家可透過晴芳宮活動兌換新武學【浮花訣】，並以秘寶手冊預覽首領招式與獎勵。「勤修江湖」第四期同步開啟，獎勵服飾「黑雲翻墨」；另新增招式詳細加成與特效開關，並調整演武額度、家園傢俱許可權與多項便利功能。",
+      "keyChanges": [
+        "秘寶禁地小夜宮於4月21日18:00開放，需組隊且伺服器完成九陰志魔蹤乍現後方可進入。",
+        "新江湖武學【醉賦】隨玩法登場，另新增秘寶手冊，可查看首領招式與獎勵等資訊。",
+        "晴芳宮可經蘇州田淩（300,430）前往，並新增使命任務張丹靈·張氏寶藏，可於蘇州包打聽（755,488）接取。",
+        "參與晴芳宮玩法可獲取道具兌換武學【浮花訣】，其武器淬煉與寶物洗煉將於後續版本開放。",
+        "「勤修江湖」第四期於4月21日維護後開啟，30級並啟動激勵可領取「黑雲翻墨」。",
+        "個性設置的戰鬥進階選項新增招式詳細加成資料顯示開關，並可開關招式特效優化。",
+        "護腕淬煉新增【醉賦】；翡翠娃娃淬煉新增快速淬煉，儲存保留屬性後可用淬煉券快速洗煉。",
+        "演武調整：少俠精修特權的碎銀演武限額由50兩提高至150兩，關閉150兩後雙倍碎銀額度，並取消神秘高人加成。",
+        "家園新增情緣操作傢俱選項，勾選後夫妻可收回與擺放傢俱；陌生人拜訪可使用傢俱但無法獲得效果。",
+        "望輝洲舞蹈難度下調，聊天頻道新增勢力分頁，禁地首領免疫念蘿壩花粉效果。",
+        "需與配偶共同釋放的招式，現在要求配偶亦習得該招式，涉及眉來眼去劍「比翼雙飛」與靈犀劍法「執子之手」。",
+        "其他：移花宮柳景薇無缺公子商店可買宮主令，鬼市拍賣行4月22日20:00重開，雜物回收新增太華系列圖紙，油燜春筍說明修正。",
+        "修正：望輝洲內功照夜日月輪6層「遮天蔽日」回血數值錯誤、師徒介面文字顯示不全、目標背包滿時冰清玉潔煙火無法給予稱號。",
+        "修正：傢俱「月華流照」使用後不獲修為、刑天城師門大會摔死不會自動復活、玄冥真罡內功進入星垂城被誤加紊亂。"
       ],
-      sourceNote: "改版公告 · 4月21日上線"
+      "sourceNote": "改版公告 · 4月21日上線"
     }
   },
- { id: "2941", date: "2023-01-11", titleEn: "Heroic Glow of the Vast Sea: Wanghui Isle and forbidden-zone overhaul", type: "sect", summary: "Heroic Glow of the Vast Sea adds hidden sect Wanghui Isle : entry via Xingtian City linked-sect quest, unaffiliated wanderer, or random encounter; martial arts (unarmed) and (single sword); Yang Internal Skills and; reverse Pericardium Meridian (·) with 6 gates unlocking up to 216 cycles (requires normal 180,, Wanghui high Internal layers 18/27/36/45/54/63). gains secondary-set function, upgrading to : bind-only, sub-set cost by effective affix count (≤3:15, 4:200, ≥5:500), specify sub-set costs 3, no / and cannot match main set, main/sub switch via SHIFT-click, seal/unseal rules apply. Jianghu forbidden zones are consolidated into Challenge Forbidden Zone mode (opens after) with strength/equipment gate, rewards, and; old zones/ /leader chests removed. The patch also includes large balance, QoL, and fix passes.", keyChanges: ["Wanghui Isle: 2 martial arts, 2 Yang Internal Skills, reverse Pericardium Meridian 6 gates to 216 cycles; 3 entry routes.", " → secondary-set: effective-affix-based opening cost, sub-set specify/switch/seal rules, stack limit 200→1000.", "Challenge Forbidden Zone overhaul: replaces old Jianghu forbidden zones after; equipment/strength gate, rewards,; removes / / / / and; trial/ acquisition temporarily unavailable.", "Other adjustments: partial school Internal 1-4/6 live, 5th later (detailed table in notice); and tuned (restore at 9 layers); Diligent Cultivation 3rd term; sect onboarding skip; package auto-repair; / / / meridian/Internal exchanges; in; guild/sect announcement cooldown/mask; homestead, daily sign-in, visit modes, furniture tabs; 4→8 schemes with names/icons; masked; trade/auction/mailbox UI integration; remove; / add hit rate; immunity window; →; open time ends 23:30; / /; UI saved; close.", "Fixes: verified fixes include / minimap, team leave stuck, opponent name visible, jump missing, no effect, move not exit,, donation, /,, 5, fall damage, /, -, queue count, and others in source notice."], sourceUrl: "https://9y.bfage.com/news/detail/2941", sourceNote: "Update notice · live Jan 13",
-    zh: {
-      title: "瀚海俠暉：望輝洲與江湖禁地改版",
-      summary: "「瀚海俠暉」新增隱世門派望輝洲：刑天城關聯任務/無勢力無門派江湖入門/奇遇入門；武學如夢翩躚、幻欲劍，陽剛內功飛天策、照夜日月輪，逆行手厥陰心包經六穴位最高216周天（需正脈180、九陰志隱世門派、望輝洲高階內功18/27/36/45/54/63層）。翡翠墨玉璜新增副套路並可升級為黃帝金簡：依有效詞條數消耗火浣台（≤3:15、4:200、≥5:500），指定副套路消耗3個，不可為古譜/絕世且不可與主套路相同，主副以SHIFT切換，可封存/解封。江湖禁地整合為挑戰禁地（九陰志魔蹤乍現後開啟），加入實力/裝備門檻、探索點與禁地商城，移除舊禁地與天地人盾/首領寶箱。另含大量平衡、便利與修正。",
-      keyChanges: [
-        "望輝洲：兩套武學、兩門陽剛內功、逆行手厥陰心包經六穴位至216周天，三種入門方式。",
-        "翡翠墨玉璜→黃帝金簡：副套路開通成本依有效詞條數、指定/切換/封存/解封規則，火浣台堆疊200→1000。",
-        "挑戰禁地：整合江湖禁地（魔蹤乍現後），裝備/實力門檻、探索點、禁地商城；移除序章/無間鬼市/喋血蛇窟/五行天宮/天隱谷與天地人盾；試煉點/赤練點暫停取得。",
-        "其他調整：一內至四內/六內會意功調整即時生效（五內後續版本）；金頂綿掌梵心降魔、落英飛花劍杏花春雨調整（9層恢復）；勤修江湖第三期芳意歲華；門派引導跳過；包裹自動修理；月簽到/周逸仙/師徒/中原物資商人兌換；成長助力禁地探查令；公告冷卻遮罩；家園寂月灣/簽到/拜訪/寄售看房；一鍵換裝4→8套可命名；天涯比鄰追殺遮罩；交易行/競拍/集市介面整合；移除闖蕩四海普通武心丹；精煉十香暖藥散/木香順氣藥劑加命中；塗抹毒藥免疫窗；極樂穀經脈內功命中改暴擊；秘寶禁地開放至23:30；翡翠墨玉璜不可出售/丟棄/刪除；怒氣介面保存；關閉老八派四內兌換員。",
-        "修正：蝙蝠洞/無爭秘境小地圖、闖蕩四海離隊卡場景、天梯可見對手名字、華山寒芒劍陣跳躍消失、助理開陣無光效、打坐移動不切狀態、刑天城門派金裝武技加成、第一軒尋珍覓寶捐贈、武道大會/拭劍問道太陰玄鑒太陰劍訣、謫仙劍法羽衣蹁躚連招、游龍劍法蛟龍擘水5層變招、墜落無傷害、空中目標/血殺刀法斬草除根鎖定、瘋魔亂棍瘋魔亂舞-墜魔回氣、英雄帖排隊數量等已驗證問題。"
+  {
+    "id": "2941",
+    "date": "2023-01-11",
+    "titleEn": "Heroic Glow of the Vast Sea: Wanghui Isle and forbidden-zone overhaul",
+    "type": "sect",
+    "summary": "Heroic Glow of the Vast Sea adds the hidden sect Wanghui Isle, entered through a Xingtian City linked-sect quest, the wanderer path or a random encounter, with the unarmed Dreamlike Grace and single-sword Phantom Desire arts, two Yang Internal Skills and the reverse Pericardium Meridian. Emerald Ink Jade Huang treasures gain a secondary-set function, the forbidden zones are overhauled with Challenge mode and exploration points, and dozens of Internal Skills and moves are rebalanced.",
+    "keyChanges": [
+      "Wanghui Isle joins as a hidden sect: Xingtian disciples enter through the sect master's linked-sect quest, unaffiliated wanderers follow a mailed guide, and others may meet a random encounter.",
+      "Its arts are the unarmed Dreamlike Grace, the single sword Phantom Desire and the Yang Internal Skills Flying Heaven Strategy and Night-Lighting Sun-Moon Wheel.",
+      "The reverse Pericardium Meridian opens with the normal meridian at 180, the hidden-sect storyline and a Wanghui high-tier Internal Skill, then upgrades through 216 cycles as the school's Internal layers rise.",
+      "Emerald Ink Jade Huang can become the Yellow Emperor Gold Slips at Qian Fugui, adding a secondary-set bonus that costs 15, 200 or 500 fire-wash altars depending on how many of six effective stats it carries.",
+      "Secondary sets exclude ancient and peerless arts, cannot match the main set, switch with Shift-click, and must have their bonus sealed for 100 taels before the treasure can be re-refined.",
+      "Fire-wash altar stacks rise from 200 to 1,000, and Diligent Cultivation season 3 gives the Fragrant Years outfit at level 30 with Incentive.",
+      "All schools can skip their guidance quests after the entry quest, choosing Fresh Disciple or Familiar Path.",
+      "New quality-of-life: bag helper auto-repair, Pericardium normal-meridian manuals in the monthly sign-in, the reverse meridian's first five points and normal points 5-6 at Zhou Yixian, and more master-disciple shop manuals and breakthrough essentials.",
+      "Guild, sect and hidden-sect announcements gain posting cooldowns and blocked-word limits.",
+      "Many first- to fourth-Internal and sixth-Internal Convergence effects are retuned, with fifth-Internal changes following next version, and Emei's Golden Summit Cotton Palm and Falling Blossom Sword are trimmed until moves reach layer 9.",
+      "Challenge Forbidden Zones open after Demon Traces Emerge with power and gear requirements, supported by a new forbidden-zone mall whose stock rotates.",
+      "Five forbidden zones close (Prologue, Wujian Ghost Market, Blood Snake Cave, Five Elements Heavenly Palace and Tianyin Valley), the Heaven-Earth-Human shield is removed, and boss chests become exploration points plus a chance at zone weapons and costumes.",
+      "Homesteads add the Silent Moon Bay style, daily sign-in building packs, three visit modes, a gift-event furniture tab, consignment building previews and Silent Moon Bay items in the butler shop.",
+      "Other: Hengyun Valley rewards two pharmacist recipes, Xingtian sect tournaments allow techniques, one-click outfits expand from 4 to 8 with custom names and icons, cross-server bounties are hidden, auction interfaces merge, and normal Martial Heart Pills are removed from the Four Seas shop.",
+      "Fixes: bats and Wuzheng mini-maps, leaving a group during Four Seas content, seeing opponent names during the ladder ban phase, the Huashan Cold Light Sword Array jump, assistant formation effects, and meditation not ending on a single move tap."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2941",
+    "sourceNote": "Update notice · live Jan 13",
+    "zh": {
+      "title": "瀚海俠暉",
+      "summary": "瀚海俠暉推出隱世門派望輝洲，可經刑天城關聯門派任務、無勢力江湖入門或奇遇拜入，帶來徒手【如夢翩躚】、單劍【幻欲劍】、兩門陽剛內功與手厥陰心包經逆行。翡翠墨玉璜寶物新增副套路加成，江湖禁地大改為挑戰模式與探索點，同時調整大量門派內功、虛招與家園功能。",
+      "keyChanges": [
+        "望輝洲為新隱世門派：刑天城弟子可經掌門關聯門派任務拜入，無勢力無門派者依郵件指引入門，亦有機會經奇遇拜入。",
+        "望輝洲武學為徒手【如夢翩躚】、單劍【幻欲劍】，內功為陽剛【飛天策】與【照夜日月輪】。",
+        "新增手厥陰心包經逆行：需正脈180層、開啟隱世門派劇情並學習望輝洲高階內功，之後隨門派內功層數提升至216周天。",
+        "翡翠墨玉璜可於錢富貴處開通副套路加成並升級為黃帝金簡，依六項有效詞條數量消耗15、200或500個火浣台。",
+        "副套路不含古譜與絕世武學，不能與主套路相同，按Shift點擊切換，洗煉屬性前須花100兩封存副套路加成。",
+        "火浣台單組堆疊由200個提升至1000個；「勤修江湖」第三期30級啟動激勵可領「芳意歲華」。",
+        "所有門派在完成入門任務後可選擇「初入門派」或「輕車熟路」，後者直接跳過門派引導。",
+        "便利新增：包裹助手自動修理、月簽到兌換心包經正脈靈樞遺策、周逸仙新增心包經正脈第五第六穴與逆脈前五穴、師徒商店新增多項遺策與突破要訣。",
+        "幫會公告、幫會宗旨、宗派公告與隱世公告新增發佈冷卻與遮罩字限制。",
+        "多門派一至四內與六內會意功效果調整，五內下版本生效；峨眉金頂綿掌梵心降魔與落英飛花劍杏花春雨在9層前下調。",
+        "挑戰禁地於完成魔蹤乍現後開放，設有實力與裝備門檻，並新增兌換內容會動態調整的禁地商城。",
+        "移除序章、無間鬼市、喋血蛇窟、五行天宮與天隱谷五個禁地，取消天地人盾，首領寶箱改為探索點並有機率獲得禁地武器與風物志。",
+        "家園新增寂月灣風格、每日簽到建材禮包、三種拜訪模式、禮包活動傢俱分頁、寄售看房與管家商店寂月灣道具。",
+        "其他：橫雲谷獎勵新增兩種藥師配方，刑天師門大會可用武技，一鍵換裝由4套增至8套並可自訂名稱圖示，跨服追殺狀態遮蔽，拍賣介面整合，闖蕩四海下架普通武心丹。",
+        "修正：蝙蝠洞與無爭秘境小地圖、闖蕩四海隊員提前離隊無法離開踢館、天梯禁用階段可從小地圖看到對手名字、華山寒芒劍陣跳躍消失、助理開陣無光效、打坐按一下移動鍵未退出。"
       ],
-      sourceNote: "改版公告 · 1月13日上線"
+      "sourceNote": "改版公告 · 1月13日上線"
     }
   },
- { id: "2904", date: "2022-11-10", titleEn: "Sword Against the Peak: 3v3 and 20v20 cross-server battlefields", type: "mode", summary: "Sword Against the Peak adds two cross-server competitive formats: Whet the Sword, Ask the Dao 3v3 ladder split into (own strength) and (balanced loadout), and Snow Dragon Ice Realm 20v20 battlefield with restricted/unrestricted rulesets. Xingtian City gets new advanced techniques for long-axe/double-mace styles, and Jianghu art Divine Might Axe debuts. Peerless-hero/ is reworked around auctioned entry tokens, and Mirage Mirrorscape gains the Mirror Blessing system. The patch also includes broad martial adjustments, QoL, and fixes.", keyChanges: [" : 3v3 cross-server ladder with (own strength) and (balanced) divisions; 12:00-23:00 scheduling/participation rules per notice.", " : 20v20 special-rules battlefield, restricted and unrestricted modes; 19:00-23:00 timing and participation rules per notice.", "New martial content: Xingtian City advanced techniques (long axe/double mace) and Jianghu art; Mirage Mirrorscape adds Mirror Blessing system.", "Other adjustments: reworked to auctioned entry tokens; entering / / no longer carries sect/; retains to next; opens monthly 18th (was 22nd); extensive martial/balance adjustments listed in source.", "Fixes: verified fixes included in source notice (see sourceUrl for full list). Extra source 2905 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/2904", extraSources: [{ url: "https://9y.bfage.com/news/detail/2905", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Nov 11",
-    zh: {
-      title: "劍拭巔峰：3v3與20v20跨服戰場",
-      summary: "「劍拭巔峰」新增兩種跨服競技：拭劍問道3v3分為試劍（自身實力）與問道（配裝平衡），雪龍冰境20v20分為限制武學與無限制模式。刑天城長斧/雙鐧新增武技，江湖武學罡神斧登場。無缺公子改為競拍入場道具，萬影鏡天新增鏡祝系統。另含大量武學調整、便利與修正。",
-      keyChanges: [
-        "拭劍問道：3v3跨服競技，試劍/問道兩種分組，12:00-23:00開放（詳見公告規則）。",
-        "雪龍冰境：20v20特殊規則戰場，限制武學/無限制兩種模式，19:00-23:00開放。",
-        "武學內容：刑天城長斧/雙鐧新增武技、江湖武學罡神斧；萬影鏡天新增鏡祝系統。",
-        "其他調整：無缺公子改為競拍入場道具；進入雲峰決戰/群峰問武/武道大會不帶入門派與俠惡道偏向；叛出師門功績點保留至下個宗派；隱鱗棋局開啟時間由每月22日調整為18日；來源公告含大量武學平衡調整。",
-        "修正：來源公告包含已驗證修正項目（完整清單見sourceUrl）。附加來源2905已列出但正文無法擷取。"
+  {
+    "id": "2904",
+    "date": "2022-11-10",
+    "titleEn": "Sword Against the Peak: 3v3 and 20v20 cross-server battlefields",
+    "type": "mode",
+    "summary": "Sword Against the Peak adds two cross-server formats: Whet the Sword, Ask the Dao, a 3v3 ladder that splits into own-strength Trial and balanced Ask days with random modes, and Snow Dragon Ice Realm, a 20v20 battlefield with normal and unrestricted rulesets. Xingtian City gains advanced long-axe techniques, the Jianghu art Divine Might Axe debuts, and the Wugue Gongzi contest is rebuilt around a jade-ring auction.",
+    "keyChanges": [
+      "Whet the Sword, Ask the Dao opens from My Combat as a 3v3 cross-server mode with three random sub-modes and solo, duo or trio sign-up, running Monday to Saturday from 12:00 to 23:00.",
+      "Monday to Wednesday are Trial days using the player's own strength, while Thursday to Saturday are Ask days with a balanced loadout chosen in advance.",
+      "Snow Dragon Ice Realm opens daily from 19:00 to 23:00 for servers past Luoyang Gu Poison: a 20v20 battlefield whose normal mode limits players to school and Jianghu arts and whose unrestricted mode allows any art.",
+      "Ice Realm balances Internal Skills, arts and meridians on entry, and daily, weekly and season quests award points that unlock rewards.",
+      "Xingtian City's advanced exchange adds technique books for Wind and Cloud Nine Transformations and Ganqi Secret Record, boosting Heaven-Shaking Emperor damage and launch height.",
+      "Xingtian's ultimate Mysterious Mace Record gains a small-body effect: lower Internal cost and a Backwave Combo when Shield the Heaven knocks down an enemy at 81-100 physique, with treasure repair now covering both advanced sets.",
+      "The new Jianghu art Divine Might Axe is exchanged from Wu Yi in Suzhou (396,740), alongside the Night Constant sword costume, battlefield fan and qin weapons, and the Punish Evil and Depict War back ornaments.",
+      "Dragon-Subduing Palm (Peerless) tunes Dragon Virtue in the Field to a 20 m lock-on move that ignores parry on airborne targets, Thunder Palm stuns unparried enemies, and Case Dragon Roar grants the Dragon Roar state when 3+ enemies are in range.",
+      "Taiji Fist (Ancient) Opening Taiji-Wuwei grants the Wuwei state when 3+ enemies are in range, Mount Tai Seals Martial's insight bag rises to 120 Dragon-Subduing pages, and layer 12 insight costs 145 ingots.",
+      "Guild pursuit hides kill and death counts, adds a pursuit-record tab kept for 24 hours, and no longer reports live scores.",
+      "Mirage Mirrorscape adds the Basket Otter back ornament to leaderboard rewards, removes the Internal Skill lucky-pack token, adds the Mirror Blessing buff on entry, and retunes Mirage Internal Skills and Mirror Barrier affixes.",
+      "Life-Death Arena declares no winner and no penalty when time expires without a capture, and now bans Tiger Roar, Dragon Chant, Turtle Pattern and Phoenix Cry pills during matches, clearing their effects at the start.",
+      "Wugue Gongzi: Wugue invitations no longer go to the top four ranking players, the Palace Lord Token buyout rises to 100 ingots, and the embroidered ball auction becomes a 30-minute Jade Ring auction with 1-100 ingot increments up to 1,000.",
+      "The Jade Ring's starting price is 100 ingots from Splendid Rivers to hidden sects and 200 from Demon Traces, entry ball effects drop from two to one, the contest needs at least two entrants, and Qingxue sells 10-ingot VIP tickets.",
+      "Other: Cloud Peak Showdown, Peak Martial Contest and Martial Arts Tournament no longer carry school alignment, defection keeps merit points, the Hidden Scale chess opens on the 18th, and Spring River Flower Moon Night's prelude cuts enemy healing by 150 and Internal recovery by 65.",
+      "Fixes: internal training and experience display, shop stalls needing a reopen to list goods, marriage dates, the Starfall military camp gunpowder quest, wrong long-axe weapons in the new modes, and the Mirage follow-up quest."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2904",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/2905",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Nov 11",
+    "zh": {
+      "title": "劍拭巔峰",
+      "summary": "劍拭巔峰新增拭劍問道3對3跨服競技，週一至週三拭劍用自身實力、週四至週六問道為平衡競技，入場隨機決定模式；另開放雪龍冰境20對20戰場，分普通與無限制規則。刑天城高階長斧武技、江湖武學罡神斧與多項風物志同步登場，無缺公子競選改以無缺玉戒競拍決定。",
+      "keyChanges": [
+        "拭劍問道可從「我的戰鬥」進入，為3對3跨服競技，每類含3種模式、入場隨機指定，可單人、2人或3人報名，開放時間為週一至週六12:00至23:00。",
+        "週一至週三為拭劍，使用自身實力參戰；週四至週六為問道，屬平衡競技，須提前設置玩法內使用的武學。",
+        "雪龍冰境每日19:00至23:00開放，需伺服器完成洛陽蠱劫；20對20戰場分普通與無限制，普通僅能用門派與江湖武學，無限制可用任意武學。",
+        "入場後內功、武學與經脈依平衡規則調整，完成日常、周常與賽季任務可獲積分解鎖獎勵。",
+        "刑天城宗派高階兌換新增【風雲九變】與【干戚秘錄】武技書，其中驚天帝-刑天提高傷害與擊飛高度。",
+        "刑天絕學【玄鐧錄】新增小體型效果：降低內力消耗，體格81至100時以擎天一柱擊倒敵人可獲回浪連拍；寶物修復同步支援兩套武技。",
+        "新江湖武學【罡神斧】可於蘇州武易（396,740）兌換，另新增單劍夜常劍、戰場扇與琴武器，以及背飾伐凶、圖戰。",
+        "降龍掌法（絕世）調整：龍德在田12層改為20米遠程鎖定並可無視招架擊落空中目標，擎掌成龍每擊短暫擊暈未招架敵人，匣裡龍吟在3名以上敵人時獲得龍吟狀態。",
+        "太極拳（古譜）開太極-無為在3名以上敵人時獲得無為狀態；泰山封武參悟機緣袋的降龍斷章提升至120本，12層參悟費用提升至145錠。",
+        "幫會追殺不再顯示雙方攻克數與死亡數，新增追殺記錄分頁並於24小時後自動刪除。",
+        "萬影鏡天新增背飾筐獺獺排行榜獎勵，移除江湖內功幸運包兌換令，新增入場鏡祝增益，並調整萬影系列內功與鏡障詞綴。",
+        "生死擂臺時間結束雙方均未攻克時判無勝負且不懲罰，比賽期間禁用虎嘯丹、龍吟丹、龜紋丹與鳳鳴丹，已有效果於開賽時清除。",
+        "無缺公子：琴棋書畫榜首不再獲邀，宮主令一口價由10錠提高至100錠，無缺繡球改為無缺玉戒競拍，競拍30分鐘、每次加價1至100錠、上限1000錠。",
+        "無缺玉戒底價為錦繡江山至隱世門派100錠、魔蹤乍現200錠；入場繡球效果由2個改為1個，角逐需2人以上，卿雪處新增10錠貴賓票。",
+        "其他：雲峰決戰、群峰問武與武道大會不再帶入門派偏向，叛師保留功績點，隱鱗棋局改每月18日開啟，春江花月夜前奏降低敵方回血150點與回內65點。",
+        "修正：部分內修與歷練效果未顯示、世界商鋪收攤後須重開才能上架、結婚婚期無法顯示、馳援星垂火藥消失卡任務、新玩法長斧武器錯誤、萬影後續任務無法接取。"
       ],
-      sourceNote: "改版公告 · 11月11日上線"
+      "sourceNote": "改版公告 · 11月11日上線"
     }
   },
- { id: "2858", date: "2022-09-07", titleEn: "Xingtian City: long axes, sect offices and a new meridian", type: "sect", summary: "This update introduces Xingtian City, a sect focused on long axes, double maces, and unarmed combat, with five martial-art sets, seven Yang Internal Skills, and a new reverse meridian. It adds the sect position system (privileges, editable rules, dedicated activities), a second rare-item slot and Critical Insight attribute for, and leader mode for sect instruction (perfect 10-streak grants team extra enlightenment). The patch also includes broad martial adjustments, QoL, and fixes.", keyChanges: ["Xingtian City: 5 martial-art sets (long axe/double mace/unarmed), 7 Yang Internal Skills, new reverse meridian.", "Sect systems: sect position system with privileges/rules/dedicated activities; sect instruction leader mode rewards perfect 10-streaks.", "Meridian progression: adds second rare-item slot and Critical Insight attribute.", "Other adjustments: extensive martial/balance adjustments listed in source (multiple schools/arts tuned); various QoL adjustments.", "Fixes: verified fixes included in source notice (see sourceUrl for full list)."], sourceUrl: "https://9y.bfage.com/news/detail/2858", sourceNote: "Update notice · live Sep 8",
-    zh: {
-      title: "刑天城：長斧、宗派職位與新經脈",
-      summary: "本次更新新增宗派刑天城，以長斧、雙鐧與徒手武學為核心，帶來五套武學、七門陽剛內功與新逆行經脈。新增宗派職位系統（權限、門規、專屬活動），陰陽蹺脈新增第二奇珍與會心值，門派授業新增領隊模式（完美十連可讓全隊多一次頓悟）。另含大量武學調整、便利與修正。",
-      keyChanges: [
-        "刑天城：五套武學（長斧/雙鐧/徒手）、七門陽剛內功與新逆行經脈。",
-        "宗派系統：宗派職位系統（權限/門規/專屬活動）；門派授業領隊模式，完美十連全隊額外頓悟。",
-        "經脈養成：陰陽蹺脈新增第二奇珍與會心值。",
-        "其他調整：來源公告包含大量武學/平衡與便利調整。",
-        "修正：來源公告包含已驗證修正項目（完整清單見sourceUrl）。"
+  {
+    "id": "2858",
+    "date": "2022-09-07",
+    "titleEn": "Xingtian City: long axes, sect offices and a new meridian",
+    "type": "sect",
+    "summary": "Xingtian City arrives as a Yang-focused sect built on long axes, double maces and unarmed combat, with five martial sets, seven Internal Skills, its own reverse Pericardium Meridian and the Amber Sovereign rare item. The patch adds a sect position system with privileges and editable rules, two new sect events, a second rare-item slot for the Yin-Yang Qiao meridians, and paid-mail verification. Beggar, Tangmen, Mingjiao, Emei and Joyful sets receive tuning.",
+    "keyChanges": [
+      "Xingtian City's sets are Heart Mace Manual (double swords), Xingtian Fist (unarmed), Wind and Cloud Nine Transformations and Ganqi Secret Record (long axe) and the ultimate Mysterious Mace Record, all labeled preview versions.",
+      "Its seven Yang Internal Skills run Entry Battle Formula, Contending Stream Heart Manual, Wind Walk Codex, Return to One Qi Art, Cloud River Mystic Art, Heavenly General Divine Book and the Xingtian Convergence.",
+      "The new reverse Pericardium Meridian and the Amber Sovereign rare item launch with the sect.",
+      "A sect position system grants privileges, sect rules shift with fame and the master can spend sect supplies to adjust them, and the sect tournament shop adds position weapons.",
+      "Xingtian teaching gains a daily extra session, and two events debut: Supply Transport Mondays and Saturdays at 17:00 and Tatar Raid Wednesdays and Sundays at 17:00, each with one extra run opened by the external affairs elder or steward.",
+      "The Flower Goddess Seven Forms (Wugue) technique Withering Wood Blooms is sold by Qingxue in Suzhou (312,566) and supported by treasure repair.",
+      "Paid mail extraction now verifies payments: under 1 ingot needs nothing, 1-3 ingots need the amount re-entered, and 3+ ingots need both amount and item name.",
+      "The Yin-Yang Qiao meridians gain a second rare item, Zhou Yixian adds century-old Buddha Snake Gall and Rotting Heart Grass Flower, and the Pericardium's first four points appear in his manual exchange.",
+      "All schools can choose Fresh Disciple or Familiar Path after the entry quest, skipping guidance.",
+      "New costumes: the Blood Xuanhuang long axe and Dragon霄 double swords; long-axe blueprints drop from forbidden zones or cost leisure points, and the battlefield shop stocks long axes with materials.",
+      "Beggar Wine Rain Divine Art lowers the crit-taken bonus from 18% to 8% and the defense reduction from 50% to 20%, while Tangmen King's Judgment and Mingjiao Divine Arrow Nine Strategies lose range below layer 8.",
+      "Emei's Golden Summit Buddha Light bonus is disabled before Soul Shatter and Three Yang Opens Peace loses its ground effect below layer 8, while Joyful Life-Chasing Thirteen Swords knocks down on a successful guard break.",
+      "Guild pursuit now triggers when guildless players attack a guild already in a pursuit, costs 75 taels, applies instantly without review, removes the pursuit-protection option, and drops after 30 kills within 30 minutes.",
+      "Xu Family Village training quests raise their Internal requirements and rewards, and internal pills plus Hundred Flowers Clarity Pill gain clearer stacking and duration rules up to 20 hours.",
+      "Other: Jianghu Assistance home sweeping is eased, Golden Needle Shen herb event blocks travel to Lingxiao City and alliance letters, pill cast times change, and the Merry Palace ice-sugar dairy raises Internal crit by 5% but conflicts with chef food.",
+      "Fixes: the Merry Island escort elder quest, alliance chat, the Vajra Demon Chant Staff page descriptions, spying on Xingtian from Tianlun Temple and Qingyi Pavilion, the Joyful teaching spot, and guild attributes after leaving."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2858",
+    "sourceNote": "Update notice · live Sep 8",
+    "zh": {
+      "title": "刑天城",
+      "summary": "刑天城作為以長斧、雙鐧與徒手為主的陽剛宗派登場，擁有五套武學、七門內功、專屬手厥陰心包經與奇珍琥珀君王。同步推出宗派職位管理與可調整門規、運送物資與韃靼來襲活動、陰陽蹺脈第二奇珍與付費郵件驗證，並調整丐幫、唐門、明教、峨眉與極樂武學。",
+      "keyChanges": [
+        "刑天城武學為雙劍【心鐧笈】、徒手【刑天拳】、長斧【風雲九變】與【干戚秘錄】，以及絕學【玄鐧錄】，均為優先體驗版。",
+        "七門內功皆為陽剛：一內入戰訣、二內爭流心經、三內行風典、四內歸一氣功、五內霄漢玄功、六內天將神書與刑天會意功。",
+        "同步新增手厥陰心包經與奇珍琥珀君王。",
+        "新增宗派職位管理系統，職位可使用宗派特權；門規隨名望變化，宗主可消耗門派物資調整，師門大會商店新增職位專屬武器。",
+        "刑天授業新增每日增開，並推出運送物資（每週一、六17點）與韃靼來襲（每週三、日17點），每週可由外務長老或執事額外加開一場。",
+        "花神七式（無缺）武技枯木生花於蘇州卿雪（312,566）兌換，寶物修復同步支援。",
+        "付費郵件提取新增驗證：不足1錠免驗證，1至3錠需輸入金額，3錠以上需輸入金額與道具名稱。",
+        "陰陽蹺脈新增第二奇珍，周逸仙商店新增百年菩斯蛇膽與百年腐心草花，並新增心包經前四穴位靈樞遺策兌換。",
+        "所有門派完成入門任務後可選「初入門派」或「輕車熟路」，後者跳過門派引導。",
+        "新增長斧風物志血玄黃與雙劍風物志龍霄；長斧圖紙由禁地掉落或休閒點兌換，戰場商店新增長斧與璞具。",
+        "丐幫酒雨神功被暴擊機率加成由18%降為8%、內外防降低由50%降為20%；唐門閻王帖與明教神箭九策在8層前射程下調。",
+        "峨眉金頂佛光加成在魂碎九重前不生效，三陽開泰在8層前移除地面起手效果；極樂追命十三劍青峰割面破防成功可直接擊倒。",
+        "幫會追擊改為己方在追殺中時可對主動攻擊的無幫會者發起，花費75兩、免審核即時生效，取消追擊保護選項，30分鐘內被無殺戮擊殺30次解除。",
+        "徐家莊勤加修煉任務提高內功層數要求與獎勵；內修丹與百花清心丹新增疊加規則，百花清心丹效果最多延長至20小時。",
+        "其他：江湖助力家園掃地條件優化，金針沈家奇珍異草期間無法傳送淩霄城與使用盟主密函，丹藥讀條調整，移花宮冰糖蒸酥酪提高內功暴擊5%但與廚師食物衝突。",
+        "修正：俠客島護送老者、聯盟聊天、金剛魔吟杵清淨和篇章描述、天輪寺與青衣閣無法刺探刑天城、極樂授業點、退出幫會後屬性未清除。"
       ],
-      sourceNote: "改版公告 · 9月8日上線"
+      "sourceNote": "改版公告 · 9月8日上線"
     }
   },
- { id: "2821", date: "2022-07-07", titleEn: "Ruoshui Divine Codex and the expansion of early cross-server modes", type: "systems", summary: "This update expands early cross-server modes and adds Jianghu Internal Skill Ruoshui Divine Codex, with acquisition tied to visiting, battlefields, and forbidden zones. Mirage Mirrorscape gains seasons, adjustable enemy modifiers, and Internal Skill set effects. Spear and Steed adds second battlefield Heavenly Pass and side-route horse taming; Neighbors Across the Realm becomes fully bidirectional with revival/pursuit rules. Diligent Cultivation launches 2022/7/8 10:00–2022/9/29 23:59, alongside a large feint-effect combat pass and other adjustments/fixes.", keyChanges: ["Ruoshui Divine Codex: new Jianghu Internal Skill with sources across visiting/battlefields/forbidden zones; 7 full-level effects and enhanced-effect rules.", "Mirage Mirrorscape: season structure, adjustable difficulty/enemy modifiers, Internal Skill set effects, and weekly reward/token adjustments.", "Spear and Steed: adds Heavenly Pass and side-route horse taming; Neighbors Across the Realm becomes bidirectional with revival/pursuit rules and matching adjustments.", "Diligent Cultivation: 2022/7/8 10:00–2022/9/29 23:59 (regular level-cap +5000 cultivation; inspired level-cap +3% extra cultivation gain; red-envelope task reward 100 bound taels).", "Other adjustments/fixes: 5 new Peerless Masters groups (first-defeat upgrade materials + regular, Sect Internal Skill reward once/week); 150 weekly feint-effect moves tuned; peak/ultimate cultivation added (auto at server peak/ultimate); rewards adjusted; weekly identity tasks/ reduced to 1/3; tasks active until 2022/7/13 23:59; 2022/7/8-7/20. Fixes include duration corrected to 120s, sect/identity task display and daily refresh, display, recovery on damage, and other verified fixes. Extra source 2822 listed but body not extractable."], sourceUrl: "https://9y.bfage.com/news/detail/2821", extraSources: [{ url: "https://9y.bfage.com/news/detail/2822", label: "Expansion announcement", labelZh: " " }], sourceNote: "Update notice · live Jul 8",
-    zh: {
-      title: "若水神典與早期跨服玩法擴充",
-      summary: "本次更新擴充早期跨服玩法並新增江湖內功若水神典，取得途徑涵蓋拜訪、戰場與禁地。萬影鏡天加入賽季、敵人調整詞條與內功套裝效果；躍馬揚鞭新增第二戰場天險關與側路馴馬；天涯比鄰改為雙向互通並加入復活/追殺規則。勤修江湖開放（2022/7/8 10:00–2022/9/29 23:59），並同步進行大規模虛招特效調整與多項調整修正。",
-      keyChanges: [
-        "若水神典：新增江湖內功，來源涵蓋拜訪/戰場/禁地；含7個滿層效果與加強效果規則。",
-        "萬影鏡天：賽季化、敵人難度詞條調整、內功套裝效果與週獎勵/代幣調整。",
-        "躍馬揚鞭：新增天險關第二戰場與側路馴馬；天涯比鄰雙向開放並加入復活/追殺規則與配對調整。",
-        "勤修江湖：2022/7/8 10:00–2022/9/29 23:59（普通等級上限+5000修為；激勵等級上限+3%額外修為獲取；紅包任務獎勵100綁定銀兩）。",
-        "其他調整/修正：新增5組絕頂高手（首勝升級材料與常規古譜殘頁，每週同組門派內功獎勵僅一次）；150個每週虛招特效招式調整；江湖百曉生開放巔峰/極境修為（伺服器達標自動生效）；比武招親獎勵調整；周常身份任務/點卯要求與獎勵降為1/3；山河圖任務至2022/7/13 23:59；江湖勢力節2022/7/8-7/20。修正身不由己時長120秒、門派/身份任務顯示與每日刷新、跟寵統計顯示、念蘿壩滿月井受傷回氣等已驗證問題。附加來源2822已列出但正文無法擷取。"
+  {
+    "id": "2821",
+    "date": "2022-07-07",
+    "titleEn": "Ruoshui Divine Codex and the expansion of early cross-server modes",
+    "type": "systems",
+    "summary": "This update launches Jianghu Diligent Cultivation, a 100-level activity pass fed by daily activity points, and the Jianghu Internal Skill Ruoshui Divine Codex, whose pages and fragments drop across Tianya Bilin, Mirage Mirrorscape, Hengge Yuema, encounters and three forbidden zones. Mirage Mirrorscape gains seasons, difficulty modifiers, Internal set effects and seasonal rewards, while Hengge Yuema adds the Tianwai Pass battlefield with side-lane horse taming.",
+    "keyChanges": [
+      "Jianghu Diligent Cultivation opens from the Diligent button: every daily activity point becomes one pass experience up to level 100, and only Notables can claim rewards.",
+      "Spending silver activates Diligent Incentive, instantly granting 10 pass levels and richer rewards including the Spring Joy outfit; each incentivized player also adds one team-training tolerance.",
+      "Season 1 runs from Jul 8 to Sep 29, 2022.",
+      "Ruoshui Divine Codex fragments and copy shards enter Tianya Bilin, Mirage Mirrorscape and Hengge Yuema (limited), random encounters, and Hengyun Valley, Hidden King Peak and Yin-Yang Inverted Palace in all four page tiers.",
+      "Every sect's advanced exchange adds the Golden Cicada Shedding technique pack for 150 merit points.",
+      "The Dressing Pavilion previews Tianlun Temple and Qingyi Pavilion identity outfits, and new costumes include the Dread Wind Lone Walk outfit, Orchid Void headwear and the staff Pledge of Fate, plus the Jade Bead Ox mount from the Peak Martial Contest shop.",
+      "Martial tuning: Dragon-Subduing Palm's Case Dragon Roar at layer 12 lets Thunder Palm chain without recovery, and strong super armor now clears one movement limit on trigger.",
+      "Dozens of feint moves gain longer stagger on a successful guard break, split into 0.5, 0.4 and 0.3 second tiers, and some boss enemies become immune to stagger.",
+      "Mirage Mirrorscape adds a season mode that opens and closes with the season, a Mirror Barrier difficulty multiplier, Internal set effects, four-season deer mounts and hand costumes, point exchanges in Luoyang and Suzhou, and detailed score breakdowns.",
+      "Hengge Yuema adds the Tianwai Pass scene, which opens randomly alongside Wuzhangyuan, with side-lane horse taming that teleports a successful rider to a raid point for a mounted ambush.",
+      "Hengge Yuema now runs Saturdays and Sundays at 15:00, 19:00 and 22:20.",
+      "Other: Divine Arrow Nine Strategies leaves the Cloud Peak Showdown list, Border Town Tiger Fight closes, Golden Cicada Shedding highlights only when both conditions are met, Tianya Bilin becomes fully cross-server, and the wasteland wolf world boss pauses.",
+      "Other: Golden Needle Shen herb play is optimized, and using third- or fourth-Internal sect manuals now requires Notable status.",
+      "Fixes: Qingyi Pavilion's Qingbi Hetian Formula self-damage, third-Internal master-disciple mail rewards, Blood Saber Hall entry items, keybind save switching, and Huashan Demon-Quelling Six Forms persisting after leaving."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2821",
+    "extraSources": [
+      {
+        "url": "https://9y.bfage.com/news/detail/2822",
+        "label": "Expansion announcement",
+        "labelZh": "改版公告"
+      }
+    ],
+    "sourceNote": "Update notice · live Jul 8",
+    "zh": {
+      "title": "勤修江湖與若水神典",
+      "summary": "本次更新推出「勤修江湖」與江湖內功【若水神典】：前者以每日活躍度累積100級歷程並可啟動激勵解鎖獎勵，後者書頁與殘卷分佈於天涯比鄰、萬影鏡天、橫戈躍馬、奇遇與三大禁地。萬影鏡天加入賽季模式、鏡障難度、內功套裝效果與四季鹿獎勵；橫戈躍馬新增天外關場景與邊路馴馬。",
+      "keyChanges": [
+        "「勤修江湖」可從勤修按鈕開啟，每日每獲1點活躍度得1點歷程經驗，上限100級，僅江湖名俊可領取獎勵。",
+        "花費整銀啟動勤修激勵可立即獲得10級並解鎖更豐厚獎勵，10級禮包含本期服飾「春時歡喜」；每名啟動激勵者可使團練多一次容錯。",
+        "首期活動時間為2022年7月8日10:00至9月29日23:59。",
+        "【若水神典】殘卷與拓本碎片加入天涯比鄰、萬影鏡天、橫戈躍馬限時投放與奇遇，橫雲谷、隱王峰、陰陽顛倒宮新增入門至高階書頁。",
+        "各宗派高階兌換商店新增金蟬脫殼武技包，售價150功績點。",
+        "梳妝閣加入天輪寺與青衣閣身份裝預覽；新增服飾危風寂行、頭飾蘭芳空幽、長棍辟命，以及群鋒問武商店兌換的坐騎玉珠牛。",
+        "武學調整：降龍掌法匣裡龍吟12層可讓擎掌成龍與其他招式無需調息連放；強霸體觸發時可清除一次減速、定身與禁輕功等移動限制。",
+        "數十個虛招破防成功後額外增加僵直，分為0.5秒、0.4秒與0.3秒三檔，部分首領級敵人新增免疫僵直。",
+        "萬影鏡天新增賽季模式、可提高難度的鏡障係數、內功套裝效果、四季鹿坐騎與手部風物志獎勵、洛陽與蘇州萬影點兌換，以及更詳細的積分顯示。",
+        "橫戈躍馬新增天外關場景，與五丈原隨機開啟，邊路可馴馬，成功後傳至主戰場奇襲點上馬參戰。",
+        "橫戈躍馬活動時間改為每週六、日15點、19點與22點20分。",
+        "其他：雲峰決戰移除神箭九策，邊城虎鬥關閉，金蟬脫殼-褪蟬須同時滿足怒氣與層數才高亮，天涯比鄰全面改為問劍服互通，荒原蒼狼世界首領暫停。",
+        "其他：金針沈家奇珍異草玩法優化；使用門派三內與四內秘笈參悟需先取得江湖名俊身份。",
+        "修正：青衣閣青壁何天訣攝心魄自傷、三內師徒拜師獎勵未寄出、血刀堂入門道具鶴頂紅與推薦信未發放、按鍵方案切換錯誤、華山除魔六式退出玩法後未刪除。"
       ],
-      sourceNote: "改版公告 · 7月8日上線"
+      "sourceNote": "改版公告 · 7月8日上線"
     }
   },
- { id: "2786", date: "2022-05-11", titleEn: "Mirage Mirrorscape and tighter equipment progression", type: "systems", summary: "This update introduces Mirage Mirrorscape, where players freely combine Internal Skills and martial arts for exploration and scoring. It adds advanced techniques for Qingyi Pavilion's Liuyun Jieyue and the new helping activity. Equipment progression is tightened: 4th/5th-grade gear and refining routes are gated by Jiuyin chapter milestones. The patch also includes broad martial tuning and bug fixes.", keyChanges: ["Mirage Mirrorscape: new mode with free Internal Skill/Martial Art combinations, exploration/scoring, and related rewards.", "New advanced techniques for Liuyun Jieyue (, Qingyi Pavilion) and new helping activity with contribution/rewards.", "Equipment progression gating: 4th/5th-grade equipment and refining tied to specific chapter unlock milestones.", "Other adjustments: broad martial-art/Internal Skill tuning and system/UI adjustments listed in source notice.", "Fixes: verified bug fixes included in source notice (see sourceUrl for full list)."], sourceUrl: "https://9y.bfage.com/news/detail/2786", sourceNote: "Update notice · live May 13",
-    zh: {
-      title: "萬影鏡天與裝備進度收緊",
-      summary: "本次更新新增萬影鏡天玩法，玩家可自由組合內功與武學進行探索與評分。新增青衣閣流雲借月武技與濟世救人活動。裝備進度同步收緊：四、五品裝備與精煉路線需對應九陰志章節里程碑。另含大量武學調整與修正。",
-      keyChanges: [
-        "萬影鏡天：新增自由組合內功/武學的探索評分玩法與相關獎勵。",
-        "流雲借月（青衣閣）新增武技；新增濟世救人活動與貢獻獎勵。",
-        "裝備進度：四/五品裝備與精煉路線綁定九陰志章節里程碑。",
-        "其他調整：來源公告包含多門派武學/內功效果調整與系統/UI便利調整。",
-        "修正：來源公告包含已驗證修正項目（完整清單見sourceUrl）。"
+  {
+    "id": "2786",
+    "date": "2022-05-11",
+    "titleEn": "Mirage Mirrorscape and tighter equipment progression",
+    "type": "systems",
+    "summary": "Mirage Mirrorscape debuts as a mode where players freely combine Internal Skills and martial arts to explore and score, exchanging arts like Taixuan Inlaid Flower Swordplay, Natural Reason Heart Style and Exquisite Dice, with a server progress bar and clear-time scores. The patch adds Qingyi Pavilion's Cloud-Borrowing Moon Manual technique, the Sword-Wielding Chivalry assist pass, and tightens equipment progression by gating grade-4 and grade-5 gear behind Jiuyin record milestones.",
+    "keyChanges": [
+      "Mirage Mirrorscape opens from My Combat and lets players freely combine Internal Skills and arts while exploring.",
+      "Its exchange offers Taixuan Inlaid Flower Swordplay, Natural Reason Heart Style, Exquisite Dice and other Jianghu arts plus villain value, and leaderboard players can earn Internal Skill fragments.",
+      "A server-wide challenge adds one progress point for every stage cleared, unlocking rewards at thresholds, and each clear shows its time score.",
+      "Qingyi Pavilion's Cloud-Borrowing Moon Manual gains the Soaring Snake technique, sold in the Martial Contest shop and supported by treasure repair.",
+      "Sword-Wielding Chivalry opens: after the daily Heart Demon (2) and Treasure Map (1) assist reward caps are reached, further successful assists grant 1 hero point, up to 10 a day and 1,500 total.",
+      "Hero points are spent at Ai Xiaofeng, the Daming gift officer in cities and starter villages, on animated titles and costumes.",
+      "Grandma Meng in the Ghost Market sells Demon Medicine, which doubles cultivation in the Demon Secret Realm and is limited to one per day.",
+      "Grade-4 life-jade shoes gain trap skill reduction, matching the grade-6 and grade-7 life-jade boots.",
+      "Martial tuning covers Junzitang's Cave Heaven Flute, Snow Studio's Cold Heart Hates Snow treasure bonus, Shaolin's Ten Thousand Buddha Return, Beggar's Snake Enters Rat Hole and Tianshan's Forgotten River Swordplay range by layer.",
+      "Jade Shadow Wind Sound joins annotation books, weapon refinement and the treasure move pool, and Shaolin's Vajra Demon and Junzitang's Jade Shadow Wind Sound join their sect treasure pools.",
+      "Emerald Ink Jade Huang can be worn at Peak Mastery, fire-wash treasure exchange drops from Peerless to Peak Mastery, and attribute resets require only Splendid Rivers and Mountains.",
+      "Equipment gating: grade 4 requires the Heaven's Heart Takes Rice record and grade 5 requires Soul Shatter, with refinement from grade 3 to 4 and 4 to 5 tied to those milestones; crafted gear is unaffected but still needs the record to wear.",
+      "Meridian rare-item caps rise at the second and fourth points and are adjusted at the third, with the interface showing the new maxima.",
+      "Homesteads add corridor furniture at the Jiaozhu Island merchant, three new furniture pieces, ornamental fish for tanks and new fish species.",
+      "Other: sect technique books no longer need Splendid Rivers, Heart Demon and Treasure Map invites rise to 10 a day with 2 and 1 rewarded assists, Golden Cicada Shedding cannot be deleted, and quick defeat via adventure tickets adds Diligent activity.",
+      "Fixes: Tianya Bilin not returning players after the timer, the Vermilion Sable Robe hat skill, Salt Gang story clothes in forbidden zones, Night Owl interference, the Tower Cloud Token quest, and Japanese ronin clothes in forbidden zones."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2786",
+    "sourceNote": "Update notice · live May 13",
+    "zh": {
+      "title": "萬影鏡天",
+      "summary": "萬影鏡天正式登場，玩家可自由搭配內功與武學探索並計分，兌換太玄鑲華劍譜、天然理心流、玲瓏骰等獎勵，另有全服進度條與通關耗時得分。青衣閣留雲借月笈武技「騰蛇」、仗劍行俠助力活動同步上線，並將四品與五品裝備的穿戴與精煉綁定九陰志進度。",
+      "keyChanges": [
+        "萬影鏡天可從「我的戰鬥」進入，玩家可自由搭配內功與武學探索。",
+        "玩法可兌換【太玄鑲華劍譜】、【天然理心流】、【玲瓏骰】等江湖武學與俠惡值，進入排行榜更有機會獲得江湖內功殘卷。",
+        "全服挑戰中每通關一關進度條加1點，達標可解鎖獎勵，通關時另顯示本次耗時得分。",
+        "青衣閣【留雲借月笈】新增武技【騰蛇】，於武道爭鋒商店兌換，寶物修復同步支援。",
+        "新增仗劍行俠：每日心魔2次、寶圖秘聞1次被邀請獎勵達上限後，再助力成功可得1點行俠點，每日上限10點、累積上限1500點。",
+        "行俠點可向各大主城與新手村的大明禮司饋贈專員艾曉峰兌換動態稱號與風物志服飾。",
+        "鬼市孟婆婆新增煞魔秘藥，於煞魔秘境使用可獲雙倍修煉效果，每日限購1顆。",
+        "四品生活玉鞋新增陷阱技能減免，效果與六品慧光靴、七品赤松靴相同。",
+        "武學調整涵蓋君子堂洞天簫法、雪齋劍法寒心恨雪的寶物加成、少林萬佛歸宗、丐幫蛇入鼠穴與天山忘川劍法射程。",
+        "玉影風聲加入批註書、武器洗煉銘兵與寶物招式洗煉庫；少林金剛伏魔與君子堂玉影風聲加入門派寶物招式庫。",
+        "翡翠墨玉璜穿戴實力改為登峰造極，火浣台兌換寶物要求改為登峰造極，屬性重置的九陰志要求改為錦繡江山。",
+        "裝備調整：四品需天心取米、五品需魂碎九重方可穿戴；三品可於天心取米精煉為四品、四品可於魂碎九重精煉為五品，打造裝備仍須符合穿戴條件。",
+        "正脈奇珍調整二穴位與四穴位的可食用上限，調整三穴位上限，介面同步顯示新數值。",
+        "家園新增蛟珠島雲遊商人的遊廊傢俱、千葉楠竹、迎客石景與月蓮魚潭，捕魚新增觀賞物與新魚種。",
+        "其他：移除門派武技書的錦繡江山限制，心魔與寶圖秘聞每日可被邀請10次並分別最多結算2次與1次，金蟬脫殼改為不可刪除，闖蕩券快速挫敗增加勤修活躍度。",
+        "修正：天涯比鄰結束後未返回原服、朱錦雪貂裘脫帽技能、禁地可用鹽幫劇情衣、遁入永夜影響江湖隱衛、樓雲密令任務、禁地可用東瀛浪人服。"
       ],
-      sourceNote: "改版公告 · 5月13日上線"
+      "sourceNote": "改版公告 · 5月13日上線"
     }
   },
- { id: "2719", date: "2022-01-13", titleEn: "Spear and Steed, cross-server visiting and Jiaozhu Island", type: "mode", summary: "This update adds Spear and Steed, a cross-server mounted battlefield, and Neighbors Across the Realm, a cross-server visiting mode limited to four cities. Homesteads gain Jiaozhu Island, fishing, and a wide-angle placement mode. Fire-Wash Altar treasures gain targeted set refinement through a new set-value stat. The patch also includes martial adjustments, event/shop updates, and bug fixes.", keyChanges: ["Spear and Steed : cross-server mounted battlefield mode with its own entry/rules/rewards as listed in source.", "Neighbors Across the Realm : cross-server visiting mode limited to four cities, with cross-server interaction rules.", "Homestead: Jiaozhu Island, fishing, and wide-angle placement mode.", "Fire-Wash Altar: treasure targeted set refinement via new set-value stat; other martial/system adjustments in source notice.", "Other adjustments/fixes: source notice includes event/shop/economy adjustments and verified bug fixes (see sourceUrl for full list)."], sourceUrl: "https://9y.bfage.com/news/detail/2719", sourceNote: "Update notice · live Jan 14",
-    zh: {
-      title: "躍馬揚鞭、天涯比鄰與礁渚島",
-      summary: "本次更新新增跨服騎戰玩法躍馬揚鞭，以及限四城的跨服拜訪玩法天涯比鄰。家園新增礁渚島、釣魚與廣角擺放模式。火浣台寶物新增套裝值屬性，可進行定向套裝洗煉。另包含武學調整、活動/商店更新與修正。",
-      keyChanges: [
-        "躍馬揚鞭：新增跨服騎戰戰場玩法（入場/規則/獎勵詳見來源公告）。",
-        "天涯比鄰：限四城的跨服拜訪玩法與跨服互動規則。",
-        "家園：新增礁渚島、釣魚與廣角擺放模式。",
-        "火浣台：寶物新增套裝值屬性，支援定向套裝洗煉；來源公告含其他武學/系統調整。",
-        "其他調整/修正：來源公告包含活動/商店/經濟調整與已驗證修正（完整清單見sourceUrl）。"
+  {
+    "id": "2719",
+    "date": "2022-01-13",
+    "titleEn": "Spear and Steed, cross-server visiting and Jiaozhu Island",
+    "type": "mode",
+    "summary": "Spear and Steed opens as a cross-server mounted battlefield after Wokou Rampage for Peak Mastery Notables, with random factions and rewards including ancient manuals and Internal fragments. Neighbors Across the Realm adds limited cross-server visiting to four cities, Jiaozhu Island joins homesteads with Sunday auctions, fishing and wide-angle placement, and Fire-Wash Altar treasures gain set-targeted refinement through a new set-value stat.",
+    "keyChanges": [
+      "Spear and Steed opens after the Wokou Rampage record to Notables at Peak Mastery, assigns a random faction and has players fight mounted, with generous rewards including ancient manuals and Internal fragments.",
+      "Neighbors Across the Realm opens after Demon Traces Emerge to Notables at Deep and Hidden (131 Internal points), with ask-sword and neighbor servers assigned daily.",
+      "Neighbors Across the Realm only covers Suzhou, Chengdu, Qiandeng Town and Jiming Post, and disables trading, official silver and social actions while visiting.",
+      "Jiaozhu Island joins the homestead types and auctions every Sunday from 18:00 to 20:00, with a limited supply that ends once sold out.",
+      "Homesteads add fishing and a wide-angle placement mode.",
+      "Fire-Wash Altar treasures gain set designation and a set-value stat: one altar gives 1 point, and 10 points designate a school or Jianghu set while 100 designate an ancient or peerless set.",
+      "Designated refinement always returns a move from the chosen set but keeps the move and bonus random, and small sets such as Lost Soul Dart shrink permanently to 3 entries.",
+      "Set value clears when a treasure is pawned and is kept when it is refined.",
+      "New costumes include the Nuwa Heaven Pillar staff, the Everlasting Misty Rain outfit and Snow Powder Bloom, and the Jianghu art Whistling Wind Fan Formula is exchanged at Wu Yi in Suzhou (397,740).",
+      "Fans gain refinement and inscription, and the treasure move pool adds Whistling Wind Fan Formula.",
+      "Qingyi Pavilion adds the weekly Self-Cultivation quest, whose completion grants 2 unbound Clove Tokens.",
+      "Blood Slaughter Saberplay builds Blood Battle Eight Directions stacks from Ambush, Chop Out the Root and Blood-Washed Rivers and Mountains, and spends 3 stacks for yellow super armor.",
+      "Spirit Snake Staff's Snake Enters Rat Hole reaches 10, 15 and 20 m at layers 1, 9 and 11, Vajra Demon Staff's Vajra Demon below layer 10 loses its heal, and Divine Arrow Nine Strategies reaches 25 m at layer 8.",
+      "Other: Tangmen graduation no longer needs Wan Du Cave, crits never deal less than the non-crit hit, Internal conversion text shows exact values, Merry Island chests refresh every 24 hours, and old Desert Treasure drops are removed.",
+      "Cottage and stone-house interiors are rebuilt, with placed furniture returned by mail.",
+      "Fixes: the Fortune Treasure Rack not adding splendor, Chop Out the Root locking moves on the sect forbidden-zone boss, shop stalls not syncing a rename, distant auction searches, the Xu Family Village campfire food, and F8 enemy-only display flicker."
+    ],
+    "sourceUrl": "https://9y.bfage.com/news/detail/2719",
+    "sourceNote": "Update notice · live Jan 14",
+    "zh": {
+      "title": "橫戈躍馬",
+      "summary": "橫戈躍馬於完成倭寇跳樑後開放，實力達神乎其技的江湖名俊可跨服騎馬對戰，獎勵含古譜與內功殘卷；天涯比鄰開放蘇州、成都、千燈鎮與雞鳴驛四城的跨服拜訪。家園新增蛟珠島拍賣、捕魚與廣角擺放，火浣台寶物加入套路值與套路指定洗煉，另有颯風扇訣與多項武學調整。",
+      "keyChanges": [
+        "橫戈躍馬於完成倭寇跳樑後開放，實力達神乎其技的江湖名俊可報名，入場隨機分配陣營並騎馬作戰，獎勵含古譜與內功殘卷。",
+        "天涯比鄰於完成魔蹤乍現後開放，實力達深藏不露（內功點數131）的江湖名俊可參加，問劍服與比鄰服每日由系統分配。",
+        "天涯比鄰僅開放蘇州、成都、千燈鎮與雞鳴驛，遊歷期間無法交易、使用官銀或處理社交關係。",
+        "家園新增蛟珠島，每週日18:00至20:00拍賣，總量有限，售完即止。",
+        "家園新增捕魚功能與廣角擺放模式。",
+        "火浣台寶物新增套路值與套路指定：技能洗煉每消耗1個火浣台得1點，10點可指定門派或江湖套路，100點可指定古譜或絕世套路。",
+        "指定洗煉必出所選套路招式，但招式與數值隨機；迷魂鏢等招式較少的套路會永久變為3條招式。",
+        "典當寶物時套路值清除，寶物精煉時套路值保留。",
+        "新增風物志媧皇天柱棍、恒戀煙雨與雪粉華；江湖武學【颯風扇訣】於蘇州武易（397,740）兌換。",
+        "扇類武器新增淬煉與銘兵，寶物洗煉庫新增颯風扇訣。",
+        "青衣閣新增周常任務「入世修身」，完成可額外獲得2個不綁定丁香令。",
+        "血殺刀法暗箭傷人、斬草除根與血洗山河可疊血戰八方，血戰八方可消耗3層獲得黃霸體，不再消耗貪婪欲念。",
+        "靈蛇棒法蛇入鼠穴射程於1、9、11層分別為10、15、20米；達摩棍法金剛伏魔10層以下移除佛光普照回血；神箭九策8層射程達25米。",
+        "其他：唐門出師移除萬毒宮任務，暴擊傷害不再低於非暴擊，內修轉化說明顯示具體數值，快活島寶箱24小時刷新，沙漠奪寶移除舊掉落。",
+        "家園草屋與石屋室內場景優化，已擺放傢俱將以郵件返還。",
+        "修正：富仙奇寶架不增加華麗度、對圓通道長使用斬草除根後卡招、改名後商鋪不同步、距離過遠時交易行顯示不全、徐家莊篝火食物、F8 顯示閃爍。"
       ],
-      sourceNote: "改版公告 · 1月14日上線"
+      "sourceNote": "改版公告 · 1月14日上線"
     }
   }
 ];
