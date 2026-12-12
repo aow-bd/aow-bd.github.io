@@ -11,11 +11,12 @@
       subtitle: 'Fan-compiled notes on the systems, martial arts, events and refinements announced for the game, gathered from the Chinese version.',
       navDiscord: 'Discord',
       navNews: 'Official news',
+      navNewsText: 'News',
+      navBuild: 'Build Creator',
+      navBuildText: 'Build',
       searchLabel: 'Search',
-      categoryLabel: 'Category',
       placeholder: 'Search updates…',
       allYears: 'All Years',
-      allCategories: 'All categories',
       updateSuffix: 'updates',
       empty: 'No updates match these filters.',
       currentPatch: 'Current Patch',
@@ -25,8 +26,9 @@
       news: 'Jianghu News',
       sourceSuffix: ' on 9y.bfage.com.',
       footerNote: 'Archive coverage: 2022–2026.',
+      backToTop: 'Top',
       langLabel: '中文',
-      langAria: 'Switch to Chinese',
+      langAria: 'Switch to Chinese (中文)',
       notice: 'Official notice',
       details: 'Details',
       keyChanges: 'Key changes',
@@ -47,11 +49,12 @@
       subtitle: '彙整中國版本公告的系統、武學、活動與調整，整理成繁體中文摘要。',
       navDiscord: 'Discord',
       navNews: '官方消息',
+      navNewsText: '消息',
+      navBuild: '配裝模擬器',
+      navBuildText: '配裝',
       searchLabel: '搜尋',
-      categoryLabel: '分類',
       placeholder: '搜尋更新…',
       allYears: '所有年份',
-      allCategories: '所有分類',
       updateSuffix: '則更新',
       empty: '沒有符合條件的更新。',
       currentPatch: '當前版本',
@@ -61,8 +64,9 @@
       news: '江湖新聞',
       sourceSuffix: '，皆來自 9y.bfage.com。',
       footerNote: '資料範圍：2022–2026年。',
+      backToTop: '頂端',
       langLabel: 'EN',
-      langAria: 'Switch to English',
+      langAria: 'Switch to English (EN)',
       notice: '官方公告',
       details: '詳細內容',
       keyChanges: '重點異動',
@@ -83,7 +87,7 @@
   const escapeHtml = shared.escapeHtml;
   const writeStore = shared.writeStore;
 
-  const state = { year: 'all', query: '', category: 'all' };
+  const state = { year: 'all', query: '' };
   let lang = shared.getInitialLang();
   let theme = shared.getInitialTheme();
 
@@ -126,18 +130,6 @@
   function titleFor(update) { return lang === 'zh' ? textFor(update, 'title') : update.titleEn; }
   function changesFor(update) { return textFor(update, 'keyChanges') || []; }
 
-  function updateCategoryOptions() {
-    const t = I18N[lang];
-    const select = $('categoryFilter');
-    const options = [['all', t.allCategories]].concat(
-      Object.keys(t.categories).map((key) => [key, t.categories[key]])
-    );
-    select.innerHTML = options
-      .map(([value, label]) => `<option value="${value}">${escapeHtml(label)}</option>`)
-      .join('');
-    select.value = state.category;
-  }
-
   function applyStaticText() {
     const t = I18N[lang];
     document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'en';
@@ -148,9 +140,10 @@
     $('subtitle').textContent = t.subtitle;
     setLabel('navDiscord', t.navDiscord);
     setLabel('navNews', t.navNews);
+    setLabel('navBuild', t.navBuild);
+    $('navNewsText').textContent = t.navNewsText;
+    $('navBuildText').textContent = t.navBuildText;
     $('searchLabel').textContent = t.searchLabel;
-    $('categoryLabel').textContent = t.categoryLabel;
-    updateCategoryOptions();
     $('searchInput').placeholder = t.placeholder;
     $('emptyState').textContent = t.empty;
     $('sourcePrefix').textContent = t.sourcePrefix;
@@ -159,6 +152,7 @@
     $('sourceNews').textContent = t.news;
     $('sourceSuffix').textContent = t.sourceSuffix;
     $('footerNote').textContent = t.footerNote;
+    $('backToTopLabel').textContent = t.backToTop;
     $('langLabel').textContent = t.langLabel;
     setLabel('langToggle', t.langAria);
     const jumpBtn = $('currentPatchJump');
@@ -213,16 +207,10 @@
       state.query = event.target.value.trim().toLowerCase();
       renderTimeline();
     });
-
-    $('categoryFilter').addEventListener('change', (event) => {
-      state.category = event.target.value;
-      renderTimeline();
-    });
   }
 
   function matches(update) {
     if (state.year !== 'all' && !update.date.startsWith(state.year)) return false;
-    if (state.category !== 'all' && categoryFor(update) !== state.category) return false;
     if (!state.query) return true;
     const zh = update.zh || {};
     const haystack = [
@@ -327,12 +315,9 @@
   function jumpToCurrentPatch() {
     if (!CURRENT_PATCH_DATE) return;
     state.year = 'all';
-    state.category = 'all';
     state.query = '';
     const search = $('searchInput');
-    const category = $('categoryFilter');
     if (search) search.value = '';
-    if (category) category.value = 'all';
     setActive('.year-tab', 'year', 'all');
     renderTimeline();
     const card = document.getElementById('current-patch-card');

@@ -8,16 +8,20 @@
       pageTitle: 'Official News',
       tagline: 'A snapshot of the latest announcements, events and item updates.',
       subtitle: 'Posts from the global Age of Wushu website, shown exactly as published.',
-      navNews: 'Back to changelog',
+      navNews: 'Changelog',
+      navNewsText: 'Changelog',
+      navBuild: 'Build Creator',
+      navBuildText: 'Build',
       navDiscord: 'Discord',
       sourcePrefix: 'Source: ',
       sourceNews: 'Global Age of Wushu news',
       sourceSuffix: ' on ageofwushu.com.',
       footerNote: 'Refreshed daily. Headlines are shown in their original language.',
+      backToTop: 'Top',
       empty: 'No news posts available.',
       readOriginal: 'Read original',
       langLabel: '中文',
-      langAria: 'Switch to Chinese',
+      langAria: 'Switch to Chinese (中文)',
       posts: 'posts'
     },
     zh: {
@@ -26,16 +30,20 @@
       pageTitle: '官方消息',
       tagline: '全球版九陰真經官網最新公告、活動與物品更新快照。',
       subtitle: '轉載自全球版官方網站，標題與內容保持原文。',
-      navNews: '返回更新紀錄',
+      navNews: '更新紀錄',
+      navNewsText: '更新紀錄',
+      navBuild: '配裝模擬器',
+      navBuildText: '配裝',
       navDiscord: 'Discord',
       sourcePrefix: '資料來源：',
       sourceNews: '全球版官方消息',
       sourceSuffix: '，來自 ageofwushu.com。',
       footerNote: '每日更新。標題維持原文呈現。',
+      backToTop: '頂端',
       empty: '目前沒有官方消息。',
       readOriginal: '閱讀原文',
       langLabel: 'EN',
-      langAria: 'Switch to English',
+      langAria: 'Switch to English (EN)',
       posts: '則消息'
     }
   };
@@ -80,10 +88,14 @@
     $('tagline').textContent = t.tagline;
     setLabel('navNews', t.navNews);
     setLabel('navDiscord', t.navDiscord);
+    setLabel('navBuild', t.navBuild);
+    $('navNewsText').textContent = t.navNewsText;
+    $('navBuildText').textContent = t.navBuildText;
     $('sourcePrefix').textContent = t.sourcePrefix;
     $('sourceNews').textContent = t.sourceNews;
     $('sourceSuffix').textContent = t.sourceSuffix;
     $('footerNote').textContent = t.footerNote;
+    $('backToTopLabel').textContent = t.backToTop;
     $('emptyState').textContent = t.empty;
     $('langLabel').textContent = t.langLabel;
     setLabel('langToggle', t.langAria);

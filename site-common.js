@@ -67,4 +67,13 @@
     applyTheme: applyTheme,
     updateThemeButton: updateThemeButton
   };
+
+  var toTop = $('backToTop');
+  if (toTop) {
+    var syncToTop = function () {
+      toTop.classList.toggle('is-visible', window.scrollY > 600);
+    };
+    window.addEventListener('scroll', syncToTop, { passive: true });
+    syncToTop();
+  }
 })();
