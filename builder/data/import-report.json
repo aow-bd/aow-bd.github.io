@@ -7,11 +7,11 @@
   "finishedAt": "2026-12-09T18:41:21.586Z",
   "source": {
     "api": "https://api.nineyinmanual.com",
-    "innerList": "https://api.nineyinmanual.com/v1/data/NA001411/inners?textPackage=chineses",
-    "innerDetail": "https://api.nineyinmanual.com/v1/data/NA001411/inners/{id}?textPackage=chineses",
-    "skillsetList": "https://api.nineyinmanual.com/v1/data/NA001411/skillsets?textPackage=chineses",
-    "shops": "https://api.nineyinmanual.com/v1/data/NA001411/shops?textPackage=chineses",
-    "page": "https://nineyinmanual.com/en/data/inners?version=NA001411&text=chineses"
+    "innerList": "",
+    "innerDetail": "",
+    "skillsetList": "",
+    "shops": "",
+    "page": ""
   },
   "counts": {
     "schools": 33,
@@ -147,28 +147,28 @@
   "availability": {
     "inners": {
       "available": true,
-      "source": "Nineyin Manual Inner catalogue and detail endpoints"
+      "source": "Inner catalogue and detail endpoints"
     },
     "skillSets": {
       "available": true,
-      "source": "Nineyin Manual Skill Set catalogue and first-skill detail endpoints"
+      "source": "Skill Set catalogue and first-skill detail endpoints"
     },
     "gear": {
       "available": true,
-      "source": "Nineyin Manual shop catalogue (139 shops advertising equipment) and item detail endpoints",
+      "source": "In-game shop catalogue (139 shops advertising equipment) and item detail endpoints",
       "note": "Gear type labels are derived from item icon/id prefixes for filtering. No stats are invented."
     },
     "treasures": {
       "available": false,
-      "reason": "The Nineyin Manual NA001411 API does not expose a Treasures catalogue."
+      "reason": "No Treasures catalogue is available for this game version."
     },
     "lores": {
       "available": false,
-      "reason": "The Nineyin Manual NA001411 API does not expose a Lores catalogue."
+      "reason": "No Lores catalogue is available for this game version."
     },
     "pets": {
       "available": false,
-      "reason": "The Nineyin Manual NA001411 API does not expose a Pets catalogue."
+      "reason": "No Pets catalogue is available for this game version."
     }
   }
 }

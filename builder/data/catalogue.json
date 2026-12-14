@@ -9,11 +9,11 @@
     "iconBase": "https://images.nineyinmanual.com/shared/",
     "source": {
       "api": "https://api.nineyinmanual.com",
-      "innerList": "https://api.nineyinmanual.com/v1/data/NA001411/inners?textPackage=chineses",
-      "innerDetail": "https://api.nineyinmanual.com/v1/data/NA001411/inners/{id}?textPackage=chineses",
-      "skillsetList": "https://api.nineyinmanual.com/v1/data/NA001411/skillsets?textPackage=chineses",
-      "shops": "https://api.nineyinmanual.com/v1/data/NA001411/shops?textPackage=chineses",
-      "page": "https://nineyinmanual.com/en/data/inners?version=NA001411&text=chineses"
+      "innerList": "",
+      "innerDetail": "",
+      "skillsetList": "",
+      "shops": "",
+      "page": ""
     },
     "counts": {
       "schools": 33,
@@ -44,29 +44,29 @@
     "availability": {
       "inners": {
         "available": true,
-        "source": "Nineyin Manual Inner catalogue and detail endpoints"
+        "source": "Inner catalogue and detail endpoints"
       },
       "skillSets": {
         "available": true,
-        "source": "Nineyin Manual Skill Set catalogue and first-skill detail endpoints"
+        "source": "Skill Set catalogue and first-skill detail endpoints"
       },
       "treasures": {
         "available": false,
-        "reason": "The Nineyin Manual NA001411 API does not expose a Treasures catalogue."
+        "reason": "No Treasures catalogue is available for this game version."
       },
       "lores": {
         "available": false,
-        "reason": "The Nineyin Manual NA001411 API does not expose a Lores catalogue."
+        "reason": "No Lores catalogue is available for this game version."
       },
       "pets": {
         "available": false,
-        "reason": "The Nineyin Manual NA001411 API does not expose a Pets catalogue."
+        "reason": "No Pets catalogue is available for this game version."
       }
     },
     "notes": [
-      "Inner and Skill Set records are extracted from Nineyin Manual API responses; no values are hand-entered.",
-      "Gear is the set of equipment offered by NA001411 in-game shops, not a claim to be the complete equipment database.",
-      "Treasures, Lores and Pets remain empty because this data source does not expose them for NA001411.",
+      "Inner and Skill Set records are extracted from source API responses; no values are hand-entered.",
+      "Gear is the set of equipment offered by in-game shops, not a claim to be the complete equipment database.",
+      "Treasures, Lores and Pets remain empty because this data source does not expose them.",
       "Level effects are shown exactly as supplied by the source. Combat statistics are not calculated."
     ]
   },
