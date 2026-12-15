@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   refresh:
@@ -18,15 +19,43 @@ jobs:
         shell: pwsh
         run: ./scripts/fetch_updates.ps1 -Output update-candidates.json -MaxPages 4
 
+      - name: Check for new candidates
+        id: check
+        shell: bash
+        run: |
+          if grep -q '^\[NEW\]' update-candidates.report.txt; then
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "new=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Commit candidate report
+        id: commit
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add update-candidates.json update-candidates.report.txt
           if git diff --cached --quiet; then
+            echo "committed=false" >> "$GITHUB_OUTPUT"
             echo "No update-candidate changes"
             exit 0
           fi
           git commit -m "chore: refresh update candidates"
           git push
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Notify on new candidates
+        if: steps.check.outputs.new == 'true' && steps.commit.outputs.committed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          body=$(printf 'New update candidate(s) detected.\n\n```\n%s\n```\n\nReview and curate into updates.js when ready.' "$(cat update-candidates.report.txt)")
+          existing=$(gh issue list --state open --search "New update candidate in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "New update candidate" --body "$body"
+          fi
 
