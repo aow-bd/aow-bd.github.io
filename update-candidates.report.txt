@@ -1,0 +1,6 @@
+update candidates: 2
+known (already in updates.js): 2
+new: 0
+
+[known][came] 2026-10-29 #3842 全球華人服10月30日9-12點改版公告
+[known][came] 2026-08-27 #3794 全球華人服8月28日9-13點改版公告
