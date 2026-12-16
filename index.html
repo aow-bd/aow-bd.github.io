@@ -40,22 +40,26 @@
 
   <header class="hero">
     <div class="hero-inner">
-      <span class="hero-mark" aria-hidden="true">九陰</span>
-      <p class="eyebrow" id="eyebrow">Update Changelog</p>
-      <h1 id="pageTitle">Chronicles of the Jianghu</h1>
-      <p class="tagline" id="tagline">Every change leaves a mark on the world. Follow the journey, one update at a time.</p>
-      <p class="subtitle" id="subtitle">Fan-compiled notes on the systems, martial arts, events and refinements announced for the game, gathered from the Chinese version.</p>
+      <div class="hero-copy">
+        <span class="hero-mark" aria-hidden="true">江湖</span>
+        <p class="eyebrow" id="eyebrow">Update Changelog</p>
+        <h1 id="pageTitle">Chronicles of the Jianghu</h1>
+        <p class="tagline" id="tagline">Every change leaves a mark on the world. Follow the journey, one update at a time.</p>
+        <p class="subtitle" id="subtitle">Fan-compiled notes on the systems, martial arts, events and refinements announced for the game, gathered from the Chinese version.</p>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="toolbar" aria-label="Archive filters">
       <div class="filter-row">
-        <div class="year-tabs" id="yearTabs" role="group" aria-label="Year"></div>
-        <button id="currentPatchJump" class="current-patch-jump" type="button">
-          <span class="current-patch-icon" aria-hidden="true">✦</span>
-          <span id="currentPatchJumpLabel">Current Patch</span>
-        </button>
+        <div class="filter-main">
+          <div class="year-tabs" id="yearTabs" role="group" aria-label="Year"></div>
+          <button id="currentPatchJump" class="current-patch-jump" type="button">
+            <span class="current-patch-icon" aria-hidden="true">✦</span>
+            <span id="currentPatchJumpLabel">Current Patch</span>
+          </button>
+        </div>
         <label class="search-control">
           <span class="sr-only" id="searchLabel">Search</span>
           <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
